@@ -1,0 +1,23 @@
+{
+  "word": "bitch boy",
+  "type": "phrase",
+  "transcription": "/bɪtʃ bɔɪ/",
+  "meanings": [
+    {
+      "translations": [
+        "мальчик на побегушках",
+        "униженный подчинённый"
+      ],
+      "description": "Грубое оскорбление; точный смысл определяется контекстом.",
+      "examples": [
+        {
+          "en": "He's the boss's bitch boy.",
+          "ru": "Он у начальника на побегушках."
+        }
+      ]
+    }
+  ],
+  "register": "vulgar",
+  "level": null,
+  "added_at": "2026-11-27"
+}

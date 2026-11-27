@@ -1,0 +1,24 @@
+{
+  "word": "honey bear",
+  "type": "phrase",
+  "transcription": "/ˈhʌni ber/",
+  "meanings": [
+    {
+      "translations": [
+        "лапочка",
+        "медвежонок",
+        "любимый человек"
+      ],
+      "description": "Ласковое прозвище близкого человека, не обязательно романтическое.",
+      "examples": [
+        {
+          "en": "She's my honey bear.",
+          "ru": "Она моя лапочка."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": null,
+  "added_at": "2026-11-27"
+}

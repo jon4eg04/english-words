@@ -1,0 +1,22 @@
+{
+  "word": "down payment",
+  "type": "phrase",
+  "transcription": "/daʊn ˈpeɪmənt/",
+  "meanings": [
+    {
+      "translations": [
+        "первоначальный взнос"
+      ],
+      "description": "Часть цены, выплачиваемая при покупке в кредит.",
+      "examples": [
+        {
+          "en": "We saved for a down payment.",
+          "ru": "Мы накопили на первоначальный взнос."
+        }
+      ]
+    }
+  ],
+  "register": "financial",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

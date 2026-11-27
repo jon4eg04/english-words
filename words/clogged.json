@@ -1,0 +1,24 @@
+{
+  "word": "clogged",
+  "type": "adjective",
+  "transcription": "/klɑːɡd/",
+  "meanings": [
+    {
+      "translations": [
+        "забитый",
+        "засорившийся",
+        "закупоренный"
+      ],
+      "description": "Что-то препятствует нормальному прохождению жидкости или воздуха.",
+      "examples": [
+        {
+          "en": "The drain is clogged.",
+          "ru": "Слив засорился."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

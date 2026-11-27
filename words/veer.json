@@ -1,0 +1,24 @@
+{
+  "word": "veer",
+  "type": "verb",
+  "transcription": "/vɪr/",
+  "meanings": [
+    {
+      "translations": [
+        "резко отклониться",
+        "свернуть",
+        "сменить направление"
+      ],
+      "description": "Изменить направление движения или развития разговора.",
+      "examples": [
+        {
+          "en": "The car veered off the road.",
+          "ru": "Машина вылетела с дороги."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

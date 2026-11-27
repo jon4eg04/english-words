@@ -1,0 +1,22 @@
+{
+  "word": "HMS",
+  "type": "abbreviation",
+  "transcription": "/ˌeɪtʃ em ˈes/",
+  "meanings": [
+    {
+      "translations": [
+        "корабль Его Величества"
+      ],
+      "description": "His Majesty's Ship; префикс кораблей британского флота.",
+      "examples": [
+        {
+          "en": "HMS Victory is a historic ship.",
+          "ru": "HMS Victory — исторический корабль."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,23 @@
+{
+  "word": "wide opening",
+  "type": "phrase",
+  "transcription": "/waɪd ˈoʊpənɪŋ/",
+  "meanings": [
+    {
+      "translations": [
+        "широкое отверстие",
+        "проём"
+      ],
+      "description": "Отверстие или проход большой ширины.",
+      "examples": [
+        {
+          "en": "The box has a wide opening.",
+          "ru": "У коробки широкий проём."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

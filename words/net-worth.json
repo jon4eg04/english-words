@@ -1,0 +1,23 @@
+{
+  "word": "net worth",
+  "type": "phrase",
+  "transcription": "/net wɜːrθ/",
+  "meanings": [
+    {
+      "translations": [
+        "чистая стоимость имущества",
+        "активы за вычетом долгов"
+      ],
+      "description": "Разница между стоимостью активов и обязательствами.",
+      "examples": [
+        {
+          "en": "Her net worth is positive.",
+          "ru": "Стоимость её активов превышает долги."
+        }
+      ]
+    }
+  ],
+  "register": "financial",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

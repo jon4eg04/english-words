@@ -1,0 +1,25 @@
+{
+  "word": "lowkey",
+  "type": "adverb",
+  "transcription": "/ˌloʊˈkiː/",
+  "meanings": [
+    {
+      "translations": [
+        "втайне",
+        "если честно",
+        "немного",
+        "чёт"
+      ],
+      "description": "Смягчает признание или выражает сдержанное отношение; также low-key.",
+      "examples": [
+        {
+          "en": "I lowkey like this movie.",
+          "ru": "Мне, если честно, нравится этот фильм."
+        }
+      ]
+    }
+  ],
+  "register": "slang",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,24 @@
+{
+  "word": "go for",
+  "type": "phrasal_verb",
+  "transcription": "/ɡoʊ fɔːr/",
+  "meanings": [
+    {
+      "translations": [
+        "выбрать",
+        "предпочесть",
+        "остановиться на"
+      ],
+      "description": "Выбирать вариант из нескольких.",
+      "examples": [
+        {
+          "en": "I'll go for the cheaper option.",
+          "ru": "Я выберу вариант подешевле."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

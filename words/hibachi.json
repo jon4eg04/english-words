@@ -1,0 +1,23 @@
+{
+  "word": "hibachi",
+  "type": "noun",
+  "transcription": "/hɪˈbɑːtʃi/",
+  "meanings": [
+    {
+      "translations": [
+        "японская жаровня",
+        "ресторан с приготовлением на плите"
+      ],
+      "description": "В США часто так называют формат teppanyaki, когда повар готовит перед посетителями.",
+      "examples": [
+        {
+          "en": "Let's get hibachi tonight.",
+          "ru": "Давай сегодня поедим в японском гриль-ресторане."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-27"
+}

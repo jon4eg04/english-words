@@ -1,0 +1,22 @@
+{
+  "word": "six-figure salary",
+  "type": "phrase",
+  "transcription": "/sɪks ˈfɪɡjər ˈsæləri/",
+  "meanings": [
+    {
+      "translations": [
+        "шестизначная годовая зарплата"
+      ],
+      "description": "В американском контексте обычно годовая зарплата до налогов от 100 000 до 999 999 долларов.",
+      "examples": [
+        {
+          "en": "She earns a six-figure salary.",
+          "ru": "Она получает шестизначную годовую зарплату."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

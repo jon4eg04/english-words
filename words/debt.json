@@ -1,0 +1,23 @@
+{
+  "word": "debt",
+  "type": "noun",
+  "transcription": "/det/",
+  "meanings": [
+    {
+      "translations": [
+        "долг",
+        "задолженность"
+      ],
+      "description": "Деньги, которые необходимо вернуть; b не произносится.",
+      "examples": [
+        {
+          "en": "He's in debt.",
+          "ru": "Он в долгах."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,23 @@
+{
+  "word": "tear up",
+  "type": "phrasal_verb",
+  "transcription": "/ter ʌp/",
+  "meanings": [
+    {
+      "translations": [
+        "разорвать",
+        "разнести"
+      ],
+      "description": "Буквально разорвать на части; в грубом сленге может обозначать интенсивный сексуальный акт.",
+      "examples": [
+        {
+          "en": "She tore up the letter.",
+          "ru": "Она разорвала письмо."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

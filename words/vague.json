@@ -1,0 +1,24 @@
+{
+  "word": "vague",
+  "type": "adjective",
+  "transcription": "/veɪɡ/",
+  "meanings": [
+    {
+      "translations": [
+        "расплывчатый",
+        "смутный",
+        "неконкретный"
+      ],
+      "description": "Не содержащий чёткой информации.",
+      "examples": [
+        {
+          "en": "You're being too vague.",
+          "ru": "Ты говоришь слишком неконкретно."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

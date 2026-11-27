@@ -1,0 +1,22 @@
+{
+  "word": "might have to",
+  "type": "phrase",
+  "transcription": "/maɪt hæv tə/",
+  "meanings": [
+    {
+      "translations": [
+        "возможно, придётся"
+      ],
+      "description": "Выражает вероятную необходимость.",
+      "examples": [
+        {
+          "en": "I might have to leave early.",
+          "ru": "Возможно, мне придётся уйти пораньше."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,22 @@
+{
+  "word": "postpartum",
+  "type": "adjective",
+  "transcription": "/ˌpoʊstˈpɑːrtəm/",
+  "meanings": [
+    {
+      "translations": [
+        "послеродовой"
+      ],
+      "description": "Относящийся к периоду после рождения ребёнка.",
+      "examples": [
+        {
+          "en": "She has postpartum depression.",
+          "ru": "У неё послеродовая депрессия."
+        }
+      ]
+    }
+  ],
+  "register": "medical",
+  "level": null,
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,23 @@
+{
+  "word": "enable",
+  "type": "verb",
+  "transcription": "/ɪˈneɪbəl/",
+  "meanings": [
+    {
+      "translations": [
+        "позволять",
+        "давать возможность"
+      ],
+      "description": "Создавать условия для действия; в психологическом контексте также потакать вредному поведению.",
+      "examples": [
+        {
+          "en": "Don't enable his bad habits.",
+          "ru": "Не потакай его вредным привычкам."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

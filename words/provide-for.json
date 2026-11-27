@@ -1,0 +1,23 @@
+{
+  "word": "provide for",
+  "type": "phrasal_verb",
+  "transcription": "/prəˈvaɪd fɔːr/",
+  "meanings": [
+    {
+      "translations": [
+        "обеспечивать",
+        "содержать"
+      ],
+      "description": "Материально обеспечивать человека или семью.",
+      "examples": [
+        {
+          "en": "He works hard to provide for his family.",
+          "ru": "Он много работает, чтобы обеспечить семью."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

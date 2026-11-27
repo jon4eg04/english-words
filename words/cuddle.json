@@ -1,0 +1,24 @@
+{
+  "word": "cuddle",
+  "type": "verb",
+  "transcription": "/ˈkʌdəl/",
+  "meanings": [
+    {
+      "translations": [
+        "нежно обнимать",
+        "прижиматься",
+        "лежать в обнимку"
+      ],
+      "description": "Продолжительный ласковый физический контакт.",
+      "examples": [
+        {
+          "en": "They cuddled on the sofa.",
+          "ru": "Они лежали в обнимку на диване."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

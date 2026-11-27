@@ -1,0 +1,35 @@
+{
+  "word": "wake-up call",
+  "type": "idiom",
+  "transcription": "/ˈweɪk ʌp kɔːl/",
+  "meanings": [
+    {
+      "translations": [
+        "тревожный звоночек",
+        "встряска"
+      ],
+      "description": "Событие, заставляющее осознать проблему и изменить поведение.",
+      "examples": [
+        {
+          "en": "Losing my job was a wake-up call.",
+          "ru": "Потеря работы заставила меня одуматься."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "звонок для пробуждения"
+      ],
+      "description": "Например, услуга отеля.",
+      "examples": [
+        {
+          "en": "I'd like a wake-up call at seven.",
+          "ru": "Разбудите меня звонком в семь."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

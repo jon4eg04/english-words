@@ -1,0 +1,23 @@
+{
+  "word": "buck",
+  "type": "noun",
+  "transcription": "/bʌk/",
+  "meanings": [
+    {
+      "translations": [
+        "бакс",
+        "доллар"
+      ],
+      "description": "Разговорное название доллара.",
+      "examples": [
+        {
+          "en": "It costs two bucks.",
+          "ru": "Это стоит два бакса."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

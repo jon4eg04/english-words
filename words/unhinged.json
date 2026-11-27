@@ -1,0 +1,24 @@
+{
+  "word": "unhinged",
+  "type": "adjective",
+  "transcription": "/ʌnˈhɪndʒd/",
+  "meanings": [
+    {
+      "translations": [
+        "неуравновешенный",
+        "безумный",
+        "слетевший с катушек"
+      ],
+      "description": "О крайне странном или неконтролируемом поведении; не медицинский диагноз.",
+      "examples": [
+        {
+          "en": "That was an unhinged reaction.",
+          "ru": "Это была совершенно безумная реакция."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

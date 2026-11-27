@@ -1,0 +1,22 @@
+{
+  "word": "honeymoon",
+  "type": "noun",
+  "transcription": "/ˈhʌnimuːn/",
+  "meanings": [
+    {
+      "translations": [
+        "медовый месяц"
+      ],
+      "description": "Период или путешествие после свадьбы.",
+      "examples": [
+        {
+          "en": "They're on their honeymoon.",
+          "ru": "Они проводят медовый месяц."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

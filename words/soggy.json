@@ -1,0 +1,23 @@
+{
+  "word": "soggy",
+  "type": "adjective",
+  "transcription": "/ˈsɑːɡi/",
+  "meanings": [
+    {
+      "translations": [
+        "размокший",
+        "пропитанный жидкостью"
+      ],
+      "description": "О предмете или еде, потерявших нормальную консистенцию от влаги.",
+      "examples": [
+        {
+          "en": "I hate soggy fries.",
+          "ru": "Ненавижу размокшую картошку фри."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

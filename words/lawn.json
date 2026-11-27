@@ -1,0 +1,22 @@
+{
+  "word": "lawn",
+  "type": "noun",
+  "transcription": "/lɔːn/",
+  "meanings": [
+    {
+      "translations": [
+        "газон"
+      ],
+      "description": "Участок с коротко подстриженной травой.",
+      "examples": [
+        {
+          "en": "The lawn needs mowing.",
+          "ru": "Газон пора постричь."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

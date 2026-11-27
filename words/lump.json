@@ -1,0 +1,36 @@
+{
+  "word": "lump",
+  "type": "noun",
+  "transcription": "/lʌmp/",
+  "meanings": [
+    {
+      "translations": [
+        "комок",
+        "шишка",
+        "уплотнение"
+      ],
+      "description": "Отдельная масса неправильной формы.",
+      "examples": [
+        {
+          "en": "There are lumps in the sauce.",
+          "ru": "В соусе комки."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "ком в горле"
+      ],
+      "description": "A lump in one's throat — чувство из-за сильных эмоций.",
+      "examples": [
+        {
+          "en": "I had a lump in my throat.",
+          "ru": "У меня стоял ком в горле."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

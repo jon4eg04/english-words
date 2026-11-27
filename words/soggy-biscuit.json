@@ -1,0 +1,22 @@
+{
+  "word": "soggy biscuit",
+  "type": "phrase",
+  "transcription": "/ˈsɑːɡi ˈbɪskɪt/",
+  "meanings": [
+    {
+      "translations": [
+        "игра с печеньем"
+      ],
+      "description": "Название пошлой групповой игры; часто упоминается как байка или шутка.",
+      "examples": [
+        {
+          "en": "It was a reference to soggy biscuit.",
+          "ru": "Это была отсылка к игре soggy biscuit."
+        }
+      ]
+    }
+  ],
+  "register": "vulgar",
+  "level": null,
+  "added_at": "2026-11-27"
+}

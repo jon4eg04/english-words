@@ -1,0 +1,36 @@
+{
+  "word": "gross",
+  "type": "adjective",
+  "transcription": "/ɡroʊs/",
+  "meanings": [
+    {
+      "translations": [
+        "валовой",
+        "до вычетов"
+      ],
+      "description": "До налогов и иных удержаний в финансовом контексте.",
+      "examples": [
+        {
+          "en": "What's your gross income?",
+          "ru": "Каков твой доход до вычетов?"
+        }
+      ]
+    },
+    {
+      "translations": [
+        "мерзкий",
+        "отвратительный"
+      ],
+      "description": "Разговорное значение прилагательного.",
+      "examples": [
+        {
+          "en": "That's gross.",
+          "ru": "Это мерзко."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

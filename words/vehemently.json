@@ -1,0 +1,24 @@
+{
+  "word": "vehemently",
+  "type": "adverb",
+  "transcription": "/ˈviːəməntli/",
+  "meanings": [
+    {
+      "translations": [
+        "категорически",
+        "яростно",
+        "решительно"
+      ],
+      "description": "С сильным эмоциональным напором.",
+      "examples": [
+        {
+          "en": "He vehemently denied it.",
+          "ru": "Он категорически это отрицал."
+        }
+      ]
+    }
+  ],
+  "register": "formal",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,22 @@
+{
+  "word": "income",
+  "type": "noun",
+  "transcription": "/ˈɪnkʌm/",
+  "meanings": [
+    {
+      "translations": [
+        "доход"
+      ],
+      "description": "Деньги, получаемые от работы или других источников.",
+      "examples": [
+        {
+          "en": "What's your monthly income?",
+          "ru": "Каков твой месячный доход?"
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

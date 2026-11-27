@@ -1,0 +1,24 @@
+{
+  "word": "broad",
+  "type": "adjective",
+  "transcription": "/brɔːd/",
+  "meanings": [
+    {
+      "translations": [
+        "широкий",
+        "общий",
+        "неконкретный"
+      ],
+      "description": "Не ограниченный узкими деталями.",
+      "examples": [
+        {
+          "en": "That's a broad statement.",
+          "ru": "Это слишком общее утверждение."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

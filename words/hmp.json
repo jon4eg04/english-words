@@ -1,0 +1,22 @@
+{
+  "word": "HMP",
+  "type": "abbreviation",
+  "transcription": "/ˌeɪtʃ em ˈpiː/",
+  "meanings": [
+    {
+      "translations": [
+        "тюрьма Его Величества"
+      ],
+      "description": "His Majesty's Prison; британский префикс названий тюрем. При королеве Her Majesty's Prison.",
+      "examples": [
+        {
+          "en": "He was sent to HMP Belmarsh.",
+          "ru": "Его отправили в тюрьму Белмарш."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-27"
+}

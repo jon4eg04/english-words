@@ -1,0 +1,48 @@
+{
+  "word": "right",
+  "type": "word",
+  "transcription": "/raɪt/",
+  "meanings": [
+    {
+      "translations": [
+        "правый",
+        "направо"
+      ],
+      "description": "Направление, противоположное левому.",
+      "examples": [
+        {
+          "en": "Turn right.",
+          "ru": "Поверни направо."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "право"
+      ],
+      "description": "Законная или моральная возможность.",
+      "examples": [
+        {
+          "en": "You have the right to remain silent.",
+          "ru": "Ты имеешь право хранить молчание."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "прав",
+        "правильный"
+      ],
+      "description": "Соответствующий действительности или норме.",
+      "examples": [
+        {
+          "en": "You're right.",
+          "ru": "Ты прав."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "A1",
+  "added_at": "2026-11-27"
+}

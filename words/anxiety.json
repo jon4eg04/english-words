@@ -1,0 +1,24 @@
+{
+  "word": "anxiety",
+  "type": "noun",
+  "transcription": "/æŋˈzaɪəti/",
+  "meanings": [
+    {
+      "translations": [
+        "тревога",
+        "тревожность",
+        "беспокойство"
+      ],
+      "description": "Чувство беспокойства или тревоги; не обязательно диагноз.",
+      "examples": [
+        {
+          "en": "He felt anxiety before the exam.",
+          "ru": "Он испытывал тревогу перед экзаменом."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

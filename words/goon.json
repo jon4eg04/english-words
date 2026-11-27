@@ -1,0 +1,24 @@
+{
+  "word": "goon",
+  "type": "word",
+  "transcription": "/ɡuːn/",
+  "meanings": [
+    {
+      "translations": [
+        "громила",
+        "головорез",
+        "придурок"
+      ],
+      "description": "Традиционное значение существительного.",
+      "examples": [
+        {
+          "en": "The villain hired a few goons.",
+          "ru": "Злодей нанял нескольких громил."
+        }
+      ]
+    }
+  ],
+  "register": "slang",
+  "level": null,
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,23 @@
+{
+  "word": "have a hard time",
+  "type": "phrase",
+  "transcription": "/hæv ə hɑːrd taɪm/",
+  "meanings": [
+    {
+      "translations": [
+        "испытывать трудности",
+        "с трудом делать что-либо"
+      ],
+      "description": "Обычно с глаголом на -ing.",
+      "examples": [
+        {
+          "en": "I had a hard time understanding him.",
+          "ru": "Мне было трудно его понять."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,23 @@
+{
+  "word": "soaked",
+  "type": "adjective",
+  "transcription": "/soʊkt/",
+  "meanings": [
+    {
+      "translations": [
+        "промокший насквозь",
+        "пропитанный"
+      ],
+      "description": "Очень мокрый.",
+      "examples": [
+        {
+          "en": "My clothes were soaked.",
+          "ru": "Моя одежда промокла насквозь."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

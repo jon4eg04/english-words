@@ -1,0 +1,22 @@
+{
+  "word": "pain pump",
+  "type": "phrase",
+  "transcription": "/peɪn pʌmp/",
+  "meanings": [
+    {
+      "translations": [
+        "обезболивающая помпа"
+      ],
+      "description": "Устройство для дозированного введения обезболивающего препарата.",
+      "examples": [
+        {
+          "en": "He uses a pain pump.",
+          "ru": "Он пользуется обезболивающей помпой."
+        }
+      ]
+    }
+  ],
+  "register": "medical",
+  "level": null,
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,23 @@
+{
+  "word": "whore",
+  "type": "noun",
+  "transcription": "/hɔːr/",
+  "meanings": [
+    {
+      "translations": [
+        "шлюха",
+        "проститутка"
+      ],
+      "description": "Грубое, часто оскорбительное слово.",
+      "examples": [
+        {
+          "en": "He called her a whore.",
+          "ru": "Он назвал её шлюхой."
+        }
+      ]
+    }
+  ],
+  "register": "vulgar",
+  "level": null,
+  "added_at": "2026-11-27"
+}

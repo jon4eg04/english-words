@@ -1,0 +1,24 @@
+{
+  "word": "be into",
+  "type": "phrase",
+  "transcription": "/bi ˈɪntuː/",
+  "meanings": [
+    {
+      "translations": [
+        "увлекаться",
+        "интересоваться",
+        "испытывать влечение"
+      ],
+      "description": "Разговорное выражение интереса или предпочтения.",
+      "examples": [
+        {
+          "en": "I'm into jazz.",
+          "ru": "Я увлекаюсь джазом."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

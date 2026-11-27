@@ -1,0 +1,22 @@
+{
+  "word": "hypocrisy",
+  "type": "noun",
+  "transcription": "/hɪˈpɑːkrəsi/",
+  "meanings": [
+    {
+      "translations": [
+        "лицемерие"
+      ],
+      "description": "Несоответствие заявляемых принципов собственному поведению.",
+      "examples": [
+        {
+          "en": "That's pure hypocrisy.",
+          "ru": "Это чистой воды лицемерие."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

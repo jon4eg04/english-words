@@ -1,0 +1,24 @@
+{
+  "word": "grim",
+  "type": "adjective",
+  "transcription": "/ɡrɪm/",
+  "meanings": [
+    {
+      "translations": [
+        "мрачный",
+        "суровый",
+        "безрадостный"
+      ],
+      "description": "О тяжёлой или неприятной ситуации.",
+      "examples": [
+        {
+          "en": "That's the grim reality.",
+          "ru": "Такова суровая реальность."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

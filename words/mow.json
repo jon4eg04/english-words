@@ -1,0 +1,23 @@
+{
+  "word": "mow",
+  "type": "verb",
+  "transcription": "/moʊ/",
+  "meanings": [
+    {
+      "translations": [
+        "косить",
+        "стричь траву"
+      ],
+      "description": "Стричь траву косилкой.",
+      "examples": [
+        {
+          "en": "He mows the lawn.",
+          "ru": "Он стрижёт газон."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

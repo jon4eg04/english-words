@@ -1,0 +1,23 @@
+{
+  "word": "forensics",
+  "type": "noun",
+  "transcription": "/fəˈrenzɪks/",
+  "meanings": [
+    {
+      "translations": [
+        "криминалистика",
+        "судебная экспертиза"
+      ],
+      "description": "Применение научных методов для исследования доказательств.",
+      "examples": [
+        {
+          "en": "She works in forensics.",
+          "ru": "Она работает в сфере криминалистики."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

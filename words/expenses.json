@@ -1,0 +1,23 @@
+{
+  "word": "expenses",
+  "type": "noun",
+  "transcription": "/ɪkˈspensɪz/",
+  "meanings": [
+    {
+      "translations": [
+        "расходы",
+        "траты"
+      ],
+      "description": "Деньги, потраченные на нужды или обязательства.",
+      "examples": [
+        {
+          "en": "List your monthly expenses.",
+          "ru": "Перечисли ежемесячные расходы."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

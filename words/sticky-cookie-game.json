@@ -1,0 +1,22 @@
+{
+  "word": "sticky cookie game",
+  "type": "phrase",
+  "transcription": "/ˈstɪki ˈkʊki ɡeɪm/",
+  "meanings": [
+    {
+      "translations": [
+        "пошлая игра с печеньем"
+      ],
+      "description": "Вероятная ситуативная отсылка к soggy biscuit.",
+      "examples": [
+        {
+          "en": "They mentioned the sticky cookie game.",
+          "ru": "Они упомянули пошлую игру с печеньем."
+        }
+      ]
+    }
+  ],
+  "register": "vulgar",
+  "level": null,
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,60 @@
+{
+  "word": "draft",
+  "type": "word",
+  "transcription": "/dræft/",
+  "meanings": [
+    {
+      "translations": [
+        "черновик",
+        "проект"
+      ],
+      "description": "Предварительный вариант текста или документа.",
+      "examples": [
+        {
+          "en": "I finished the first draft.",
+          "ru": "Я закончил первый черновик."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "сквозняк"
+      ],
+      "description": "Поток прохладного воздуха.",
+      "examples": [
+        {
+          "en": "There's a draft in here.",
+          "ru": "Здесь сквозняк."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "призыв",
+        "отбор игроков"
+      ],
+      "description": "Воинский призыв или спортивный драфт.",
+      "examples": [
+        {
+          "en": "He was picked in the draft.",
+          "ru": "Его выбрали на драфте."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "разливной"
+      ],
+      "description": "О напитке, который подают из крана.",
+      "examples": [
+        {
+          "en": "I'd like a draft beer.",
+          "ru": "Я бы хотел разливное пиво."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

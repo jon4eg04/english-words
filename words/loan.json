@@ -1,0 +1,23 @@
+{
+  "word": "loan",
+  "type": "noun",
+  "transcription": "/loʊn/",
+  "meanings": [
+    {
+      "translations": [
+        "кредит",
+        "заём"
+      ],
+      "description": "Деньги, предоставленные с обязательством возврата.",
+      "examples": [
+        {
+          "en": "He took out a loan.",
+          "ru": "Он взял кредит."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

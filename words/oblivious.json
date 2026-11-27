@@ -1,0 +1,24 @@
+{
+  "word": "oblivious",
+  "type": "adjective",
+  "transcription": "/əˈblɪviəs/",
+  "meanings": [
+    {
+      "translations": [
+        "не замечающий",
+        "не подозревающий",
+        "не осознающий"
+      ],
+      "description": "Часто oblivious to something.",
+      "examples": [
+        {
+          "en": "He was oblivious to the danger.",
+          "ru": "Он не замечал опасности."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

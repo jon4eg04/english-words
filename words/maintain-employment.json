@@ -1,0 +1,23 @@
+{
+  "word": "maintain employment",
+  "type": "phrase",
+  "transcription": "/meɪnˈteɪn ɪmˈplɔɪmənt/",
+  "meanings": [
+    {
+      "translations": [
+        "сохранять работу",
+        "оставаться трудоустроенным"
+      ],
+      "description": "Удерживаться на работе, а не искать её.",
+      "examples": [
+        {
+          "en": "He struggles to maintain employment.",
+          "ru": "Ему трудно удержаться на работе."
+        }
+      ]
+    }
+  ],
+  "register": "formal",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

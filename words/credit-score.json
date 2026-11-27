@@ -1,0 +1,23 @@
+{
+  "word": "credit score",
+  "type": "phrase",
+  "transcription": "/ˈkredɪt skɔːr/",
+  "meanings": [
+    {
+      "translations": [
+        "кредитный рейтинг",
+        "кредитный балл"
+      ],
+      "description": "Числовая оценка кредитоспособности человека.",
+      "examples": [
+        {
+          "en": "What's your credit score?",
+          "ru": "Какой у тебя кредитный рейтинг?"
+        }
+      ]
+    }
+  ],
+  "register": "financial",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

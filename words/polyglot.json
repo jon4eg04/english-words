@@ -1,0 +1,22 @@
+{
+  "word": "polyglot",
+  "type": "noun",
+  "transcription": "/ˈpɑːliɡlɑːt/",
+  "meanings": [
+    {
+      "translations": [
+        "полиглот"
+      ],
+      "description": "Человек, владеющий несколькими языками.",
+      "examples": [
+        {
+          "en": "She's a polyglot.",
+          "ru": "Она полиглот."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

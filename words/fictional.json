@@ -1,0 +1,22 @@
+{
+  "word": "fictional",
+  "type": "adjective",
+  "transcription": "/ˈfɪkʃənəl/",
+  "meanings": [
+    {
+      "translations": [
+        "вымышленный"
+      ],
+      "description": "Существующий в художественном вымысле, а не в реальности.",
+      "examples": [
+        {
+          "en": "He's a fictional character.",
+          "ru": "Он вымышленный персонаж."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

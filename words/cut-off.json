@@ -1,0 +1,24 @@
+{
+  "word": "cut off",
+  "type": "phrasal_verb",
+  "transcription": "/kʌt ɔːf/",
+  "meanings": [
+    {
+      "translations": [
+        "оборвать",
+        "прекратить",
+        "отрезать"
+      ],
+      "description": "Прекратить контакт, связь или поток чего-либо.",
+      "examples": [
+        {
+          "en": "I had a hard time cutting it off.",
+          "ru": "Мне было трудно с этим покончить."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

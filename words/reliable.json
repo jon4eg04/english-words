@@ -1,0 +1,23 @@
+{
+  "word": "reliable",
+  "type": "adjective",
+  "transcription": "/rɪˈlaɪəbəl/",
+  "meanings": [
+    {
+      "translations": [
+        "надёжный",
+        "достоверный"
+      ],
+      "description": "Тот или то, на кого или на что можно положиться.",
+      "examples": [
+        {
+          "en": "I need you to be reliable.",
+          "ru": "Мне нужно, чтобы я мог на тебя положиться."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

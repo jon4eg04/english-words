@@ -1,0 +1,22 @@
+{
+  "word": "make a wish",
+  "type": "phrase",
+  "transcription": "/meɪk ə wɪʃ/",
+  "meanings": [
+    {
+      "translations": [
+        "загадать желание"
+      ],
+      "description": "Загадать желание; Make-A-Wish также название благотворительного фонда, исполняющего желания тяжело больных детей.",
+      "examples": [
+        {
+          "en": "Close your eyes and make a wish.",
+          "ru": "Закрой глаза и загадай желание."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "added_at": "2026-11-27"
+}

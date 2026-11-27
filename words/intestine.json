@@ -1,0 +1,23 @@
+{
+  "word": "intestine",
+  "type": "noun",
+  "transcription": "/ɪnˈtestɪn/",
+  "meanings": [
+    {
+      "translations": [
+        "кишка",
+        "кишечник"
+      ],
+      "description": "Часть пищеварительного тракта.",
+      "examples": [
+        {
+          "en": "The small intestine absorbs nutrients.",
+          "ru": "Тонкий кишечник всасывает питательные вещества."
+        }
+      ]
+    }
+  ],
+  "register": "medical",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

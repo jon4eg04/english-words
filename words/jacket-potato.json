@@ -1,0 +1,22 @@
+{
+  "word": "jacket potato",
+  "type": "phrase",
+  "transcription": "/ˈdʒækɪt pəˈteɪtoʊ/",
+  "meanings": [
+    {
+      "translations": [
+        "картофель, запечённый в кожуре"
+      ],
+      "description": "Британское название запечённой целиком картофелины.",
+      "examples": [
+        {
+          "en": "I'd like a jacket potato with cheese.",
+          "ru": "Я бы хотел запечённую картофелину с сыром."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

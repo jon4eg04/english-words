@@ -1,0 +1,24 @@
+{
+  "word": "swath",
+  "type": "noun",
+  "transcription": "/swɑːθ/",
+  "meanings": [
+    {
+      "translations": [
+        "широкая полоса",
+        "обширная часть",
+        "большой массив"
+      ],
+      "description": "В переносном смысле большой охват; также swathe.",
+      "examples": [
+        {
+          "en": "A swath of examples supports the argument.",
+          "ru": "Множество примеров подкрепляет этот аргумент."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,22 @@
+{
+  "word": "overdraft",
+  "type": "noun",
+  "transcription": "/ˈoʊvərdræft/",
+  "meanings": [
+    {
+      "translations": [
+        "овердрафт"
+      ],
+      "description": "Возможность или результат расходования денег сверх остатка на счёте.",
+      "examples": [
+        {
+          "en": "My account is in overdraft.",
+          "ru": "У меня минус на счёте."
+        }
+      ]
+    }
+  ],
+  "register": "financial",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

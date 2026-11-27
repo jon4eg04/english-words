@@ -1,0 +1,36 @@
+{
+  "word": "net",
+  "type": "word",
+  "transcription": "/net/",
+  "meanings": [
+    {
+      "translations": [
+        "чистый",
+        "за вычетом удержаний"
+      ],
+      "description": "В финансовом контексте противопоставляется gross.",
+      "examples": [
+        {
+          "en": "Is that gross or net?",
+          "ru": "Это до налогов или на руки?"
+        }
+      ]
+    },
+    {
+      "translations": [
+        "сеть",
+        "сетка"
+      ],
+      "description": "Переплетённые нити или структура в виде сетки.",
+      "examples": [
+        {
+          "en": "The ball hit the net.",
+          "ru": "Мяч попал в сетку."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

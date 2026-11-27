@@ -1,0 +1,22 @@
+{
+  "word": "humidity",
+  "type": "noun",
+  "transcription": "/hjuːˈmɪdəti/",
+  "meanings": [
+    {
+      "translations": [
+        "влажность воздуха"
+      ],
+      "description": "Количество водяного пара в воздухе.",
+      "examples": [
+        {
+          "en": "The humidity is high today.",
+          "ru": "Сегодня высокая влажность."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

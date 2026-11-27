@@ -1,0 +1,23 @@
+{
+  "word": "limb",
+  "type": "noun",
+  "transcription": "/lɪm/",
+  "meanings": [
+    {
+      "translations": [
+        "конечность",
+        "ветвь дерева"
+      ],
+      "description": "Рука или нога человека или животного; крупная ветка.",
+      "examples": [
+        {
+          "en": "He injured a limb.",
+          "ru": "Он повредил конечность."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

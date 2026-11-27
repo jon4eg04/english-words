@@ -1,0 +1,36 @@
+{
+  "word": "comeback",
+  "type": "noun",
+  "transcription": "/ˈkʌmbæk/",
+  "meanings": [
+    {
+      "translations": [
+        "возвращение",
+        "возрождение"
+      ],
+      "description": "Возвращение к успеху после перерыва или неудачи.",
+      "examples": [
+        {
+          "en": "She's making a comeback.",
+          "ru": "Она возвращается к успеху."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "остроумный ответ",
+        "ответный подкол"
+      ],
+      "description": "Реплика в ответ на шутку или оскорбление.",
+      "examples": [
+        {
+          "en": "That was a good comeback.",
+          "ru": "Хорошо ты ему ответил."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

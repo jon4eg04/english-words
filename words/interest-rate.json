@@ -1,0 +1,22 @@
+{
+  "word": "interest rate",
+  "type": "phrase",
+  "transcription": "/ˈɪntrəst reɪt/",
+  "meanings": [
+    {
+      "translations": [
+        "процентная ставка"
+      ],
+      "description": "Процент, начисляемый на кредит или вклад.",
+      "examples": [
+        {
+          "en": "The interest rate is too high.",
+          "ru": "Процентная ставка слишком высокая."
+        }
+      ]
+    }
+  ],
+  "register": "financial",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

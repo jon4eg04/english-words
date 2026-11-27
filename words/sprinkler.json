@@ -1,0 +1,23 @@
+{
+  "word": "sprinkler",
+  "type": "noun",
+  "transcription": "/ˈsprɪŋklər/",
+  "meanings": [
+    {
+      "translations": [
+        "разбрызгиватель",
+        "ороситель"
+      ],
+      "description": "Устройство, разбрызгивающее воду.",
+      "examples": [
+        {
+          "en": "He fixes the sprinklers.",
+          "ru": "Он чинит оросители."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

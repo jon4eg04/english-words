@@ -1,0 +1,23 @@
+{
+  "word": "shag",
+  "type": "verb",
+  "transcription": "/ʃæɡ/",
+  "meanings": [
+    {
+      "translations": [
+        "трахаться",
+        "заниматься сексом"
+      ],
+      "description": "Преимущественно британский разговорный сленг; shagging — форма на -ing.",
+      "examples": [
+        {
+          "en": "They were shagging.",
+          "ru": "Они трахались."
+        }
+      ]
+    }
+  ],
+  "register": "vulgar",
+  "level": null,
+  "added_at": "2026-11-27"
+}

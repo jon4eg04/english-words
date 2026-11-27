@@ -1,0 +1,23 @@
+{
+  "word": "habitual would",
+  "type": "grammar",
+  "transcription": "/wʊd/",
+  "meanings": [
+    {
+      "translations": [
+        "бывало",
+        "регулярно делал"
+      ],
+      "description": "Would может описывать повторявшиеся действия в прошлом; частота определяется контекстом.",
+      "examples": [
+        {
+          "en": "When I was a kid, I would play outside.",
+          "ru": "В детстве я обычно играл на улице."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

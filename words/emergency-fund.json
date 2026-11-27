@@ -1,0 +1,23 @@
+{
+  "word": "emergency fund",
+  "type": "phrase",
+  "transcription": "/ɪˈmɜːrdʒənsi fʌnd/",
+  "meanings": [
+    {
+      "translations": [
+        "финансовая подушка",
+        "резервный фонд"
+      ],
+      "description": "Сбережения на случай непредвиденных расходов.",
+      "examples": [
+        {
+          "en": "Build an emergency fund.",
+          "ru": "Создай финансовую подушку."
+        }
+      ]
+    }
+  ],
+  "register": "financial",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

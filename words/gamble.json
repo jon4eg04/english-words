@@ -1,0 +1,23 @@
+{
+  "word": "gamble",
+  "type": "verb",
+  "transcription": "/ˈɡæmbəl/",
+  "meanings": [
+    {
+      "translations": [
+        "играть в азартные игры",
+        "рисковать"
+      ],
+      "description": "Ставить деньги на случайный или неопределённый исход.",
+      "examples": [
+        {
+          "en": "He gambles on slot machines.",
+          "ru": "Он играет на игровых автоматах."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

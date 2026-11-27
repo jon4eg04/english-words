@@ -1,0 +1,22 @@
+{
+  "word": "waffle",
+  "type": "noun",
+  "transcription": "/ˈwɑːfəl/",
+  "meanings": [
+    {
+      "translations": [
+        "вафля"
+      ],
+      "description": "Выпечка с характерным рисунком.",
+      "examples": [
+        {
+          "en": "I'd like a waffle.",
+          "ru": "Я бы хотел вафлю."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "added_at": "2026-11-27"
+}

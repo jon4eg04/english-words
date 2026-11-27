@@ -1,0 +1,24 @@
+{
+  "word": "left and right",
+  "type": "idiom",
+  "transcription": "/left ənd raɪt/",
+  "meanings": [
+    {
+      "translations": [
+        "направо и налево",
+        "один за другим",
+        "повсюду"
+      ],
+      "description": "О частых или многочисленных событиях.",
+      "examples": [
+        {
+          "en": "He's getting diagnosed with things left and right.",
+          "ru": "Ему ставят диагноз за диагнозом."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

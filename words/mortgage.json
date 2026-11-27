@@ -1,0 +1,23 @@
+{
+  "word": "mortgage",
+  "type": "noun",
+  "transcription": "/ˈmɔːrɡɪdʒ/",
+  "meanings": [
+    {
+      "translations": [
+        "ипотека",
+        "ипотечный кредит"
+      ],
+      "description": "Кредит под залог недвижимости.",
+      "examples": [
+        {
+          "en": "They have a mortgage.",
+          "ru": "У них ипотека."
+        }
+      ]
+    }
+  ],
+  "register": "financial",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

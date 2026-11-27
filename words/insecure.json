@@ -1,0 +1,23 @@
+{
+  "word": "insecure",
+  "type": "adjective",
+  "transcription": "/ˌɪnsɪˈkjʊr/",
+  "meanings": [
+    {
+      "translations": [
+        "неуверенный в себе",
+        "закомплексованный"
+      ],
+      "description": "Испытывающий неуверенность в себе или отношениях.",
+      "examples": [
+        {
+          "en": "She's insecure about her looks.",
+          "ru": "Она комплексует из-за внешности."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

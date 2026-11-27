@@ -1,0 +1,23 @@
+{
+  "word": "grin",
+  "type": "word",
+  "transcription": "/ɡrɪn/",
+  "meanings": [
+    {
+      "translations": [
+        "широкая улыбка",
+        "широко улыбаться"
+      ],
+      "description": "Улыбка, часто с обнажёнными зубами.",
+      "examples": [
+        {
+          "en": "He grinned at me.",
+          "ru": "Он широко мне улыбнулся."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

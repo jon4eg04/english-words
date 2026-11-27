@@ -1,0 +1,22 @@
+{
+  "word": "bankruptcy",
+  "type": "noun",
+  "transcription": "/ˈbæŋkrəptsi/",
+  "meanings": [
+    {
+      "translations": [
+        "банкротство"
+      ],
+      "description": "Юридическая процедура или состояние неплатёжеспособности.",
+      "examples": [
+        {
+          "en": "They filed for bankruptcy.",
+          "ru": "Они подали заявление о банкротстве."
+        }
+      ]
+    }
+  ],
+  "register": "financial",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

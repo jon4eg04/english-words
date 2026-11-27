@@ -1,0 +1,36 @@
+{
+  "word": "wank",
+  "type": "verb",
+  "transcription": "/wæŋk/",
+  "meanings": [
+    {
+      "translations": [
+        "дрочить",
+        "мастурбировать"
+      ],
+      "description": "Преимущественно британский сленг.",
+      "examples": [
+        {
+          "en": "He had a wank.",
+          "ru": "Он подрочил."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "wanker — мудак",
+        "придурок"
+      ],
+      "description": "Британское оскорбление, производное от wank.",
+      "examples": [
+        {
+          "en": "He called him a wanker.",
+          "ru": "Он назвал его мудаком."
+        }
+      ]
+    }
+  ],
+  "register": "vulgar",
+  "level": null,
+  "added_at": "2026-11-27"
+}

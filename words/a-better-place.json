@@ -1,0 +1,23 @@
+{
+  "word": "a better place",
+  "type": "phrase",
+  "transcription": "/ə ˈbetər pleɪs/",
+  "meanings": [
+    {
+      "translations": [
+        "место получше",
+        "лучший мир"
+      ],
+      "description": "Буквальное значение; в контексте смерти — эвфемизм, особенно в выражениях go to/be in a better place.",
+      "examples": [
+        {
+          "en": "He's in a better place now.",
+          "ru": "Он теперь в лучшем мире."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

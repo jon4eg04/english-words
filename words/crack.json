@@ -1,0 +1,36 @@
+{
+  "word": "crack",
+  "type": "noun",
+  "transcription": "/kræk/",
+  "meanings": [
+    {
+      "translations": [
+        "крэк",
+        "крэк-кокаин"
+      ],
+      "description": "Курительная форма кокаина; также общеупотребительное слово с другими значениями.",
+      "examples": [
+        {
+          "en": "He was addicted to crack.",
+          "ru": "У него была зависимость от крэка."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "трещина",
+        "треск"
+      ],
+      "description": "Разлом или резкий звук.",
+      "examples": [
+        {
+          "en": "There's a crack in the wall.",
+          "ru": "В стене трещина."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,24 @@
+{
+  "word": "that's not gonna cut it",
+  "type": "idiom",
+  "transcription": "/ðæts nɑːt ˈɡʌnə kʌt ɪt/",
+  "meanings": [
+    {
+      "translations": [
+        "так не пойдёт",
+        "этого недостаточно",
+        "этого не хватит"
+      ],
+      "description": "Что-то не соответствует требованиям или не позволяет достичь результата.",
+      "examples": [
+        {
+          "en": "An apology isn't gonna cut it.",
+          "ru": "Одних извинений недостаточно."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

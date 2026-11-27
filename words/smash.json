@@ -1,0 +1,36 @@
+{
+  "word": "smash",
+  "type": "verb",
+  "transcription": "/smæʃ/",
+  "meanings": [
+    {
+      "translations": [
+        "разбить",
+        "разгромить"
+      ],
+      "description": "Сильно ударить или разрушить; в сленге также может означать секс.",
+      "examples": [
+        {
+          "en": "He smashed the window.",
+          "ru": "Он разбил окно."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "переспать",
+        "трахаться"
+      ],
+      "description": "Грубоватый разговорный сленг; зависит от контекста.",
+      "examples": [
+        {
+          "en": "He used smash as slang for sex.",
+          "ru": "Он употребил smash как сленг для секса."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

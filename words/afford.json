@@ -1,0 +1,22 @@
+{
+  "word": "afford",
+  "type": "verb",
+  "transcription": "/əˈfɔːrd/",
+  "meanings": [
+    {
+      "translations": [
+        "позволить себе"
+      ],
+      "description": "Иметь достаточно денег, времени или ресурсов.",
+      "examples": [
+        {
+          "en": "I can't afford it.",
+          "ru": "Я не могу себе этого позволить."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

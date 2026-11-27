@@ -1,0 +1,23 @@
+{
+  "word": "feud",
+  "type": "noun",
+  "transcription": "/fjuːd/",
+  "meanings": [
+    {
+      "translations": [
+        "вражда",
+        "затяжной конфликт"
+      ],
+      "description": "Длительный конфликт между людьми или группами.",
+      "examples": [
+        {
+          "en": "They had a family feud.",
+          "ru": "У них была семейная вражда."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

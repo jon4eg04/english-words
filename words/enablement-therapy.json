@@ -1,0 +1,22 @@
+{
+  "word": "enablement therapy",
+  "type": "phrase",
+  "transcription": "/ɪˈneɪbəlmənt ˈθerəpi/",
+  "meanings": [
+    {
+      "translations": [
+        "терапия, потакающая проблемам"
+      ],
+      "description": "Саркастическая характеристика терапии, которая якобы оправдывает деструктивное поведение; не стандартное название метода.",
+      "examples": [
+        {
+          "en": "He described it as enablement therapy.",
+          "ru": "Он назвал это терапией, которая лишь потакает проблемам."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": null,
+  "added_at": "2026-11-27"
+}

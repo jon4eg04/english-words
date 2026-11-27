@@ -1,0 +1,23 @@
+{
+  "word": "accountability",
+  "type": "noun",
+  "transcription": "/əˌkaʊntəˈbɪləti/",
+  "meanings": [
+    {
+      "translations": [
+        "ответственность за действия",
+        "подотчётность"
+      ],
+      "description": "Готовность или обязанность отвечать за поступки и результат.",
+      "examples": [
+        {
+          "en": "Take accountability for your actions.",
+          "ru": "Возьми ответственность за свои поступки."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

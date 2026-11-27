@@ -1,0 +1,36 @@
+{
+  "word": "pot",
+  "type": "noun",
+  "transcription": "/pɑːt/",
+  "meanings": [
+    {
+      "translations": [
+        "марихуана",
+        "травка"
+      ],
+      "description": "Разговорное название каннабиса.",
+      "examples": [
+        {
+          "en": "Pot is legal in New Mexico.",
+          "ru": "В Нью-Мексико марихуана легальна."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "горшок",
+        "кастрюля"
+      ],
+      "description": "Ёмкость, например для готовки или растений.",
+      "examples": [
+        {
+          "en": "Put the soup in the pot.",
+          "ru": "Налей суп в кастрюлю."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

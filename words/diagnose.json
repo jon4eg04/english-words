@@ -1,0 +1,23 @@
+{
+  "word": "diagnose",
+  "type": "verb",
+  "transcription": "/ˈdaɪəɡnoʊz/",
+  "meanings": [
+    {
+      "translations": [
+        "диагностировать",
+        "поставить диагноз"
+      ],
+      "description": "Выявить заболевание или состояние. Diagnose someone with something.",
+      "examples": [
+        {
+          "en": "She was diagnosed with asthma.",
+          "ru": "У неё диагностировали астму."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

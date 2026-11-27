@@ -1,0 +1,23 @@
+{
+  "word": "FYP",
+  "type": "abbreviation",
+  "transcription": "/ˌef waɪ ˈpiː/",
+  "meanings": [
+    {
+      "translations": [
+        "лента рекомендаций",
+        "For You Page"
+      ],
+      "description": "Страница персональных рекомендаций TikTok.",
+      "examples": [
+        {
+          "en": "This came up on my FYP.",
+          "ru": "Это попалось мне в рекомендациях."
+        }
+      ]
+    }
+  ],
+  "register": "slang",
+  "level": null,
+  "added_at": "2026-11-27"
+}

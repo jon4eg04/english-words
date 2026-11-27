@@ -1,0 +1,22 @@
+{
+  "word": "mature adult",
+  "type": "phrase",
+  "transcription": "/məˈtʃʊr əˈdʌlt/",
+  "meanings": [
+    {
+      "translations": [
+        "зрелый взрослый человек"
+      ],
+      "description": "Взрослый человек зрелого возраста или психологически зрелый взрослый; точный возраст зависит от контекста.",
+      "examples": [
+        {
+          "en": "She's a mature adult.",
+          "ru": "Она зрелый взрослый человек."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

@@ -1,0 +1,22 @@
+{
+  "word": "AA",
+  "type": "abbreviation",
+  "transcription": "/ˌeɪ ˈeɪ/",
+  "meanings": [
+    {
+      "translations": [
+        "Анонимные алкоголики"
+      ],
+      "description": "Alcoholics Anonymous — сообщество взаимопомощи при алкогольной зависимости.",
+      "examples": [
+        {
+          "en": "I go to AA meetings.",
+          "ru": "Я хожу на встречи анонимных алкоголиков."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-27"
+}

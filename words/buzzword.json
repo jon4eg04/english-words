@@ -1,0 +1,23 @@
+{
+  "word": "buzzword",
+  "type": "noun",
+  "transcription": "/ˈbʌzwɜːrd/",
+  "meanings": [
+    {
+      "translations": [
+        "модное словечко",
+        "громкий термин"
+      ],
+      "description": "Популярный термин, нередко употребляемый без конкретного содержания.",
+      "examples": [
+        {
+          "en": "Stop using buzzwords.",
+          "ru": "Хватит бросаться модными словечками."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

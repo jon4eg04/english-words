@@ -1,0 +1,22 @@
+{
+  "word": "outstanding balance",
+  "type": "phrase",
+  "transcription": "/aʊtˈstændɪŋ ˈbæləns/",
+  "meanings": [
+    {
+      "translations": [
+        "непогашенный остаток задолженности"
+      ],
+      "description": "Сумма, которую ещё предстоит выплатить.",
+      "examples": [
+        {
+          "en": "Pay the outstanding balance.",
+          "ru": "Погаси остаток задолженности."
+        }
+      ]
+    }
+  ],
+  "register": "financial",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

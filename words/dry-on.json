@@ -1,0 +1,23 @@
+{
+  "word": "dry on",
+  "type": "phrase",
+  "transcription": "/draɪ ɑːn/",
+  "meanings": [
+    {
+      "translations": [
+        "засохнуть на",
+        "присохнуть к"
+      ],
+      "description": "О веществе или материале, высохшем на поверхности.",
+      "examples": [
+        {
+          "en": "The paint dried on his shirt.",
+          "ru": "Краска засохла на его рубашке."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-27"
+}

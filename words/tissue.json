@@ -1,0 +1,35 @@
+{
+  "word": "tissue",
+  "type": "noun",
+  "transcription": "/ˈtɪʃuː/",
+  "meanings": [
+    {
+      "translations": [
+        "бумажная салфетка",
+        "носовой платок"
+      ],
+      "description": "Мягкая одноразовая бумажная салфетка.",
+      "examples": [
+        {
+          "en": "Do you need a tissue?",
+          "ru": "Тебе нужна салфетка?"
+        }
+      ]
+    },
+    {
+      "translations": [
+        "биологическая ткань"
+      ],
+      "description": "Совокупность клеток организма.",
+      "examples": [
+        {
+          "en": "Muscle tissue can heal.",
+          "ru": "Мышечная ткань может восстанавливаться."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

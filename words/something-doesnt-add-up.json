@@ -1,0 +1,22 @@
+{
+  "word": "something doesn't add up",
+  "type": "idiom",
+  "transcription": "/ˈsʌmθɪŋ ˈdʌzənt æd ʌp/",
+  "meanings": [
+    {
+      "translations": [
+        "что-то не сходится"
+      ],
+      "description": "О противоречиях или подозрительной несогласованности.",
+      "examples": [
+        {
+          "en": "Something doesn't add up here.",
+          "ru": "Здесь что-то не сходится."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

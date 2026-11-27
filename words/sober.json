@@ -1,0 +1,36 @@
+{
+  "word": "sober",
+  "type": "adjective",
+  "transcription": "/ˈsoʊbər/",
+  "meanings": [
+    {
+      "translations": [
+        "трезвый",
+        "не употребляющий"
+      ],
+      "description": "Не находящийся под действием алкоголя или наркотиков; также о воздержании от употребления.",
+      "examples": [
+        {
+          "en": "I've been sober for three years.",
+          "ru": "Я уже три года не употребляю."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "рассудительный",
+        "трезвый"
+      ],
+      "description": "Серьёзная, здравомыслящая оценка.",
+      "examples": [
+        {
+          "en": "We need a sober assessment.",
+          "ru": "Нам нужна трезвая оценка."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

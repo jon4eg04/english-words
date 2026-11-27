@@ -1,0 +1,50 @@
+{
+  "word": "slot",
+  "type": "noun",
+  "transcription": "/slɑːt/",
+  "meanings": [
+    {
+      "translations": [
+        "прорезь",
+        "щель",
+        "паз",
+        "разъём"
+      ],
+      "description": "Узкое отверстие, предназначенное для вставки чего-либо.",
+      "examples": [
+        {
+          "en": "Insert the card into the slot.",
+          "ru": "Вставь карту в прорезь."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "игровой автомат"
+      ],
+      "description": "Slots — игровые автоматы или соответствующая азартная игра.",
+      "examples": [
+        {
+          "en": "She gambles on slots.",
+          "ru": "Она играет в игровые автоматы."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "временной интервал",
+        "место"
+      ],
+      "description": "Выделенное время или позиция.",
+      "examples": [
+        {
+          "en": "I booked a time slot.",
+          "ru": "Я забронировал время."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

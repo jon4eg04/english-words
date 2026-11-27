@@ -1,0 +1,38 @@
+{
+  "word": "generic",
+  "type": "adjective",
+  "transcription": "/dʒəˈnerɪk/",
+  "meanings": [
+    {
+      "translations": [
+        "типовой",
+        "обобщённый",
+        "шаблонный",
+        "заурядный"
+      ],
+      "description": "Не имеющий отличительных особенностей, относящийся к общему классу.",
+      "examples": [
+        {
+          "en": "That's a generic answer.",
+          "ru": "Это шаблонный ответ."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "небрендированный",
+        "дженерик"
+      ],
+      "description": "Например, лекарство без оригинального торгового названия.",
+      "examples": [
+        {
+          "en": "I bought a generic version.",
+          "ru": "Я купил небрендированный аналог."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

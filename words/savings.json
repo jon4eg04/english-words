@@ -1,0 +1,23 @@
+{
+  "word": "savings",
+  "type": "noun",
+  "transcription": "/ˈseɪvɪŋz/",
+  "meanings": [
+    {
+      "translations": [
+        "сбережения",
+        "накопления"
+      ],
+      "description": "Деньги, отложенные на будущее.",
+      "examples": [
+        {
+          "en": "She has no savings.",
+          "ru": "У неё нет накоплений."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-27"
+}

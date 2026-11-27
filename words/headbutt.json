@@ -1,0 +1,22 @@
+{
+  "word": "headbutt",
+  "type": "verb",
+  "transcription": "/ˈhedbʌt/",
+  "meanings": [
+    {
+      "translations": [
+        "ударить головой"
+      ],
+      "description": "Нанести удар головой; headbutted — прошедшее время.",
+      "examples": [
+        {
+          "en": "He headbutted the door.",
+          "ru": "Он ударил дверь головой."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-27"
+}

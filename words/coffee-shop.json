@@ -1,0 +1,22 @@
+{
+  "word": "coffee shop",
+  "type": "phrase",
+  "transcription": "/ˈkɔːfi ʃɑːp/",
+  "meanings": [
+    {
+      "translations": [
+        "кофейня"
+      ],
+      "description": "Обычная кофейня; в нидерландском контексте coffeeshop — заведение с разрешённой продажей каннабиса.",
+      "examples": [
+        {
+          "en": "Let's meet at a coffee shop.",
+          "ru": "Давай встретимся в кофейне."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "added_at": "2026-11-27"
+}

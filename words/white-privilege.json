@@ -1,0 +1,22 @@
+{
+  "word": "white privilege",
+  "type": "phrase",
+  "transcription": "/waɪt ˈprɪvəlɪdʒ/",
+  "meanings": [
+    {
+      "translations": [
+        "привилегии белых"
+      ],
+      "description": "Социальные преимущества, связываемые с принадлежностью к белому населению; не сексуальный эвфемизм сам по себе.",
+      "examples": [
+        {
+          "en": "They discussed white privilege.",
+          "ru": "Они обсуждали привилегии белых."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

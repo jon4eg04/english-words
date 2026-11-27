@@ -1,0 +1,23 @@
+{
+  "word": "implore",
+  "type": "verb",
+  "transcription": "/ɪmˈplɔːr/",
+  "meanings": [
+    {
+      "translations": [
+        "умолять",
+        "настоятельно просить"
+      ],
+      "description": "Сильная, эмоциональная просьба.",
+      "examples": [
+        {
+          "en": "I implore you to stop.",
+          "ru": "Я умоляю тебя остановиться."
+        }
+      ]
+    }
+  ],
+  "register": "formal",
+  "level": "C1",
+  "added_at": "2026-11-27"
+}

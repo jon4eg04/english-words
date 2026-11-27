@@ -1,0 +1,22 @@
+{
+  "word": "USS",
+  "type": "abbreviation",
+  "transcription": "/ˌjuː es ˈes/",
+  "meanings": [
+    {
+      "translations": [
+        "корабль Соединённых Штатов"
+      ],
+      "description": "United States Ship; префикс введённых в строй кораблей ВМС США.",
+      "examples": [
+        {
+          "en": "The USS Enterprise was an aircraft carrier.",
+          "ru": "USS Enterprise был авианосцем."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-27"
+}
