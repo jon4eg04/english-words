@@ -11,12 +11,120 @@
       "examples": [
         {
           "en": "He was sent to HMP Belmarsh.",
-          "ru": "Его отправили в тюрьму Белмарш."
+          "ru": "Его отправили в тюрьму Белмарш.",
+          "id": "british-prison-prefix-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "law"
+          ]
+        },
+        {
+          "en": "The documentary was filmed at HMP Wandsworth.",
+          "ru": "Документальный фильм сняли в тюрьме Уондсворт.",
+          "id": "british-prison-prefix-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "law"
+          ]
+        },
+        {
+          "en": "The report mentions HMP Wormwood Scrubs.",
+          "ru": "В отчёте упоминается тюрьма Уормвуд-Скрабс.",
+          "id": "british-prison-prefix-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "law"
+          ]
+        }
+      ],
+      "id": "british-prison-prefix",
+      "part_of_speech": "abbreviation",
+      "definition_en": "The abbreviation for His or Her Majesty's Prison, used in British prison names.",
+      "usage_ru": "Префикс названия британской тюрьмы. His/Her зависит от монарха.",
+      "patterns": [
+        {
+          "pattern_en": "HMP + prison name",
+          "explanation_ru": "префикс названия тюрьмы"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "HMS",
+          "word_id": "hms",
+          "difference_ru": "Корабль Его/Её Величества, не тюрьма."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "british-prison-prefix-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The news report says he was transferred to {{blank}} Wandsworth.",
+          "hint_ru": "Британский тюремный префикс.",
+          "answers": [
+            "HMP"
+          ],
+          "explanation_ru": "HMP расшифровывается как His/Her Majesty's Prison."
+        },
+        {
+          "id": "british-prison-prefix-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The abbreviation {{blank}} stands for His Majesty's Prison.",
+          "hint_ru": "Сокращение названия тюрем.",
+          "answers": [
+            "HMP"
+          ],
+          "explanation_ru": "Начальные буквы образуют HMP."
+        },
+        {
+          "id": "british-prison-prefix-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что HMP перед названием учреждения обозначает британскую тюрьму.",
+          "target_forms": [
+            "HMP"
+          ],
+          "sample_answers": [
+            "HMP stands for His Majesty's Prison."
+          ],
+          "grading": "open",
+          "explanation_ru": "Это префикс тюремных названий."
+        },
+        {
+          "id": "british-prison-prefix-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Какой префикс относится к британской тюрьме?",
+          "options": [
+            {
+              "id": "a",
+              "text": "HMP",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "HMS",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "USS",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "HMP — prison, HMS и USS относятся к кораблям."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

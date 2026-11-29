@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "He's a fictional character.",
-          "ru": "Он вымышленный персонаж."
+          "ru": "Он вымышленный персонаж.",
+          "id": "invented-in-a-story-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "entertainment"
+          ]
+        },
+        {
+          "en": "The book takes place in a fictional town.",
+          "ru": "Действие книги происходит в вымышленном городе.",
+          "id": "invented-in-a-story-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "entertainment"
+          ]
+        },
+        {
+          "en": "The detective is fictional, but the case is based on real events.",
+          "ru": "Детектив вымышленный, но дело основано на реальных событиях.",
+          "id": "invented-in-a-story-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "entertainment"
+          ]
+        }
+      ],
+      "id": "invented-in-a-story",
+      "part_of_speech": "adjective",
+      "definition_en": "Invented for a story rather than real.",
+      "usage_ru": "О героях, событиях и мирах художественного произведения.",
+      "patterns": [
+        {
+          "pattern_en": "fictional character",
+          "explanation_ru": "вымышленный персонаж"
+        },
+        {
+          "pattern_en": "fictional world",
+          "explanation_ru": "вымышленный мир"
+        }
+      ],
+      "forms": [
+        {
+          "form": "fiction",
+          "note_ru": "художественный вымысел"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "fictitious",
+          "word_id": null,
+          "difference_ru": "Чаще о вымышленном или подложном имени/факте."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "invented-in-a-story-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The film features a {{blank}} hero, not a historical figure.",
+          "hint_ru": "Вымышленный герой.",
+          "answers": [
+            "fictional"
+          ],
+          "explanation_ru": "Fictional характеризует художественный вымысел."
+        },
+        {
+          "id": "invented-in-a-story-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The village in the novel is completely {{blank}}.",
+          "hint_ru": "Полностью вымышленная.",
+          "answers": [
+            "fictional"
+          ],
+          "explanation_ru": "Прилагательное после is."
+        },
+        {
+          "id": "invented-in-a-story-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что персонаж фильма вымышленный, хотя похож на реального человека.",
+          "target_forms": [
+            "fictional"
+          ],
+          "sample_answers": [
+            "The character is fictional, even though he resembles a real person."
+          ],
+          "grading": "open",
+          "explanation_ru": "Fictional — вымышленный в художественном контексте."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

@@ -12,7 +12,103 @@
       "examples": [
         {
           "en": "I finished the first draft.",
-          "ru": "Я закончил первый черновик."
+          "ru": "Я закончил первый черновик.",
+          "id": "preliminary-text-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "writing"
+          ]
+        },
+        {
+          "en": "I'll send you a rough draft tonight.",
+          "ru": "Я пришлю черновой вариант сегодня вечером.",
+          "id": "preliminary-text-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "writing"
+          ]
+        },
+        {
+          "en": "The final version is shorter than the original draft.",
+          "ru": "Окончательный вариант короче первоначального черновика.",
+          "id": "preliminary-text-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "writing"
+          ]
+        }
+      ],
+      "id": "preliminary-text",
+      "part_of_speech": "noun",
+      "definition_en": "A version of a text that is not yet final.",
+      "usage_ru": "О письмах, договорах, статьях и других текстах. Draft также глагол составлять предварительный текст.",
+      "patterns": [
+        {
+          "pattern_en": "rough draft",
+          "explanation_ru": "черновой вариант"
+        },
+        {
+          "pattern_en": "revise a draft",
+          "explanation_ru": "переработать черновик"
+        }
+      ],
+      "forms": [
+        {
+          "form": "drafts",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "drafted",
+          "note_ru": "составил черновик"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "outline",
+          "word_id": null,
+          "difference_ru": "План текста, а draft — его предварительная версия."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "preliminary-text-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "This is only a {{blank}}, so feel free to suggest changes.",
+          "hint_ru": "Черновик.",
+          "answers": [
+            "draft"
+          ],
+          "explanation_ru": "A draft — версия, которую ещё можно править."
+        },
+        {
+          "id": "preliminary-text-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She saved two {{blank}} of the email.",
+          "hint_ru": "Два черновика.",
+          "answers": [
+            "drafts"
+          ],
+          "explanation_ru": "После two множественное число."
+        },
+        {
+          "id": "preliminary-text-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Сообщи, что отправишь первый черновик договора завтра.",
+          "target_forms": [
+            "draft"
+          ],
+          "sample_answers": [
+            "I'll send you the first draft of the contract tomorrow."
+          ],
+          "grading": "open",
+          "explanation_ru": "Draft of указывает на документ."
         }
       ]
     },
@@ -24,7 +120,100 @@
       "examples": [
         {
           "en": "There's a draft in here.",
-          "ru": "Здесь сквозняк."
+          "ru": "Здесь сквозняк.",
+          "id": "current-of-air-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "A cold draft came through the window.",
+          "ru": "Из окна тянуло холодом.",
+          "id": "current-of-air-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "I moved my chair away from the draft.",
+          "ru": "Я отодвинул стул от сквозняка.",
+          "id": "current-of-air-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "current-of-air",
+      "part_of_speech": "noun",
+      "definition_en": "A flow of air entering a room through an opening.",
+      "usage_ru": "Американское draft, британское draught. Часто неприятный прохладный воздух в помещении.",
+      "patterns": [
+        {
+          "pattern_en": "a cold draft",
+          "explanation_ru": "холодный сквозняк"
+        },
+        {
+          "pattern_en": "feel a draft",
+          "explanation_ru": "почувствовать сквозняк"
+        }
+      ],
+      "forms": [
+        {
+          "form": "draught",
+          "note_ru": "британское написание"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "breeze",
+          "word_id": null,
+          "difference_ru": "Лёгкий ветерок, не обязательно сквозняк в комнате."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "current-of-air-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Close the door, please. There's a cold {{blank}}.",
+          "hint_ru": "Сквозняк, американское написание.",
+          "answers": [
+            "draft"
+          ],
+          "explanation_ru": "A draft — поток воздуха в помещении."
+        },
+        {
+          "id": "current-of-air-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Can you feel the {{blank}} coming under the door?",
+          "hint_ru": "Сквозняк из-под двери, американское написание.",
+          "answers": [
+            "draft"
+          ],
+          "explanation_ru": "Feel a draft — почувствовать сквозняк."
+        },
+        {
+          "id": "current-of-air-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Попроси закрыть окно, потому что тянет сквозняком.",
+          "target_forms": [
+            "draft",
+            "draught"
+          ],
+          "sample_answers": [
+            "Could you close the window? There's a draft."
+          ],
+          "grading": "open",
+          "explanation_ru": "Draft — американский вариант."
         }
       ]
     },
@@ -37,7 +226,128 @@
       "examples": [
         {
           "en": "He was picked in the draft.",
-          "ru": "Его выбрали на драфте."
+          "ru": "Его выбрали на драфте.",
+          "id": "military-or-sports-selection-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "He was the first pick in the NBA draft.",
+          "ru": "Он был выбран первым на драфте НБА.",
+          "id": "military-or-sports-selection-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "The country introduced a military draft.",
+          "ru": "В стране ввели воинский призыв.",
+          "id": "military-or-sports-selection-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "sports"
+          ]
+        }
+      ],
+      "id": "military-or-sports-selection",
+      "part_of_speech": "noun",
+      "definition_en": "A system for selecting people for military service or professional sports teams.",
+      "usage_ru": "The draft в США — воинский призыв или спортивный отбор. Draft pick — выбор на спортивном драфте.",
+      "patterns": [
+        {
+          "pattern_en": "the NBA draft",
+          "explanation_ru": "драфт НБА"
+        },
+        {
+          "pattern_en": "draft pick",
+          "explanation_ru": "пик драфта"
+        },
+        {
+          "pattern_en": "the military draft",
+          "explanation_ru": "воинский призыв"
+        }
+      ],
+      "forms": [
+        {
+          "form": "drafted",
+          "note_ru": "призван или выбран на драфте"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "recruitment",
+          "word_id": null,
+          "difference_ru": "Набор вообще, draft — определённая процедура отбора."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "military-or-sports-selection-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The team selected him in the first round of the {{blank}}.",
+          "hint_ru": "Спортивный драфт.",
+          "answers": [
+            "draft"
+          ],
+          "explanation_ru": "The draft — процедура отбора игроков."
+        },
+        {
+          "id": "military-or-sports-selection-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Many people opposed the military {{blank}}.",
+          "hint_ru": "Воинский призыв, американский термин.",
+          "answers": [
+            "draft"
+          ],
+          "explanation_ru": "Military draft уточняет значение."
+        },
+        {
+          "id": "military-or-sports-selection-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Скажи, что клуб получил первый пик на драфте НБА.",
+          "target_forms": [
+            "draft",
+            "draft pick"
+          ],
+          "sample_answers": [
+            "The club had the first pick in the NBA draft."
+          ],
+          "grading": "open",
+          "explanation_ru": "Pick in the draft — номер выбора."
+        },
+        {
+          "id": "military-or-sports-selection-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Какое выражение означает воинский призыв?",
+          "options": [
+            {
+              "id": "b",
+              "text": "the NBA draft",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "a rough draft",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "the military draft",
+              "correct": true
+            }
+          ],
+          "explanation_ru": "Military задаёт военный контекст."
         }
       ]
     },
@@ -49,12 +359,107 @@
       "examples": [
         {
           "en": "I'd like a draft beer.",
-          "ru": "Я бы хотел разливное пиво."
+          "ru": "Я бы хотел разливное пиво.",
+          "id": "beer-on-tap-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "They have three draft beers on the menu.",
+          "ru": "В меню есть три сорта разливного пива.",
+          "id": "beer-on-tap-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "Is this beer available on draft?",
+          "ru": "Это пиво есть на розлив?",
+          "id": "beer-on-tap-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "beer-on-tap",
+      "part_of_speech": "adjective",
+      "definition_en": "Served from a keg or tap rather than from a bottle or can.",
+      "usage_ru": "Американское draft beer, британское draught beer. On draft — на розлив.",
+      "patterns": [
+        {
+          "pattern_en": "draft beer",
+          "explanation_ru": "разливное пиво"
+        },
+        {
+          "pattern_en": "on draft",
+          "explanation_ru": "на розлив"
+        }
+      ],
+      "forms": [
+        {
+          "form": "draught",
+          "note_ru": "британское написание"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "bottled beer",
+          "word_id": null,
+          "difference_ru": "Бутылочное пиво, не разливное."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "beer-on-tap-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "I'd prefer {{blank}} beer rather than a bottle.",
+          "hint_ru": "Разливное пиво, американское написание.",
+          "answers": [
+            "draft"
+          ],
+          "explanation_ru": "Draft перед beer уточняет способ подачи."
+        },
+        {
+          "id": "beer-on-tap-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Do you serve this lager on {{blank}}?",
+          "hint_ru": "На розлив, американское написание.",
+          "answers": [
+            "draft"
+          ],
+          "explanation_ru": "On draft — напиток из крана."
+        },
+        {
+          "id": "beer-on-tap-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси, какое у них разливное пиво.",
+          "target_forms": [
+            "draft beer",
+            "draft",
+            "draught beer"
+          ],
+          "sample_answers": [
+            "What draft beers do you have?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Draft beer — обычное американское сочетание."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

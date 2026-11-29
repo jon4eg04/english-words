@@ -12,7 +12,95 @@
       "examples": [
         {
           "en": "Collect your medicine from the dispensary.",
-          "ru": "Забери лекарство в пункте выдачи."
+          "ru": "Забери лекарство в пункте выдачи.",
+          "id": "medicine-dispensing-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The clinic has a small dispensary.",
+          "ru": "При клинике есть небольшой пункт выдачи лекарств.",
+          "id": "medicine-dispensing-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The nurse sent him to the hospital dispensary.",
+          "ru": "Медсестра направила его в больничный пункт выдачи лекарств.",
+          "id": "medicine-dispensing-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "medicine-dispensing",
+      "part_of_speech": "noun",
+      "definition_en": "A place in a medical facility where medicines are given out.",
+      "usage_ru": "О пункте выдачи препаратов при учреждении, не обязательно розничной аптеке.",
+      "patterns": [
+        {
+          "pattern_en": "hospital dispensary",
+          "explanation_ru": "пункт выдачи лекарств при больнице"
+        }
+      ],
+      "forms": [
+        {
+          "form": "dispensaries",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "pharmacy",
+          "word_id": null,
+          "difference_ru": "Аптека, dispensary подчёркивает функцию выдачи препаратов."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "medicine-dispensing-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Take this prescription to the hospital {{blank}}.",
+          "hint_ru": "Пункт выдачи лекарств.",
+          "answers": [
+            "dispensary"
+          ],
+          "explanation_ru": "Hospital dispensary указывает на место выдачи лекарств."
+        },
+        {
+          "id": "medicine-dispensing-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Several clinics have their own {{blank}}.",
+          "hint_ru": "Пункты выдачи лекарств, мн. число.",
+          "answers": [
+            "dispensaries"
+          ],
+          "explanation_ru": "Y меняется на ies."
+        },
+        {
+          "id": "medicine-dispensing-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни пациенту, где получить лекарства при клинике.",
+          "target_forms": [
+            "dispensary"
+          ],
+          "sample_answers": [
+            "Collect your medicine from the clinic's dispensary."
+          ],
+          "grading": "open",
+          "explanation_ru": "Collect from указывает место получения."
         }
       ]
     },
@@ -24,12 +112,106 @@
       "examples": [
         {
           "en": "There is a cannabis dispensary nearby.",
-          "ru": "Рядом есть магазин каннабиса."
+          "ru": "Рядом есть магазин каннабиса.",
+          "id": "cannabis-retailer-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "culture"
+          ]
+        },
+        {
+          "en": "The local law regulates cannabis dispensaries.",
+          "ru": "Местное законодательство регулирует магазины каннабиса.",
+          "id": "cannabis-retailer-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "culture"
+          ]
+        },
+        {
+          "en": "The sign identifies the business as a licensed dispensary.",
+          "ru": "На вывеске указано, что это лицензированный магазин каннабиса.",
+          "id": "cannabis-retailer-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "culture"
+          ]
+        }
+      ],
+      "id": "cannabis-retailer",
+      "part_of_speech": "noun",
+      "definition_en": "A store that sells cannabis under applicable licensing rules.",
+      "usage_ru": "В Северной Америке так называют регулируемые торговые точки каннабиса.",
+      "patterns": [
+        {
+          "pattern_en": "cannabis dispensary",
+          "explanation_ru": "магазин каннабиса"
+        },
+        {
+          "pattern_en": "licensed dispensary",
+          "explanation_ru": "лицензированный магазин"
+        }
+      ],
+      "forms": [
+        {
+          "form": "dispensaries",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "coffeeshop",
+          "word_id": "coffeeshop",
+          "difference_ru": "Нидерландский термин для особой категории заведений."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "cannabis-retailer-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The report discussed a licensed cannabis {{blank}}.",
+          "hint_ru": "Магазин каннабиса.",
+          "answers": [
+            "dispensary"
+          ],
+          "explanation_ru": "Cannabis уточняет значение."
+        },
+        {
+          "id": "cannabis-retailer-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The city limits the number of cannabis {{blank}}.",
+          "hint_ru": "Магазины каннабиса, мн. число.",
+          "answers": [
+            "dispensaries"
+          ],
+          "explanation_ru": "Множественное число dispensaries."
+        },
+        {
+          "id": "cannabis-retailer-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, что в американской статье речь о магазине каннабиса.",
+          "target_forms": [
+            "dispensary",
+            "cannabis dispensary"
+          ],
+          "sample_answers": [
+            "Here, dispensary means a cannabis store."
+          ],
+          "grading": "open",
+          "explanation_ru": "Контекст отличает это значение от медицинского."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -12,12 +12,113 @@
       "examples": [
         {
           "en": "They had a family feud.",
-          "ru": "У них была семейная вражда."
+          "ru": "У них была семейная вражда.",
+          "id": "long-running-conflict-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "The feud between the families lasted for years.",
+          "ru": "Вражда между семьями длилась годами.",
+          "id": "long-running-conflict-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "The musicians finally ended their public feud.",
+          "ru": "Музыканты наконец прекратили публичную вражду.",
+          "id": "long-running-conflict-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "long-running-conflict",
+      "part_of_speech": "noun",
+      "definition_en": "A long and often bitter disagreement between people or groups.",
+      "usage_ru": "Затяжная вражда, обычно длительнее отдельной ссоры.",
+      "patterns": [
+        {
+          "pattern_en": "a family feud",
+          "explanation_ru": "семейная вражда"
+        },
+        {
+          "pattern_en": "a feud with someone",
+          "explanation_ru": "вражда с кем-либо"
+        },
+        {
+          "pattern_en": "end a feud",
+          "explanation_ru": "прекратить вражду"
+        }
+      ],
+      "forms": [
+        {
+          "form": "feuds",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "feuding",
+          "note_ru": "враждующие"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "argument",
+          "word_id": null,
+          "difference_ru": "Отдельная ссора или спор, feud — длительная вражда."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "long-running-conflict-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Their bitter {{blank}} began over a business deal.",
+          "hint_ru": "Затяжная вражда.",
+          "answers": [
+            "feud"
+          ],
+          "explanation_ru": "A bitter feud — ожесточённый конфликт."
+        },
+        {
+          "id": "long-running-conflict-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The neighbours tried to end a long-running {{blank}}.",
+          "hint_ru": "Многолетняя вражда.",
+          "answers": [
+            "feud"
+          ],
+          "explanation_ru": "Long-running подчёркивает длительность."
+        },
+        {
+          "id": "long-running-conflict-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Расскажи, что между двумя комиками уже много лет продолжается вражда.",
+          "target_forms": [
+            "feud"
+          ],
+          "sample_answers": [
+            "There's been a feud between the two comedians for years."
+          ],
+          "grading": "open",
+          "explanation_ru": "Feud between указывает обе стороны."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

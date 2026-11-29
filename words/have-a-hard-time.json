@@ -12,12 +12,120 @@
       "examples": [
         {
           "en": "I had a hard time understanding him.",
-          "ru": "Мне было трудно его понять."
+          "ru": "Мне было трудно его понять.",
+          "id": "experience-difficulty-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "She has a hard time saying no.",
+          "ru": "Ей трудно отказывать.",
+          "id": "experience-difficulty-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "I'm having a hard time finding a job.",
+          "ru": "Мне трудно найти работу.",
+          "id": "experience-difficulty-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "experience-difficulty",
+      "part_of_speech": "verb phrase",
+      "definition_en": "To find an action or situation difficult.",
+      "usage_ru": "Have a hard time doing something. Время меняется через have.",
+      "patterns": [
+        {
+          "pattern_en": "have a hard time doing something",
+          "explanation_ru": "с трудом делать"
+        },
+        {
+          "pattern_en": "have a hard time with something",
+          "explanation_ru": "испытывать трудности с чем-либо"
+        }
+      ],
+      "forms": [
+        {
+          "form": "has a hard time",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "had a hard time",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "having a hard time",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "struggle to",
+          "word_id": null,
+          "difference_ru": "Похожий смысл, но struggle to + инфинитив."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I had a hard time to hear you.",
+          "correct_en": "I had a hard time hearing you.",
+          "explanation_ru": "После hard time требуется -ing."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "experience-difficulty-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "I had a {{blank}} understanding the accent.",
+          "hint_ru": "С трудом понимал, пропущена именная часть.",
+          "answers": [
+            "hard time"
+          ],
+          "explanation_ru": "Have a hard time + -ing."
+        },
+        {
+          "id": "experience-difficulty-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "He {{blank}} sleeping last night.",
+          "hint_ru": "Испытывал трудности, прошедшее время.",
+          "answers": [
+            "had a hard time"
+          ],
+          "explanation_ru": "Время выражается формой had, далее -ing."
+        },
+        {
+          "id": "experience-difficulty-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Объясни, что тебе трудно понимать быстрый английский на слух.",
+          "target_forms": [
+            "have a hard time",
+            "having a hard time"
+          ],
+          "sample_answers": [
+            "I have a hard time understanding fast English."
+          ],
+          "grading": "open",
+          "explanation_ru": "После hard time действие выражается через -ing."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

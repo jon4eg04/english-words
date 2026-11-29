@@ -12,12 +12,113 @@
       "examples": [
         {
           "en": "He gambles on slot machines.",
-          "ru": "Он играет на игровых автоматах."
+          "ru": "Он играет на игровых автоматах.",
+          "id": "bet-or-take-risk-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "He stopped gambling last year.",
+          "ru": "В прошлом году он перестал играть в азартные игры.",
+          "id": "bet-or-take-risk-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "Don't gamble with money you need for rent.",
+          "ru": "Не рискуй деньгами, которые нужны на аренду.",
+          "id": "bet-or-take-risk-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "bet-or-take-risk",
+      "part_of_speech": "verb",
+      "definition_en": "To risk money or something valuable on an uncertain outcome.",
+      "usage_ru": "Gamble on — делать ставку или рисковать в расчёте на результат; gamble with — рисковать чем-либо.",
+      "patterns": [
+        {
+          "pattern_en": "gamble on something",
+          "explanation_ru": "ставить на что-то"
+        },
+        {
+          "pattern_en": "gamble with money",
+          "explanation_ru": "рисковать деньгами"
+        }
+      ],
+      "forms": [
+        {
+          "form": "gambles",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "gambled",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "gambling",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "bet",
+          "word_id": null,
+          "difference_ru": "Сделать конкретную ставку, gamble — играть или рисковать в более широком смысле."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "bet-or-take-risk-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "She used to {{blank}} at casinos.",
+          "hint_ru": "Играть в азартные игры.",
+          "answers": [
+            "gamble"
+          ],
+          "explanation_ru": "Used to + начальная форма."
+        },
+        {
+          "id": "bet-or-take-risk-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "He lost his savings by {{blank}}.",
+          "hint_ru": "Играя в азартные игры.",
+          "answers": [
+            "gambling"
+          ],
+          "explanation_ru": "После by используется -ing."
+        },
+        {
+          "id": "bet-or-take-risk-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Объясни, что не хочешь рисковать деньгами, нужными для счетов.",
+          "target_forms": [
+            "gamble"
+          ],
+          "sample_answers": [
+            "I don't want to gamble with money I need for bills."
+          ],
+          "grading": "open",
+          "explanation_ru": "Gamble with подчёркивает риск."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

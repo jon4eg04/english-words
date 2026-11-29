@@ -12,12 +12,100 @@
       "examples": [
         {
           "en": "Let's get hibachi tonight.",
-          "ru": "Давай сегодня поедим в японском гриль-ресторане."
+          "ru": "Давай сегодня поедим в японском гриль-ресторане.",
+          "id": "grill-or-us-restaurant-style-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The chef prepared our meal at a hibachi restaurant.",
+          "ru": "Повар приготовил нам еду в ресторане формата хибати.",
+          "id": "grill-or-us-restaurant-style-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The guide describes a traditional charcoal hibachi.",
+          "ru": "Путеводитель описывает традиционную угольную жаровню хибати.",
+          "id": "grill-or-us-restaurant-style-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "grill-or-us-restaurant-style",
+      "part_of_speech": "noun",
+      "definition_en": "A small Japanese charcoal grill; in US dining, often a grill-style meal or restaurant.",
+      "usage_ru": "В США hibachi может означать ресторанный формат приготовления перед гостями, хотя технически плоская плита — teppanyaki.",
+      "patterns": [
+        {
+          "pattern_en": "hibachi grill",
+          "explanation_ru": "жаровня"
+        },
+        {
+          "pattern_en": "hibachi restaurant",
+          "explanation_ru": "ресторан такого формата"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "teppanyaki",
+          "word_id": null,
+          "difference_ru": "Приготовление на плоской металлической плите."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "grill-or-us-restaurant-style-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "We booked a table at a {{blank}} restaurant, where the chef cooks in front of guests.",
+          "hint_ru": "Американское название ресторанного формата.",
+          "answers": [
+            "hibachi"
+          ],
+          "explanation_ru": "Американское ресторанное употребление."
+        },
+        {
+          "id": "grill-or-us-restaurant-style-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The museum displays a traditional Japanese {{blank}}.",
+          "hint_ru": "Японская угольная жаровня.",
+          "answers": [
+            "hibachi"
+          ],
+          "explanation_ru": "В традиционном значении это тип жаровни."
+        },
+        {
+          "id": "grill-or-us-restaurant-style-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что в американском hibachi часто готовят прямо перед посетителями.",
+          "target_forms": [
+            "hibachi"
+          ],
+          "sample_answers": [
+            "At many US hibachi restaurants, chefs cook in front of guests."
+          ],
+          "grading": "open",
+          "explanation_ru": "Американское употребление не всегда совпадает с японским."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

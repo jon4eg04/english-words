@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "We saved for a down payment.",
-          "ru": "Мы накопили на первоначальный взнос."
+          "ru": "Мы накопили на первоначальный взнос.",
+          "id": "initial-payment-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "We made a 20 percent down payment on the house.",
+          "ru": "Мы внесли 20 процентов стоимости дома.",
+          "id": "initial-payment-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "A larger down payment can reduce the amount you borrow.",
+          "ru": "Больший первоначальный взнос может уменьшить сумму кредита.",
+          "id": "initial-payment-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "initial-payment",
+      "part_of_speech": "noun phrase",
+      "definition_en": "Money paid at the start of a purchase, with the rest paid later.",
+      "usage_ru": "Часть цены при покупке в кредит. Down payment on something.",
+      "patterns": [
+        {
+          "pattern_en": "make a down payment",
+          "explanation_ru": "внести первоначальный взнос"
+        },
+        {
+          "pattern_en": "save for a down payment",
+          "explanation_ru": "копить на взнос"
+        }
+      ],
+      "forms": [
+        {
+          "form": "down payments",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "deposit",
+          "word_id": null,
+          "difference_ru": "Может означать залог или предоплату, down payment — часть цены при финансировании покупки."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "initial-payment-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She put aside money for the {{blank}} on her car.",
+          "hint_ru": "Первоначальный взнос.",
+          "answers": [
+            "down payment"
+          ],
+          "explanation_ru": "Down payment on a purchase — взнос за конкретную покупку."
+        },
+        {
+          "id": "initial-payment-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "They made a {{blank}} before signing the loan agreement.",
+          "hint_ru": "Первоначальный взнос.",
+          "answers": [
+            "down payment"
+          ],
+          "explanation_ru": "Make a down payment — внести часть цены."
+        },
+        {
+          "id": "initial-payment-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Скажи, что копишь на первоначальный взнос за квартиру.",
+          "target_forms": [
+            "down payment"
+          ],
+          "sample_answers": [
+            "I'm saving for a down payment on an apartment."
+          ],
+          "grading": "open",
+          "explanation_ru": "Save for — копить на цель."
         }
       ]
     }
   ],
   "register": "financial",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

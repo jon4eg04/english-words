@@ -11,12 +11,100 @@
       "examples": [
         {
           "en": "The term gooning is internet slang.",
-          "ru": "Термин gooning — интернет-сленг."
+          "ru": "Термин gooning — интернет-сленг.",
+          "id": "internet-sexual-slang-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The article explains what gooning means in online slang.",
+          "ru": "Статья объясняет значение gooning в интернет-сленге.",
+          "id": "internet-sexual-slang-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The meme uses gooning as an exaggerated joke.",
+          "ru": "В меме gooning используется как преувеличенная шутка.",
+          "id": "internet-sexual-slang-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "internet-sexual-slang",
+      "part_of_speech": "noun",
+      "definition_en": "An internet slang term for prolonged masturbation or related obsessive behaviour.",
+      "usage_ru": "Вульгарный интернет-сленг, часто шутливое преувеличение. Не медицинский термин.",
+      "patterns": [
+        {
+          "pattern_en": "the term gooning",
+          "explanation_ru": "сленговый термин"
+        },
+        {
+          "pattern_en": "gooning memes",
+          "explanation_ru": "мемы с этим словом"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "goon",
+          "word_id": "goon",
+          "difference_ru": "Традиционное значение — громила или болван."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "internet-sexual-slang-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The vulgar internet term {{blank}} refers to prolonged masturbation.",
+          "hint_ru": "Сленговое название длительной мастурбации.",
+          "answers": [
+            "gooning"
+          ],
+          "explanation_ru": "Это отдельное интернет-употребление."
+        },
+        {
+          "id": "internet-sexual-slang-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "He looked up the meaning of {{blank}} after seeing the meme.",
+          "hint_ru": "Слово из мема о длительной мастурбации.",
+          "answers": [
+            "gooning"
+          ],
+          "explanation_ru": "Look up the meaning — посмотреть значение."
+        },
+        {
+          "id": "internet-sexual-slang-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, что gooning — интернет-сленг, а не диагноз.",
+          "target_forms": [
+            "gooning"
+          ],
+          "sample_answers": [
+            "Gooning is internet slang, not a medical diagnosis."
+          ],
+          "grading": "open",
+          "explanation_ru": "Важно обозначить регистр."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

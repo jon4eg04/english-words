@@ -12,12 +12,101 @@
       "examples": [
         {
           "en": "This came up on my FYP.",
-          "ru": "Это попалось мне в рекомендациях."
+          "ru": "Это попалось мне в рекомендациях.",
+          "id": "for-you-page-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "social-media"
+          ]
+        },
+        {
+          "en": "This joke keeps appearing on my FYP.",
+          "ru": "Эта шутка постоянно попадается мне в рекомендациях.",
+          "id": "for-you-page-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "social-media"
+          ]
+        },
+        {
+          "en": "My FYP is full of cooking videos.",
+          "ru": "Моя лента рекомендаций забита видео о готовке.",
+          "id": "for-you-page-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "social-media"
+          ]
+        }
+      ],
+      "id": "for-you-page",
+      "part_of_speech": "abbreviation",
+      "definition_en": "The personalized recommendation feed known as the For You Page.",
+      "usage_ru": "В TikTok FYP — For You Page. Часто on my FYP.",
+      "patterns": [
+        {
+          "pattern_en": "on my FYP",
+          "explanation_ru": "в моей ленте рекомендаций"
+        },
+        {
+          "pattern_en": "appear on someone's FYP",
+          "explanation_ru": "попасть в рекомендации"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "feed",
+          "word_id": null,
+          "difference_ru": "Любая лента, FYP — конкретная рекомендательная страница."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "for-you-page-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "I saw your video on my {{blank}}.",
+          "hint_ru": "Лента For You в TikTok, сокращение.",
+          "answers": [
+            "FYP"
+          ],
+          "explanation_ru": "On my FYP — обычное сочетание."
+        },
+        {
+          "id": "for-you-page-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The creator hopes the clip will appear on more people's {{blank}}.",
+          "hint_ru": "Лента рекомендаций, сокращение.",
+          "answers": [
+            "FYP",
+            "FYPs"
+          ],
+          "explanation_ru": "В этом контексте возможны FYP или FYPs."
+        },
+        {
+          "id": "for-you-page-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Расскажи, что ролик случайно попался тебе в рекомендациях TikTok.",
+          "target_forms": [
+            "FYP"
+          ],
+          "sample_answers": [
+            "The video came up on my FYP."
+          ],
+          "grading": "open",
+          "explanation_ru": "Come up on — появиться в ленте."
         }
       ]
     }
   ],
   "register": "slang",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

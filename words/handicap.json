@@ -13,12 +13,105 @@
       "examples": [
         {
           "en": "What's your golf handicap?",
-          "ru": "Какой у тебя гандикап в гольфе?"
+          "ru": "Какой у тебя гандикап в гольфе?",
+          "id": "disadvantage-or-sport-adjustment-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "Lack of experience can be a handicap.",
+          "ru": "Недостаток опыта может быть препятствием.",
+          "id": "disadvantage-or-sport-adjustment-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "Her golf handicap has improved.",
+          "ru": "Её гандикап в гольфе улучшился.",
+          "id": "disadvantage-or-sport-adjustment-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "sports"
+          ]
+        }
+      ],
+      "id": "disadvantage-or-sport-adjustment",
+      "part_of_speech": "noun",
+      "definition_en": "A disadvantage, or a numerical adjustment used to balance competition in some sports.",
+      "usage_ru": "В общем контексте препятствие; в гольфе показатель уровня игрока. О человеке избегай устаревших обозначений инвалидности.",
+      "patterns": [
+        {
+          "pattern_en": "a major handicap",
+          "explanation_ru": "серьёзное препятствие"
+        },
+        {
+          "pattern_en": "golf handicap",
+          "explanation_ru": "гольфовый гандикап"
+        }
+      ],
+      "forms": [
+        {
+          "form": "handicaps",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "disability",
+          "word_id": null,
+          "difference_ru": "Современное нейтральное слово для инвалидности."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "disadvantage-or-sport-adjustment-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Not speaking the language was a serious {{blank}} at first.",
+          "hint_ru": "Серьёзное препятствие.",
+          "answers": [
+            "handicap"
+          ],
+          "explanation_ru": "Handicap здесь невыгодное обстоятельство."
+        },
+        {
+          "id": "disadvantage-or-sport-adjustment-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He lowered his golf {{blank}} this year.",
+          "hint_ru": "Гандикап в гольфе.",
+          "answers": [
+            "handicap"
+          ],
+          "explanation_ru": "Golf handicap — показатель уровня игрока."
+        },
+        {
+          "id": "disadvantage-or-sport-adjustment-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси знакомого, какой у него гандикап в гольфе.",
+          "target_forms": [
+            "handicap"
+          ],
+          "sample_answers": [
+            "What's your current golf handicap?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Golf задаёт спортивное значение."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

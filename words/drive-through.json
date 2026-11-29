@@ -12,12 +12,112 @@
       "examples": [
         {
           "en": "We got coffee at the drive-through.",
-          "ru": "Мы взяли кофе, не выходя из машины."
+          "ru": "Мы взяли кофе, не выходя из машины.",
+          "id": "car-service-point-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The drive-through was busy this morning.",
+          "ru": "Утром у автораздачи было много машин.",
+          "id": "car-service-point-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "You can pick up your order at the drive-through window.",
+          "ru": "Можно забрать заказ у окна автообслуживания.",
+          "id": "car-service-point-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "car-service-point",
+      "part_of_speech": "noun",
+      "definition_en": "A place where customers are served without leaving their vehicles.",
+      "usage_ru": "Окно или полоса обслуживания автомобилистов. Drive-thru — распространённый вариант вывески.",
+      "patterns": [
+        {
+          "pattern_en": "go through the drive-through",
+          "explanation_ru": "проехать через зону автообслуживания"
+        },
+        {
+          "pattern_en": "drive-through window",
+          "explanation_ru": "окно автообслуживания"
+        }
+      ],
+      "forms": [
+        {
+          "form": "drive-thru",
+          "note_ru": "неформальное написание"
+        },
+        {
+          "form": "drive-throughs",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "takeout",
+          "word_id": null,
+          "difference_ru": "Еда навынос, не обязательно обслуживание из машины."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "car-service-point-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "We stayed in the car and ordered at the {{blank}}.",
+          "hint_ru": "Автораздача.",
+          "answers": [
+            "drive-through",
+            "drive-thru"
+          ],
+          "explanation_ru": "Обслуживание происходит из машины."
+        },
+        {
+          "id": "car-service-point-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The café has a {{blank}} window for drivers.",
+          "hint_ru": "Окно обслуживания автомобилистов.",
+          "answers": [
+            "drive-through",
+            "drive-thru"
+          ],
+          "explanation_ru": "Перед window термин служит определением."
+        },
+        {
+          "id": "car-service-point-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Предложи взять кофе, не выходя из машины.",
+          "target_forms": [
+            "drive-through",
+            "drive-thru"
+          ],
+          "sample_answers": [
+            "Let's get coffee at the drive-through."
+          ],
+          "grading": "open",
+          "explanation_ru": "At the drive-through обозначает место обслуживания."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -12,12 +12,113 @@
       "examples": [
         {
           "en": "The paint dried on his shirt.",
-          "ru": "Краска засохла на его рубашке."
+          "ru": "Краска засохла на его рубашке.",
+          "id": "dry-on-a-surface-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "Don't let the glue dry on your fingers.",
+          "ru": "Не дай клею засохнуть на пальцах.",
+          "id": "dry-on-a-surface-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "Mud had dried on the boots.",
+          "ru": "Грязь засохла на ботинках.",
+          "id": "dry-on-a-surface-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "dry-on-a-surface",
+      "part_of_speech": "verb phrase",
+      "definition_en": "To become dry while remaining on a surface.",
+      "usage_ru": "Обычное сочетание dry с предлогом on, не устойчивый фразовый глагол. Указывает поверхность.",
+      "patterns": [
+        {
+          "pattern_en": "dry on a surface",
+          "explanation_ru": "высохнуть на поверхности"
+        },
+        {
+          "pattern_en": "let paint dry on something",
+          "explanation_ru": "дать краске высохнуть на чём-либо"
+        }
+      ],
+      "forms": [
+        {
+          "form": "dries on",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "dried on",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "drying on",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "dry out",
+          "word_id": null,
+          "difference_ru": "Высохнуть или пересохнуть без обязательного указания поверхности."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "dry-on-a-surface-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The sauce {{blank}} the plate overnight.",
+          "hint_ru": "Засох на тарелке, прошлое.",
+          "answers": [
+            "dried on"
+          ],
+          "explanation_ru": "Dried — прошедшая форма, on указывает поверхность."
+        },
+        {
+          "id": "dry-on-a-surface-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Wipe the paint off before it {{blank}} the floor.",
+          "hint_ru": "Засохнет на полу, третье лицо.",
+          "answers": [
+            "dries on"
+          ],
+          "explanation_ru": "После before в таком придаточном употребляется Present Simple."
+        },
+        {
+          "id": "dry-on-a-surface-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Предупреди, что клей нельзя оставлять засыхать на столе.",
+          "target_forms": [
+            "dry on"
+          ],
+          "sample_answers": [
+            "Don't let the glue dry on the table."
+          ],
+          "grading": "open",
+          "explanation_ru": "Let + дополнение + начальная форма."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

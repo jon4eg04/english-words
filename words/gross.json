@@ -12,7 +12,122 @@
       "examples": [
         {
           "en": "What's your gross income?",
-          "ru": "Каков твой доход до вычетов?"
+          "ru": "Каков твой доход до вычетов?",
+          "id": "before-deductions-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "My gross salary is higher than my take-home pay.",
+          "ru": "Моя зарплата до вычетов больше суммы на руки.",
+          "id": "before-deductions-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The form asks for gross annual income.",
+          "ru": "В форме требуется годовой доход до вычетов.",
+          "id": "before-deductions-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "before-deductions",
+      "part_of_speech": "adjective",
+      "definition_en": "Calculated before taxes or other amounts are deducted.",
+      "usage_ru": "Финансовый gross противопоставляется net, сумма до удержаний, не на руки.",
+      "patterns": [
+        {
+          "pattern_en": "gross income",
+          "explanation_ru": "валовой доход"
+        },
+        {
+          "pattern_en": "gross salary",
+          "explanation_ru": "зарплата до вычетов"
+        },
+        {
+          "pattern_en": "gross pay",
+          "explanation_ru": "начисленная оплата"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "net",
+          "word_id": "net",
+          "difference_ru": "После вычетов, gross — до них."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "before-deductions-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Is that your {{blank}} pay before taxes?",
+          "hint_ru": "Оплата до налогов.",
+          "answers": [
+            "gross"
+          ],
+          "explanation_ru": "Gross обозначает сумму до удержаний."
+        },
+        {
+          "id": "before-deductions-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The company reported {{blank}} revenue before deductions.",
+          "hint_ru": "Валовая выручка до вычетов.",
+          "answers": [
+            "gross"
+          ],
+          "explanation_ru": "Gross перед названием суммы уточняет способ расчёта."
+        },
+        {
+          "id": "before-deductions-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси, указан доход до налогов или после вычетов.",
+          "target_forms": [
+            "gross"
+          ],
+          "sample_answers": [
+            "Is that your gross income or your net income?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Gross и net противопоставляются."
+        },
+        {
+          "id": "before-deductions-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Что означает gross salary?",
+          "options": [
+            {
+              "id": "c",
+              "text": "непогашенный долг",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "зарплата до удержаний",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "сумма на руки",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "Gross — до вычетов, net — после."
         }
       ]
     },
@@ -25,12 +140,124 @@
       "examples": [
         {
           "en": "That's gross.",
-          "ru": "Это мерзко."
+          "ru": "Это мерзко.",
+          "id": "disgusting-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The smell was really gross.",
+          "ru": "Запах был просто отвратительным.",
+          "id": "disgusting-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "That joke was gross, not funny.",
+          "ru": "Шутка была мерзкой, а не смешной.",
+          "id": "disgusting-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "disgusting",
+      "part_of_speech": "adjective",
+      "definition_en": "Very unpleasant or disgusting.",
+      "usage_ru": "Неформальная эмоциональная реакция на неприятный запах, вид или поведение.",
+      "patterns": [
+        {
+          "pattern_en": "that's gross",
+          "explanation_ru": "это мерзко"
+        },
+        {
+          "pattern_en": "look gross",
+          "explanation_ru": "выглядеть отвратительно"
+        }
+      ],
+      "forms": [
+        {
+          "form": "grosser",
+          "note_ru": "мерзее"
+        },
+        {
+          "form": "grossest",
+          "note_ru": "самый мерзкий"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "unpleasant",
+          "word_id": null,
+          "difference_ru": "Просто неприятный, gross выражает более сильное отвращение."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "disgusting-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Don't eat that! It looks {{blank}}.",
+          "hint_ru": "Отвратительно, разговорно.",
+          "answers": [
+            "gross"
+          ],
+          "explanation_ru": "Look gross — выглядеть мерзко."
+        },
+        {
+          "id": "disgusting-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The old food smelled {{blank}}.",
+          "hint_ru": "Мерзко пахла.",
+          "answers": [
+            "gross"
+          ],
+          "explanation_ru": "После smelled прилагательное."
+        },
+        {
+          "id": "disgusting-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Неформально скажи, что запах из холодильника отвратительный.",
+          "target_forms": [
+            "gross"
+          ],
+          "sample_answers": [
+            "The smell from the fridge is gross."
+          ],
+          "grading": "open",
+          "explanation_ru": "Gross выражает отвращение."
+        },
+        {
+          "id": "disgusting-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: Look at this mouldy sandwich.",
+          "prompt_ru": "Отреагируй с отвращением.",
+          "target_forms": [
+            "gross"
+          ],
+          "sample_answers": [
+            "Ugh, that's gross!"
+          ],
+          "grading": "open",
+          "explanation_ru": "Самостоятельная эмоциональная реакция."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

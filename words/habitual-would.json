@@ -12,12 +12,131 @@
       "examples": [
         {
           "en": "When I was a kid, I would play outside.",
-          "ru": "В детстве я обычно играл на улице."
+          "ru": "В детстве я обычно играл на улице.",
+          "id": "repeated-past-action-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "grammar"
+          ]
+        },
+        {
+          "en": "Every Sunday, we would visit my grandmother.",
+          "ru": "Каждое воскресенье мы навещали бабушку.",
+          "id": "repeated-past-action-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "grammar"
+          ]
+        },
+        {
+          "en": "After work, he would sit outside and read.",
+          "ru": "После работы он обычно сидел на улице и читал.",
+          "id": "repeated-past-action-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "grammar"
+          ]
+        }
+      ],
+      "id": "repeated-past-action",
+      "part_of_speech": "grammar construction",
+      "definition_en": "Would plus a base verb to describe actions repeated in the past.",
+      "usage_ru": "Нужен контекст прошлого. Обычно о повторяющихся действиях, а не состояниях.",
+      "patterns": [
+        {
+          "pattern_en": "when I was a child, I would + verb",
+          "explanation_ru": "в детстве я бывало делал"
+        },
+        {
+          "pattern_en": "every summer we would + verb",
+          "explanation_ru": "каждое лето мы регулярно делали"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "used to",
+          "word_id": null,
+          "difference_ru": "Описывает прошлые привычки и состояния, habitual would обычно о действиях."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "When I was young, I would own a bicycle.",
+          "correct_en": "When I was young, I used to own a bicycle.",
+          "explanation_ru": "Own описывает состояние владения."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "repeated-past-action-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "When we lived by the sea, we {{blank}} swim every morning.",
+          "hint_ru": "Бывало, плавали; habitual would.",
+          "answers": [
+            "would"
+          ],
+          "explanation_ru": "Would + начальная форма описывает повторявшееся действие."
+        },
+        {
+          "id": "repeated-past-action-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "As a child, she {{blank}} stories before bed every night.",
+          "hint_ru": "Бывало, рассказывала истории (habitual would).",
+          "answers": [
+            "would tell"
+          ],
+          "explanation_ru": "После would начальная форма без to."
+        },
+        {
+          "id": "repeated-past-action-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Вспомни, что летом в детстве каждый день играл на улице, используя habitual would.",
+          "target_forms": [
+            "would play",
+            "would"
+          ],
+          "sample_answers": [
+            "As a child, I would play outside every day in summer."
+          ],
+          "grading": "open",
+          "explanation_ru": "Контекст детства задаёт привычку."
+        },
+        {
+          "id": "repeated-past-action-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Как естественно описать состояние владения велосипедом в прошлом?",
+          "options": [
+            {
+              "id": "c",
+              "text": "I would to own a bike.",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "I used to own a bike.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "I would own a bike every day.",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "Used to описывает состояние, habitual would — действия."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

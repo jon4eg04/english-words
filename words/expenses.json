@@ -12,12 +12,115 @@
       "examples": [
         {
           "en": "List your monthly expenses.",
-          "ru": "Перечисли ежемесячные расходы."
+          "ru": "Перечисли ежемесячные расходы.",
+          "id": "money-spent-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "Rent is one of my biggest expenses.",
+          "ru": "Аренда — одна из моих крупнейших статей расходов.",
+          "id": "money-spent-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The company covers travel expenses.",
+          "ru": "Компания оплачивает расходы на поездки.",
+          "id": "money-spent-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "money-spent",
+      "part_of_speech": "plural noun",
+      "definition_en": "Money spent on goods, services or other needs.",
+      "usage_ru": "Во множественном числе о расходах за период. Expense — отдельная статья.",
+      "patterns": [
+        {
+          "pattern_en": "monthly expenses",
+          "explanation_ru": "ежемесячные расходы"
+        },
+        {
+          "pattern_en": "cover expenses",
+          "explanation_ru": "покрыть расходы"
+        },
+        {
+          "pattern_en": "reduce expenses",
+          "explanation_ru": "сократить расходы"
+        }
+      ],
+      "forms": [
+        {
+          "form": "expense",
+          "note_ru": "ед. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "income",
+          "word_id": "income",
+          "difference_ru": "Поступающие деньги, expenses — уходящие."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "My monthly expenses is high.",
+          "correct_en": "My monthly expenses are high.",
+          "explanation_ru": "Expenses — мн. число."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "money-spent-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "We're trying to reduce our monthly {{blank}}.",
+          "hint_ru": "Ежемесячные расходы.",
+          "answers": [
+            "expenses"
+          ],
+          "explanation_ru": "Reduce expenses — сократить траты."
+        },
+        {
+          "id": "money-spent-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Write down all your living {{blank}}.",
+          "hint_ru": "Все расходы на жизнь.",
+          "answers": [
+            "expenses"
+          ],
+          "explanation_ru": "Living expenses — расходы на повседневные нужды."
+        },
+        {
+          "id": "money-spent-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Спроси, сколько у собеседника ежемесячных расходов.",
+          "target_forms": [
+            "expenses"
+          ],
+          "sample_answers": [
+            "What are your monthly expenses?"
+          ],
+          "grading": "open",
+          "explanation_ru": "С expenses используется are."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

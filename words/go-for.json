@@ -13,12 +13,130 @@
       "examples": [
         {
           "en": "I'll go for the cheaper option.",
-          "ru": "Я выберу вариант подешевле."
+          "ru": "Я выберу вариант подешевле.",
+          "id": "choose-option-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "shopping"
+          ]
+        },
+        {
+          "en": "I'll go for the chicken, please.",
+          "ru": "Я возьму курицу, пожалуйста.",
+          "id": "choose-option-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "shopping"
+          ]
+        },
+        {
+          "en": "They went for a smaller apartment.",
+          "ru": "Они выбрали квартиру поменьше.",
+          "id": "choose-option-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "shopping"
+          ]
+        }
+      ],
+      "id": "choose-option",
+      "part_of_speech": "phrasal verb",
+      "definition_en": "To choose or decide to take a particular option.",
+      "usage_ru": "Неформальное go for + вариант при заказе, покупке или выборе плана.",
+      "patterns": [
+        {
+          "pattern_en": "go for the cheaper option",
+          "explanation_ru": "выбрать более дешёвый вариант"
+        }
+      ],
+      "forms": [
+        {
+          "form": "goes for",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "went for",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "going for",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "opt for",
+          "word_id": null,
+          "difference_ru": "Более формальное выражение выбора."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I went to for the blue one.",
+          "correct_en": "I went for the blue one.",
+          "explanation_ru": "Для значения выбора употребляется go for, без to."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "choose-option-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "I think I'll {{blank}} the green one.",
+          "hint_ru": "Выберу зелёный вариант.",
+          "answers": [
+            "go for"
+          ],
+          "explanation_ru": "После will начальная форма go."
+        },
+        {
+          "id": "choose-option-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "She {{blank}} the simpler design yesterday.",
+          "hint_ru": "Выбрала более простой дизайн, прошлое.",
+          "answers": [
+            "went for"
+          ],
+          "explanation_ru": "Went — прошедшая форма go."
+        },
+        {
+          "id": "choose-option-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "В кафе скажи, что остановился на салате.",
+          "target_forms": [
+            "go for"
+          ],
+          "sample_answers": [
+            "I'll go for the salad."
+          ],
+          "grading": "open",
+          "explanation_ru": "Go for естественно при выборе из меню."
+        },
+        {
+          "id": "choose-option-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: Which colour do you prefer, black or white?",
+          "prompt_ru": "Скажи, что выберешь чёрный.",
+          "target_forms": [
+            "go for"
+          ],
+          "sample_answers": [
+            "I'll go for black."
+          ],
+          "grading": "open",
+          "explanation_ru": "Go for выражает решение."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }
