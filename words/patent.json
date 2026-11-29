@@ -11,12 +11,113 @@
       "examples": [
         {
           "en": "They applied for a patent.",
-          "ru": "Они подали заявку на патент."
+          "ru": "Они подали заявку на патент.",
+          "id": "invention-right-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "law"
+          ]
+        },
+        {
+          "en": "The company holds a patent on the device.",
+          "ru": "Компания обладает патентом на устройство.",
+          "id": "invention-right-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "law"
+          ]
+        },
+        {
+          "en": "Her invention was protected by a patent.",
+          "ru": "Её изобретение было защищено патентом.",
+          "id": "invention-right-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "law"
+          ]
+        }
+      ],
+      "id": "invention-right",
+      "part_of_speech": "noun",
+      "definition_en": "A legal right giving an inventor control over certain uses of an invention for a limited time.",
+      "usage_ru": "Патент на изобретение. Apply for a patent — подать заявку, hold a patent — обладать патентом. Не автоматически защищает любую идею.",
+      "patterns": [
+        {
+          "pattern_en": "apply for a patent",
+          "explanation_ru": "подать заявку"
+        },
+        {
+          "pattern_en": "hold a patent",
+          "explanation_ru": "обладать патентом"
+        },
+        {
+          "pattern_en": "patent for an invention",
+          "explanation_ru": "патент на изобретение"
+        }
+      ],
+      "forms": [
+        {
+          "form": "patents",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "patented",
+          "note_ru": "запатентованный"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "copyright",
+          "word_id": null,
+          "difference_ru": "Охрана авторских произведений, patent относится к изобретениям."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "invention-right-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The inventor applied for a {{blank}} last year.",
+          "hint_ru": "Патент.",
+          "answers": [
+            "patent"
+          ],
+          "explanation_ru": "Apply for a patent — подать заявку."
+        },
+        {
+          "id": "invention-right-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The firm holds several {{blank}} related to battery design.",
+          "hint_ru": "Патенты, мн. число.",
+          "answers": [
+            "patents"
+          ],
+          "explanation_ru": "Several требует множественного числа."
+        },
+        {
+          "id": "invention-right-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что компания подала заявку на патент для нового устройства.",
+          "target_forms": [
+            "patent"
+          ],
+          "sample_answers": [
+            "The company applied for a patent for its new device."
+          ],
+          "grading": "open",
+          "explanation_ru": "Apply for обозначает заявку, не получение патента."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

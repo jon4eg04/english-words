@@ -13,12 +13,106 @@
       "examples": [
         {
           "en": "She has a penchant for expensive shoes.",
-          "ru": "У неё слабость к дорогой обуви."
+          "ru": "У неё слабость к дорогой обуви.",
+          "id": "strong-liking-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "He has a penchant for old movies.",
+          "ru": "Он питает особую слабость к старым фильмам.",
+          "id": "strong-liking-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "She developed a penchant for collecting maps.",
+          "ru": "У неё появилось пристрастие к коллекционированию карт.",
+          "id": "strong-liking-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "strong-liking",
+      "part_of_speech": "noun",
+      "definition_en": "A strong or regular liking for a particular activity or thing.",
+      "usage_ru": "Чаще письменное или несколько книжное выражение a penchant for + существительное или -ing.",
+      "patterns": [
+        {
+          "pattern_en": "have a penchant for something",
+          "explanation_ru": "иметь склонность к чему-либо"
+        },
+        {
+          "pattern_en": "a penchant for doing something",
+          "explanation_ru": "любить что-либо делать"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "preference",
+          "word_id": null,
+          "difference_ru": "Обычное предпочтение, penchant — выраженное устойчивое пристрастие."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "She has a penchant to travel.",
+          "correct_en": "She has a penchant for travelling.",
+          "explanation_ru": "После penchant обычно for + существительное или -ing."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "strong-liking-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "He has a {{blank}} for making dramatic entrances.",
+          "hint_ru": "Особое пристрастие.",
+          "answers": [
+            "penchant"
+          ],
+          "explanation_ru": "A penchant for + -ing."
+        },
+        {
+          "id": "strong-liking-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The writer's {{blank}} for long sentences is well known.",
+          "hint_ru": "Выраженная склонность к длинным предложениям.",
+          "answers": [
+            "penchant"
+          ],
+          "explanation_ru": "Possessive + penchant for."
+        },
+        {
+          "id": "strong-liking-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Опиши человека, который питает особую слабость к старой музыке.",
+          "target_forms": [
+            "penchant"
+          ],
+          "sample_answers": [
+            "She has a penchant for old music."
+          ],
+          "grading": "open",
+          "explanation_ru": "Penchant for обозначает устойчивое пристрастие."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

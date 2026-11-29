@@ -12,12 +12,134 @@
       "examples": [
         {
           "en": "Her outfit included pasties.",
-          "ru": "Частью её наряда были накладки на соски."
+          "ru": "Частью её наряда были накладки на соски.",
+          "id": "nipple-covers-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "clothing"
+          ]
+        },
+        {
+          "en": "The costume included decorative pasties.",
+          "ru": "В костюм входили декоративные накладки на соски.",
+          "id": "nipple-covers-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "clothing"
+          ]
+        },
+        {
+          "en": "The designer added pasties to the stage outfit.",
+          "ru": "Дизайнер добавил накладки на соски к сценическому наряду.",
+          "id": "nipple-covers-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "clothing"
+          ]
+        }
+      ],
+      "id": "nipple-covers",
+      "part_of_speech": "plural noun",
+      "definition_en": "Small coverings worn over the nipples, often as part of a costume.",
+      "usage_ru": "В этом значении обычно множественное pasties, произношение с /eɪ/. Не путать с британскими pasties — пирожками, обычно с /æ/. Контекст одежды и еды решает смысл.",
+      "patterns": [
+        {
+          "pattern_en": "wear pasties",
+          "explanation_ru": "носить накладки"
+        },
+        {
+          "pattern_en": "decorative pasties",
+          "explanation_ru": "декоративные накладки"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pasty",
+          "note_ru": "единичная накладка, менее частое употребление"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "pastry",
+          "word_id": "pastry",
+          "difference_ru": "Выпечка, а не накладка."
+        },
+        {
+          "word": "pasty",
+          "word_id": null,
+          "difference_ru": "В пищевом значении британский пирожок с начинкой."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "nipple-covers-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The costume had small decorative {{blank}} covering the nipples.",
+          "hint_ru": "Декоративные накладки, мн. число.",
+          "answers": [
+            "pasties"
+          ],
+          "explanation_ru": "Pasties здесь обозначают предмет одежды."
+        },
+        {
+          "id": "nipple-covers-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In this fashion article, {{blank}} means nipple covers, not baked food.",
+          "hint_ru": "Накладки на соски, английское мн. число.",
+          "answers": [
+            "pasties"
+          ],
+          "explanation_ru": "Контекст моды отличает это значение от пищевого."
+        },
+        {
+          "id": "nipple-covers-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что в описании сценического костюма pasties — накладки, а не выпечка.",
+          "target_forms": [
+            "pasties"
+          ],
+          "sample_answers": [
+            "Here, pasties are decorative nipple covers."
+          ],
+          "grading": "open",
+          "explanation_ru": "В данном контексте речь об одежде."
+        },
+        {
+          "id": "nipple-covers-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Какое слово в описании одежды обозначает накладки на соски?",
+          "options": [
+            {
+              "id": "b",
+              "text": "pastries",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "pension",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "pasties",
+              "correct": true
+            }
+          ],
+          "explanation_ru": "Pasties здесь накладки, pastries — выпечка."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

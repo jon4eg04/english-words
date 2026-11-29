@@ -11,12 +11,106 @@
       "examples": [
         {
           "en": "She earns a six-figure salary.",
-          "ru": "Она получает шестизначную годовую зарплату."
+          "ru": "Она получает шестизначную годовую зарплату.",
+          "id": "salary-six-digits-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The job offers a six-figure salary.",
+          "ru": "Работа предлагает шестизначную годовую зарплату.",
+          "id": "salary-six-digits-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "She negotiated a six-figure salary after her promotion.",
+          "ru": "После повышения она договорилась о шестизначной зарплате.",
+          "id": "salary-six-digits-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "salary-six-digits",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A salary whose yearly amount has six digits in the stated currency.",
+      "usage_ru": "В американском контексте обычно 100 000–999 999 долларов в год до удержаний, если не оговорено иное. Не обязательно ровно 100 000.",
+      "patterns": [
+        {
+          "pattern_en": "earn a six-figure salary",
+          "explanation_ru": "зарабатывать шестизначную годовую зарплату"
+        },
+        {
+          "pattern_en": "a six-figure income",
+          "explanation_ru": "шестизначный доход"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "monthly income",
+          "word_id": "monthly-income",
+          "difference_ru": "Доход за месяц, salary в этом выражении обычно годовой."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "He earns a six figures salary.",
+          "correct_en": "He earns a six-figure salary.",
+          "explanation_ru": "Перед существительным числительное используется в единственном числе и через дефис."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "salary-six-digits-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The position pays $120,000 a year, a {{blank}}.",
+          "hint_ru": "Шестизначная годовая зарплата.",
+          "answers": [
+            "six-figure salary"
+          ],
+          "explanation_ru": "120 000 — шестизначная сумма."
+        },
+        {
+          "id": "salary-six-digits-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He hopes to earn a {{blank}} within five years.",
+          "hint_ru": "Шестизначная годовая зарплата.",
+          "answers": [
+            "six-figure salary"
+          ],
+          "explanation_ru": "Earn a salary — получать зарплату."
+        },
+        {
+          "id": "salary-six-digits-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что новая должность предполагает шестизначную годовую зарплату.",
+          "target_forms": [
+            "six-figure salary"
+          ],
+          "sample_answers": [
+            "The new position offers a six-figure salary."
+          ],
+          "grading": "open",
+          "explanation_ru": "В американском контексте речь обычно о долларах за год."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

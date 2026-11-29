@@ -12,7 +12,112 @@
       "examples": [
         {
           "en": "He smashed the window.",
-          "ru": "Он разбил окно."
+          "ru": "Он разбил окно.",
+          "id": "break-or-defeat-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "The ball smashed through the window.",
+          "ru": "Мяч пробил окно.",
+          "id": "break-or-defeat-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "They smashed the previous record.",
+          "ru": "Они значительно улучшили предыдущий рекорд.",
+          "id": "break-or-defeat-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "sports"
+          ]
+        }
+      ],
+      "id": "break-or-defeat",
+      "part_of_speech": "verb",
+      "definition_en": "To break something forcefully or defeat someone by a large margin.",
+      "usage_ru": "Smash a window — разбить окно, smash a record — побить рекорд, smash a team — разгромить соперника, разговорно.",
+      "patterns": [
+        {
+          "pattern_en": "smash a glass",
+          "explanation_ru": "разбить стакан"
+        },
+        {
+          "pattern_en": "smash a record",
+          "explanation_ru": "побить рекорд"
+        },
+        {
+          "pattern_en": "smash into something",
+          "explanation_ru": "врезаться во что-либо"
+        }
+      ],
+      "forms": [
+        {
+          "form": "smashes",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "smashed",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "smashing",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "break",
+          "word_id": null,
+          "difference_ru": "Общий глагол «ломать», smash подчёркивает силу или сильное разрушение."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "break-or-defeat-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The falling rock {{blank}} the windshield.",
+          "hint_ru": "Разбил ветровое стекло, прошлое.",
+          "answers": [
+            "smashed"
+          ],
+          "explanation_ru": "Smashed подчёркивает сильный удар."
+        },
+        {
+          "id": "break-or-defeat-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She hopes to {{blank}} the world record.",
+          "hint_ru": "Побить мировой рекорд с заметным результатом.",
+          "answers": [
+            "smash"
+          ],
+          "explanation_ru": "Smash a record — значительно превзойти рекорд."
+        },
+        {
+          "id": "break-or-defeat-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что команда разгромила соперника со счётом 5:0.",
+          "target_forms": [
+            "smashed",
+            "smash"
+          ],
+          "sample_answers": [
+            "They smashed their opponents 5–0."
+          ],
+          "grading": "open",
+          "explanation_ru": "Разговорный спортивный контекст."
         }
       ]
     },
@@ -25,12 +130,105 @@
       "examples": [
         {
           "en": "He used smash as slang for sex.",
-          "ru": "Он употребил smash как сленг для секса."
+          "ru": "Он употребил smash как сленг для секса.",
+          "id": "sexual-slang-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The meme uses smash in a sexual sense.",
+          "ru": "В меме smash употребляется в сексуальном смысле.",
+          "id": "sexual-slang-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "She explained the slang phrase smash or pass.",
+          "ru": "Она объяснила сленговое выражение smash or pass.",
+          "id": "sexual-slang-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "sexual-slang",
+      "part_of_speech": "verb",
+      "definition_en": "A crude slang verb meaning to have sex with someone.",
+      "usage_ru": "Грубоватый сленг, особенно в интернет-выражении smash or pass. Может звучать объектирующе, не нейтральная лексика.",
+      "patterns": [
+        {
+          "pattern_en": "smash or pass",
+          "explanation_ru": "грубоватая игра или вопрос о сексуальном интересе"
+        }
+      ],
+      "forms": [
+        {
+          "form": "smashed",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "smashing",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "shag",
+          "word_id": "shag",
+          "difference_ru": "Британский грубоватый сексуальный глагол, smash — интернет-сленг."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "sexual-slang-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In the phrase {{blank}} or pass, the first word expresses sexual interest.",
+          "hint_ru": "Первое слово грубоватого интернет-выражения.",
+          "answers": [
+            "smash"
+          ],
+          "explanation_ru": "Smash or pass имеет сленговое, а не буквальное значение."
+        },
+        {
+          "id": "sexual-slang-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The comedian used the verb {{blank}} as crude slang for sex.",
+          "hint_ru": "Сленговый глагол со значением «переспать».",
+          "answers": [
+            "smash"
+          ],
+          "explanation_ru": "Контекст отличает это от «разбить»."
+        },
+        {
+          "id": "sexual-slang-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что smash в этом меме имеет грубоватое сексуальное значение.",
+          "target_forms": [
+            "smash"
+          ],
+          "sample_answers": [
+            "Here, smash is crude slang for having sex."
+          ],
+          "grading": "open",
+          "explanation_ru": "Регистр и контекст важнее буквального перевода."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

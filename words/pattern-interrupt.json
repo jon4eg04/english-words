@@ -12,12 +12,105 @@
       "examples": [
         {
           "en": "The sudden pause was a pattern interrupt.",
-          "ru": "Внезапная пауза нарушила привычный ход происходящего."
+          "ru": "Внезапная пауза нарушила привычный ход происходящего.",
+          "id": "disrupt-routine-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The unusual opening acted as a pattern interrupt.",
+          "ru": "Необычное начало нарушило привычный шаблон восприятия.",
+          "id": "disrupt-routine-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The speaker used a pattern interrupt to regain attention.",
+          "ru": "Выступающий прервал привычный ход выступления, чтобы вернуть внимание.",
+          "id": "disrupt-routine-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "disrupt-routine",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A technique or event that breaks an expected pattern and redirects attention.",
+      "usage_ru": "Выражение в маркетинге и некоторых психологических подходах, не единый строго определённый научный метод. Может обозначать неожиданный стимул.",
+      "patterns": [
+        {
+          "pattern_en": "use a pattern interrupt",
+          "explanation_ru": "прервать привычный сценарий"
+        },
+        {
+          "pattern_en": "an unexpected pattern interrupt",
+          "explanation_ru": "неожиданное нарушение шаблона"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pattern interrupts",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "interruption",
+          "word_id": null,
+          "difference_ru": "Любое прерывание, pattern interrupt подчёркивает разрыв привычного сценария."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "disrupt-routine-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The presenter used an unexpected question as a {{blank}}.",
+          "hint_ru": "Приём нарушения привычного шаблона.",
+          "answers": [
+            "pattern interrupt"
+          ],
+          "explanation_ru": "Выражение обозначает смену ожидаемого хода."
+        },
+        {
+          "id": "disrupt-routine-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "A sudden change of pace can serve as a {{blank}}.",
+          "hint_ru": "Прерывание паттерна для переключения внимания.",
+          "answers": [
+            "pattern interrupt"
+          ],
+          "explanation_ru": "Serve as — выполнять роль."
+        },
+        {
+          "id": "disrupt-routine-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, зачем оратор неожиданно поменял ритм выступления.",
+          "target_forms": [
+            "pattern interrupt"
+          ],
+          "sample_answers": [
+            "He used a pattern interrupt to regain the audience's attention."
+          ],
+          "grading": "open",
+          "explanation_ru": "Термин описывает разрыв привычного сценария."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

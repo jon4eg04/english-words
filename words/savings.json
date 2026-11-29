@@ -12,12 +12,110 @@
       "examples": [
         {
           "en": "She has no savings.",
-          "ru": "У неё нет накоплений."
+          "ru": "У неё нет накоплений.",
+          "id": "money-set-aside-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "She used her savings to buy a car.",
+          "ru": "Она использовала накопления, чтобы купить машину.",
+          "id": "money-set-aside-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "We keep our savings in a separate account.",
+          "ru": "Мы храним сбережения на отдельном счёте.",
+          "id": "money-set-aside-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "money-set-aside",
+      "part_of_speech": "plural noun",
+      "definition_en": "Money that has been saved rather than spent.",
+      "usage_ru": "Сбережения как накопленная сумма. My savings are..., a savings account — сберегательный счёт. Не обязательно резерв только на чрезвычайный случай.",
+      "patterns": [
+        {
+          "pattern_en": "personal savings",
+          "explanation_ru": "личные сбережения"
+        },
+        {
+          "pattern_en": "use your savings",
+          "explanation_ru": "использовать накопления"
+        },
+        {
+          "pattern_en": "savings account",
+          "explanation_ru": "сберегательный счёт"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "emergency fund",
+          "word_id": "emergency-fund",
+          "difference_ru": "Специальный резерв на непредвиденные расходы, savings — любые накопления."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "My savings is gone.",
+          "correct_en": "My savings are gone.",
+          "explanation_ru": "Savings — мн. число."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "money-set-aside-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "I don't want to spend all my {{blank}}.",
+          "hint_ru": "Все сбережения.",
+          "answers": [
+            "savings"
+          ],
+          "explanation_ru": "All my savings — накопленные деньги."
+        },
+        {
+          "id": "money-set-aside-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "He opened a {{blank}} account last week.",
+          "hint_ru": "Сберегательный счёт.",
+          "answers": [
+            "savings"
+          ],
+          "explanation_ru": "Savings account — устойчивое сочетание."
+        },
+        {
+          "id": "money-set-aside-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Объясни, что откладываешь деньги и не хочешь расходовать накопления.",
+          "target_forms": [
+            "savings"
+          ],
+          "sample_answers": [
+            "I'm trying not to spend my savings."
+          ],
+          "grading": "open",
+          "explanation_ru": "Savings обозначает уже накопленные деньги."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

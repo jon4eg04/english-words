@@ -14,7 +14,104 @@
       "examples": [
         {
           "en": "Insert the card into the slot.",
-          "ru": "Вставь карту в прорезь."
+          "ru": "Вставь карту в прорезь.",
+          "id": "narrow-opening-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "technology"
+          ]
+        },
+        {
+          "en": "The laptop has a memory card slot.",
+          "ru": "У ноутбука есть разъём для карты памяти.",
+          "id": "narrow-opening-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "technology"
+          ]
+        },
+        {
+          "en": "A coin fell into the slot.",
+          "ru": "Монета упала в прорезь.",
+          "id": "narrow-opening-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "technology"
+          ]
+        }
+      ],
+      "id": "narrow-opening",
+      "part_of_speech": "noun",
+      "definition_en": "A narrow opening or space designed to receive something.",
+      "usage_ru": "О прорези, щели, разъёме для карты, монеты или детали. Slot может также обозначать позицию для компонента.",
+      "patterns": [
+        {
+          "pattern_en": "card slot",
+          "explanation_ru": "прорезь для карты"
+        },
+        {
+          "pattern_en": "insert into the slot",
+          "explanation_ru": "вставить в прорезь"
+        },
+        {
+          "pattern_en": "memory card slot",
+          "explanation_ru": "разъём карты памяти"
+        }
+      ],
+      "forms": [
+        {
+          "form": "slots",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "wide opening",
+          "word_id": "wide-opening",
+          "difference_ru": "Широкий проём, slot обычно узкая прорезь."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "narrow-opening-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Insert the key card into the {{blank}}.",
+          "hint_ru": "Прорезь для карты.",
+          "answers": [
+            "slot"
+          ],
+          "explanation_ru": "Into the slot — внутрь узкого отверстия."
+        },
+        {
+          "id": "narrow-opening-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The device has two memory card {{blank}}.",
+          "hint_ru": "Разъёмы, мн. число.",
+          "answers": [
+            "slots"
+          ],
+          "explanation_ru": "Two требует мн. числа."
+        },
+        {
+          "id": "narrow-opening-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Скажи, что на устройстве есть разъём для карты памяти.",
+          "target_forms": [
+            "slot",
+            "memory card slot"
+          ],
+          "sample_answers": [
+            "The device has a memory card slot."
+          ],
+          "grading": "open",
+          "explanation_ru": "Slot обозначает место для вставки карты."
         }
       ]
     },
@@ -26,7 +123,100 @@
       "examples": [
         {
           "en": "She gambles on slots.",
-          "ru": "Она играет в игровые автоматы."
+          "ru": "Она играет в игровые автоматы.",
+          "id": "gambling-machine-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "entertainment"
+          ]
+        },
+        {
+          "en": "The casino replaced its old slot machines.",
+          "ru": "Казино заменило старые игровые автоматы.",
+          "id": "gambling-machine-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "entertainment"
+          ]
+        },
+        {
+          "en": "The documentary discusses the risks of playing slots.",
+          "ru": "Документальный фильм обсуждает риски игры на автоматах.",
+          "id": "gambling-machine-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "entertainment"
+          ]
+        }
+      ],
+      "id": "gambling-machine",
+      "part_of_speech": "noun",
+      "definition_en": "A gambling machine, often referred to as a slot machine or collectively as slots.",
+      "usage_ru": "В азартных играх a slot machine — отдельный автомат, slots — автоматы или вид игры. Не путать с временным интервалом или разъёмом.",
+      "patterns": [
+        {
+          "pattern_en": "slot machine",
+          "explanation_ru": "игровой автомат"
+        },
+        {
+          "pattern_en": "the slots",
+          "explanation_ru": "игровые автоматы"
+        }
+      ],
+      "forms": [
+        {
+          "form": "slots",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "gamble",
+          "word_id": "gamble",
+          "difference_ru": "Играть в азартные игры, slots — конкретный вид автоматов."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "gambling-machine-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The report examines addiction to {{blank}} machines.",
+          "hint_ru": "Игровые автоматы.",
+          "answers": [
+            "slot"
+          ],
+          "explanation_ru": "Slot machine — полное название автомата."
+        },
+        {
+          "id": "gambling-machine-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The article discusses people who lose money on {{blank}}.",
+          "hint_ru": "Игровые автоматы, разговорное мн. число.",
+          "answers": [
+            "slots"
+          ],
+          "explanation_ru": "Slots в контексте казино — вид азартной игры."
+        },
+        {
+          "id": "gambling-machine-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Нейтрально объясни, что в документальном фильме slots означает игровые автоматы.",
+          "target_forms": [
+            "slots",
+            "slot machines"
+          ],
+          "sample_answers": [
+            "Here, slots refers to slot machines."
+          ],
+          "grading": "open",
+          "explanation_ru": "Контекст азартных игр определяет значение."
         }
       ]
     },
@@ -39,12 +229,125 @@
       "examples": [
         {
           "en": "I booked a time slot.",
-          "ru": "Я забронировал время."
+          "ru": "Я забронировал время.",
+          "id": "allocated-time-or-position-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "We have a free slot at three o'clock.",
+          "ru": "У нас есть свободное окно в три часа.",
+          "id": "allocated-time-or-position-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "The band was given the final slot in the programme.",
+          "ru": "Группе выделили последнее место в программе.",
+          "id": "allocated-time-or-position-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "work"
+          ]
+        }
+      ],
+      "id": "allocated-time-or-position",
+      "part_of_speech": "noun",
+      "definition_en": "A particular amount of time or an available position reserved for something.",
+      "usage_ru": "Time slot — промежуток времени для записи, appointment slot — время приёма. Slot может означать место в программе или списке.",
+      "patterns": [
+        {
+          "pattern_en": "book a time slot",
+          "explanation_ru": "забронировать время"
+        },
+        {
+          "pattern_en": "an available slot",
+          "explanation_ru": "свободное время"
+        },
+        {
+          "pattern_en": "morning slot",
+          "explanation_ru": "утреннее окно"
+        }
+      ],
+      "forms": [
+        {
+          "form": "slots",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "appointment",
+          "word_id": null,
+          "difference_ru": "Сама встреча или приём, slot — выделенное время или место."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "allocated-time-or-position-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Do you have an available {{blank}} tomorrow morning?",
+          "hint_ru": "Свободное окно для записи.",
+          "answers": [
+            "slot"
+          ],
+          "explanation_ru": "Available slot — свободный интервал."
+        },
+        {
+          "id": "allocated-time-or-position-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "I reserved two time {{blank}} for interviews.",
+          "hint_ru": "Два временных интервала.",
+          "answers": [
+            "slots"
+          ],
+          "explanation_ru": "Two требует мн. числа."
+        },
+        {
+          "id": "allocated-time-or-position-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси, есть ли свободное время для записи в четверг.",
+          "target_forms": [
+            "slot",
+            "time slot"
+          ],
+          "sample_answers": [
+            "Is there an available slot on Thursday?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Slot — окно в расписании."
+        },
+        {
+          "id": "allocated-time-or-position-dialogue",
+          "type": "dialogue",
+          "level": "B2",
+          "context_en": "A: I'm fully booked today.",
+          "prompt_ru": "Спроси, есть ли свободное время завтра.",
+          "target_forms": [
+            "slot"
+          ],
+          "sample_answers": [
+            "Do you have a free slot tomorrow?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Free slot — свободное окно."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

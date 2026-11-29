@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "She works as a professional cuddler.",
-          "ru": "Она работает профессиональным обнимальщиком."
+          "ru": "Она работает профессиональным обнимальщиком.",
+          "id": "paid-platonic-touch-provider-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "The interview featured a professional cuddler.",
+          "ru": "В интервью участвовал профессиональный обнимальщик.",
+          "id": "paid-platonic-touch-provider-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "Professional cuddlers may set clear boundaries before sessions.",
+          "ru": "Профессиональные обнимальщики могут заранее оговаривать границы сеанса.",
+          "id": "paid-platonic-touch-provider-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "paid-platonic-touch-provider",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A person who offers consensual platonic cuddling as a paid service.",
+      "usage_ru": "Название услуги и исполнителя, не медицинская квалификация. Не подразумевает сексуальные услуги; важны согласие и границы.",
+      "patterns": [
+        {
+          "pattern_en": "work as a professional cuddler",
+          "explanation_ru": "работать профессиональным обнимальщиком"
+        },
+        {
+          "pattern_en": "hire a professional cuddler",
+          "explanation_ru": "пригласить специалиста"
+        }
+      ],
+      "forms": [
+        {
+          "form": "professional cuddlers",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "cuddle therapy",
+          "word_id": "cuddle-therapy",
+          "difference_ru": "Услуга или практика, professional cuddler — человек."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "paid-platonic-touch-provider-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She earns money offering platonic hugs as a {{blank}}.",
+          "hint_ru": "Профессиональный обнимальщик.",
+          "answers": [
+            "professional cuddler"
+          ],
+          "explanation_ru": "Выражение обозначает человека, оказывающего услугу."
+        },
+        {
+          "id": "paid-platonic-touch-provider-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The documentary interviewed several {{blank}}.",
+          "hint_ru": "Профессиональные обнимальщики, мн. число.",
+          "answers": [
+            "professional cuddlers"
+          ],
+          "explanation_ru": "Several требует множественного числа."
+        },
+        {
+          "id": "paid-platonic-touch-provider-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Нейтрально объясни, что профессиональный обнимальщик предлагает платонический физический контакт.",
+          "target_forms": [
+            "professional cuddler"
+          ],
+          "sample_answers": [
+            "A professional cuddler offers consensual platonic cuddling."
+          ],
+          "grading": "open",
+          "explanation_ru": "Не следует автоматически приписывать сексуальные услуги."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

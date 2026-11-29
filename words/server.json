@@ -12,7 +12,104 @@
       "examples": [
         {
           "en": "Our server was very friendly.",
-          "ru": "Наш официант был очень приветлив."
+          "ru": "Наш официант был очень приветлив.",
+          "id": "restaurant-worker-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "Our server brought the bill.",
+          "ru": "Официант принёс нам счёт.",
+          "id": "restaurant-worker-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "She works as a server at a busy restaurant.",
+          "ru": "Она работает официанткой в оживлённом ресторане.",
+          "id": "restaurant-worker-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "restaurant-worker",
+      "part_of_speech": "noun",
+      "definition_en": "A person who takes orders and serves food or drinks to restaurant customers.",
+      "usage_ru": "Американское нейтральное по полу название официанта. Host встречает у входа; server обслуживает стол.",
+      "patterns": [
+        {
+          "pattern_en": "our server",
+          "explanation_ru": "наш официант"
+        },
+        {
+          "pattern_en": "work as a server",
+          "explanation_ru": "работать официантом"
+        }
+      ],
+      "forms": [
+        {
+          "form": "servers",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "waiter",
+          "word_id": "waiter",
+          "difference_ru": "Традиционное название официанта."
+        },
+        {
+          "word": "host",
+          "word_id": "host",
+          "difference_ru": "Встречает и рассаживает гостей."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "restaurant-worker-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "Ask your {{blank}} to bring another fork.",
+          "hint_ru": "Официант, американское нейтральное название.",
+          "answers": [
+            "server"
+          ],
+          "explanation_ru": "Server обслуживает столики."
+        },
+        {
+          "id": "restaurant-worker-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The restaurant hired two new {{blank}} for the evening shift.",
+          "hint_ru": "Официанты, мн. число.",
+          "answers": [
+            "servers"
+          ],
+          "explanation_ru": "Two требует мн. числа."
+        },
+        {
+          "id": "restaurant-worker-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Попроси официанта принести счёт, используя американское нейтральное название.",
+          "target_forms": [
+            "server"
+          ],
+          "sample_answers": [
+            "Could we ask our server for the bill?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Server — нейтральное по полу название."
         }
       ]
     },
@@ -24,12 +121,124 @@
       "examples": [
         {
           "en": "The server is down.",
-          "ru": "Сервер не работает."
+          "ru": "Сервер не работает.",
+          "id": "network-service-provider-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "technology"
+          ]
+        },
+        {
+          "en": "The server stores the application data.",
+          "ru": "Сервер хранит данные приложения.",
+          "id": "network-service-provider-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "technology"
+          ]
+        },
+        {
+          "en": "We moved the website to a new server.",
+          "ru": "Мы перенесли сайт на новый сервер.",
+          "id": "network-service-provider-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "technology"
+          ]
+        }
+      ],
+      "id": "network-service-provider",
+      "part_of_speech": "noun",
+      "definition_en": "A computer or program that provides data or services to other computers or programs.",
+      "usage_ru": "Техническое значение. Server is down — сервер недоступен. Может быть физическим, виртуальным или программным.",
+      "patterns": [
+        {
+          "pattern_en": "web server",
+          "explanation_ru": "веб-сервер"
+        },
+        {
+          "pattern_en": "connect to a server",
+          "explanation_ru": "подключиться к серверу"
+        },
+        {
+          "pattern_en": "server is down",
+          "explanation_ru": "сервер недоступен"
+        }
+      ],
+      "forms": [
+        {
+          "form": "servers",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "client",
+          "word_id": null,
+          "difference_ru": "Получает услуги, server их предоставляет."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "network-service-provider-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The website isn't loading because the {{blank}} is down.",
+          "hint_ru": "Сервер недоступен.",
+          "answers": [
+            "server"
+          ],
+          "explanation_ru": "Server is down — обычное описание недоступности."
+        },
+        {
+          "id": "network-service-provider-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The company runs several web {{blank}}.",
+          "hint_ru": "Веб-серверы, мн. число.",
+          "answers": [
+            "servers"
+          ],
+          "explanation_ru": "Several требует мн. числа."
+        },
+        {
+          "id": "network-service-provider-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Сообщи клиенту, что сервер сейчас недоступен.",
+          "target_forms": [
+            "server"
+          ],
+          "sample_answers": [
+            "The server is down at the moment."
+          ],
+          "grading": "open",
+          "explanation_ru": "Down описывает техническую недоступность."
+        },
+        {
+          "id": "network-service-provider-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: Why can't I open the website?",
+          "prompt_ru": "Объясни, что сервер недоступен.",
+          "target_forms": [
+            "server"
+          ],
+          "sample_answers": [
+            "The server is down right now."
+          ],
+          "grading": "open",
+          "explanation_ru": "В контексте сайта это техническое значение."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -11,11 +11,137 @@
       "examples": [
         {
           "en": "He weighs 200 pounds.",
-          "ru": "Он весит около 91 килограмма."
+          "ru": "Он весит около 91 килограмма.",
+          "id": "unit-of-weight-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "numbers"
+          ]
         },
         {
           "en": "I lost ten pounds.",
-          "ru": "Я похудел примерно на четыре с половиной килограмма."
+          "ru": "Я похудел примерно на четыре с половиной килограмма.",
+          "id": "unit-of-weight-original-2",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "numbers"
+          ]
+        },
+        {
+          "en": "The bag weighs five pounds.",
+          "ru": "Сумка весит пять фунтов (около 2,3 кг).",
+          "id": "unit-of-weight-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "numbers"
+          ]
+        },
+        {
+          "en": "I need a pound of flour.",
+          "ru": "Мне нужен фунт муки (около 454 г).",
+          "id": "unit-of-weight-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "numbers"
+          ]
+        }
+      ],
+      "id": "unit-of-weight",
+      "part_of_speech": "noun",
+      "definition_en": "A unit of weight equal to about 0.454 kilograms.",
+      "usage_ru": "1 lb = 0,45359237 кг. В обычной записи 10 lb, произносится ten pounds; pound часто указывает вес человека или продуктов.",
+      "patterns": [
+        {
+          "pattern_en": "weigh 150 pounds",
+          "explanation_ru": "весить 150 фунтов"
+        },
+        {
+          "pattern_en": "a pound of apples",
+          "explanation_ru": "фунт яблок"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pounds",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "lb",
+          "note_ru": "обозначение единицы"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "kilogram",
+          "word_id": null,
+          "difference_ru": "Килограмм примерно равен 2,2 фунта."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "unit-of-weight-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The package weighs three {{blank}}.",
+          "hint_ru": "Фунта, единица веса.",
+          "answers": [
+            "pounds"
+          ],
+          "explanation_ru": "После three используется множественное число."
+        },
+        {
+          "id": "unit-of-weight-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "One {{blank}} is about 454 grams.",
+          "hint_ru": "Один фунт веса.",
+          "answers": [
+            "pound"
+          ],
+          "explanation_ru": "One требует единственного числа."
+        },
+        {
+          "id": "unit-of-weight-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Скажи, что чемодан весит десять фунтов.",
+          "target_forms": [
+            "pounds"
+          ],
+          "sample_answers": [
+            "The suitcase weighs ten pounds."
+          ],
+          "grading": "open",
+          "explanation_ru": "Weigh + число + pounds."
+        },
+        {
+          "id": "unit-of-weight-usage-choice",
+          "type": "usage_choice",
+          "level": "A2",
+          "prompt_ru": "Какой вариант обозначает вес?",
+          "options": [
+            {
+              "id": "c",
+              "text": "He paid ten pounds.",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "The bag weighs ten pounds.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "The ticket costs ten pounds.",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "Weighs указывает массу, costs и paid — денежную стоимость."
         }
       ]
     },
@@ -27,12 +153,109 @@
       "examples": [
         {
           "en": "It costs ten pounds.",
-          "ru": "Это стоит десять фунтов стерлингов."
+          "ru": "Это стоит десять фунтов стерлингов.",
+          "id": "british-currency-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The coffee cost three pounds.",
+          "ru": "Кофе стоил три фунта стерлингов.",
+          "id": "british-currency-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "I changed my euros into pounds.",
+          "ru": "Я обменял евро на фунты стерлингов.",
+          "id": "british-currency-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "british-currency",
+      "part_of_speech": "noun",
+      "definition_en": "The main unit of money used in the United Kingdom.",
+      "usage_ru": "Фунт стерлингов, £ или GBP. После числа больше одного pounds; в разговоре о цене контекст отличает от веса.",
+      "patterns": [
+        {
+          "pattern_en": "five pounds",
+          "explanation_ru": "пять фунтов стерлингов"
+        },
+        {
+          "pattern_en": "cost a pound",
+          "explanation_ru": "стоить фунт"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pounds",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "GBP",
+          "note_ru": "валютный код"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "buck",
+          "word_id": "buck",
+          "difference_ru": "Разговорный доллар, pound здесь британская валюта."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "british-currency-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "In London, the ticket costs twelve {{blank}}.",
+          "hint_ru": "Фунтов стерлингов.",
+          "answers": [
+            "pounds"
+          ],
+          "explanation_ru": "Costs указывает денежную стоимость."
+        },
+        {
+          "id": "british-currency-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The item costs exactly one {{blank}}.",
+          "hint_ru": "Один фунт стерлингов.",
+          "answers": [
+            "pound"
+          ],
+          "explanation_ru": "One требует единственного числа."
+        },
+        {
+          "id": "british-currency-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Спроси, стоит ли билет пятнадцать фунтов стерлингов.",
+          "target_forms": [
+            "pounds"
+          ],
+          "sample_answers": [
+            "Does the ticket cost fifteen pounds?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Цена в фунтах отличается от веса по контексту."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "A2",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

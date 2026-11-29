@@ -12,7 +12,107 @@
       "examples": [
         {
           "en": "I've been sober for three years.",
-          "ru": "Я уже три года не употребляю."
+          "ru": "Я уже три года не употребляю.",
+          "id": "not-intoxicated-or-abstinent-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "We need a sober driver tonight.",
+          "ru": "Сегодня нам нужен трезвый водитель.",
+          "id": "not-intoxicated-or-abstinent-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "He's been sober since January.",
+          "ru": "Он не употребляет алкоголь с января.",
+          "id": "not-intoxicated-or-abstinent-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "not-intoxicated-or-abstinent",
+      "part_of_speech": "adjective",
+      "definition_en": "Not affected by alcohol or drugs, or regularly abstaining from them.",
+      "usage_ru": "Be sober — быть трезвым; stay sober — оставаться трезвым; get sober — протрезветь или начать трезвую жизнь, по контексту.",
+      "patterns": [
+        {
+          "pattern_en": "stay sober",
+          "explanation_ru": "оставаться трезвым"
+        },
+        {
+          "pattern_en": "be sober for a year",
+          "explanation_ru": "год не употреблять"
+        },
+        {
+          "pattern_en": "sober driver",
+          "explanation_ru": "трезвый водитель"
+        }
+      ],
+      "forms": [
+        {
+          "form": "sobriety",
+          "note_ru": "трезвость"
+        },
+        {
+          "form": "sober up",
+          "note_ru": "протрезветь"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "drunk",
+          "word_id": null,
+          "difference_ru": "Пьяный, противоположное sober в алкогольном контексте."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "not-intoxicated-or-abstinent-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She hasn't had a drink in six months and wants to stay {{blank}}.",
+          "hint_ru": "Оставаться трезвой.",
+          "answers": [
+            "sober"
+          ],
+          "explanation_ru": "Stay sober — продолжать воздерживаться."
+        },
+        {
+          "id": "not-intoxicated-or-abstinent-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Make sure the driver is completely {{blank}}.",
+          "hint_ru": "Полностью трезвый.",
+          "answers": [
+            "sober"
+          ],
+          "explanation_ru": "Be sober — не под действием алкоголя."
+        },
+        {
+          "id": "not-intoxicated-or-abstinent-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что человек не употребляет алкоголь уже два года.",
+          "target_forms": [
+            "sober"
+          ],
+          "sample_answers": [
+            "He's been sober for two years."
+          ],
+          "grading": "open",
+          "explanation_ru": "Present Perfect с for обозначает период до настоящего."
         }
       ]
     },
@@ -25,12 +125,101 @@
       "examples": [
         {
           "en": "We need a sober assessment.",
-          "ru": "Нам нужна трезвая оценка."
+          "ru": "Нам нужна трезвая оценка.",
+          "id": "serious-and-realistic-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "We need a sober look at the facts.",
+          "ru": "Нам нужно трезво взглянуть на факты.",
+          "id": "serious-and-realistic-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The report offers a sober assessment of the risks.",
+          "ru": "В отчёте дана трезвая оценка рисков.",
+          "id": "serious-and-realistic-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "serious-and-realistic",
+      "part_of_speech": "adjective",
+      "definition_en": "Serious, calm and based on realistic judgment rather than excitement.",
+      "usage_ru": "Переносное значение: sober assessment, sober judgment — трезвая оценка. Может не иметь никакого отношения к употреблению алкоголя.",
+      "patterns": [
+        {
+          "pattern_en": "a sober assessment",
+          "explanation_ru": "трезвая оценка"
+        },
+        {
+          "pattern_en": "a sober look at something",
+          "explanation_ru": "трезвый взгляд на что-либо"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "realistic",
+          "word_id": null,
+          "difference_ru": "Реалистичный, sober подчёркивает отсутствие эмоционального преувеличения."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "serious-and-realistic-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Let's make a {{blank}} assessment rather than panic.",
+          "hint_ru": "Трезвая, взвешенная оценка.",
+          "answers": [
+            "sober"
+          ],
+          "explanation_ru": "Sober здесь описывает рассудительность."
+        },
+        {
+          "id": "serious-and-realistic-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "His speech was a {{blank}} reminder of the challenges ahead.",
+          "hint_ru": "Серьёзное, отрезвляющее напоминание.",
+          "answers": [
+            "sober"
+          ],
+          "explanation_ru": "Sober в переносном смысле — серьёзный, не эмоционально преувеличенный."
+        },
+        {
+          "id": "serious-and-realistic-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Попроси коллег дать трезвую оценку проекта, не увлекаясь оптимизмом.",
+          "target_forms": [
+            "sober assessment",
+            "sober"
+          ],
+          "sample_answers": [
+            "We need a sober assessment of the project."
+          ],
+          "grading": "open",
+          "explanation_ru": "Sober assessment — взвешенная оценка."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }
