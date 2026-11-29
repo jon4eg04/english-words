@@ -11,12 +11,130 @@
       "examples": [
         {
           "en": "They're on their honeymoon.",
-          "ru": "Они проводят медовый месяц."
+          "ru": "Они проводят медовый месяц.",
+          "id": "post-wedding-trip-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "They spent their honeymoon in Italy.",
+          "ru": "Они провели медовый месяц в Италии.",
+          "id": "post-wedding-trip-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "We can't afford a big honeymoon yet.",
+          "ru": "Пока мы не можем позволить себе дорогое свадебное путешествие.",
+          "id": "post-wedding-trip-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "post-wedding-trip",
+      "part_of_speech": "noun",
+      "definition_en": "A holiday or period of time spent together by a newly married couple.",
+      "usage_ru": "После свадьбы: go on a honeymoon, on our honeymoon. В переносном смысле honeymoon period — первоначальный приятный период.",
+      "patterns": [
+        {
+          "pattern_en": "go on a honeymoon",
+          "explanation_ru": "отправиться в свадебное путешествие"
+        },
+        {
+          "pattern_en": "on our honeymoon",
+          "explanation_ru": "в медовый месяц"
+        },
+        {
+          "pattern_en": "honeymoon destination",
+          "explanation_ru": "место свадебного путешествия"
+        }
+      ],
+      "forms": [
+        {
+          "form": "honeymoons",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "wedding",
+          "word_id": null,
+          "difference_ru": "Свадьба, honeymoon — период после неё."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "They're in their honeymoon.",
+          "correct_en": "They're on their honeymoon.",
+          "explanation_ru": "Устойчивое сочетание с on."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "post-wedding-trip-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "They flew to Greece for their {{blank}}.",
+          "hint_ru": "Медовый месяц, свадебное путешествие.",
+          "answers": [
+            "honeymoon"
+          ],
+          "explanation_ru": "For their honeymoon указывает цель поездки."
+        },
+        {
+          "id": "post-wedding-trip-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Where are you going on your {{blank}}?",
+          "hint_ru": "Свадебное путешествие.",
+          "answers": [
+            "honeymoon"
+          ],
+          "explanation_ru": "Go on a honeymoon — устойчивое сочетание."
+        },
+        {
+          "id": "post-wedding-trip-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Спроси молодожёнов, где они провели медовый месяц.",
+          "target_forms": [
+            "honeymoon"
+          ],
+          "sample_answers": [
+            "Where did you spend your honeymoon?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Spend a honeymoon somewhere — провести медовый месяц где-либо."
+        },
+        {
+          "id": "post-wedding-trip-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: We got married last weekend.",
+          "prompt_ru": "Спроси, куда они отправятся в свадебное путешествие.",
+          "target_forms": [
+            "honeymoon"
+          ],
+          "sample_answers": [
+            "Where are you going on your honeymoon?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Предлог on используется с honeymoon."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

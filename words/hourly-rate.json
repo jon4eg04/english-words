@@ -12,12 +12,120 @@
       "examples": [
         {
           "en": "What's your hourly rate?",
-          "ru": "Какая у тебя почасовая ставка?"
+          "ru": "Какая у тебя почасовая ставка?",
+          "id": "pay-per-hour-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "My hourly rate includes travel time.",
+          "ru": "Моя почасовая ставка включает время в дороге.",
+          "id": "pay-per-hour-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The company raised our hourly rate.",
+          "ru": "Компания повысила нашу почасовую ставку.",
+          "id": "pay-per-hour-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "pay-per-hour",
+      "part_of_speech": "noun phrase",
+      "definition_en": "The amount of money charged or paid for one hour of work.",
+      "usage_ru": "Почасовая ставка работника или исполнителя. Может быть до или после налогов в зависимости от контекста.",
+      "patterns": [
+        {
+          "pattern_en": "charge an hourly rate",
+          "explanation_ru": "брать почасовую оплату"
+        },
+        {
+          "pattern_en": "increase your hourly rate",
+          "explanation_ru": "повысить ставку"
+        }
+      ],
+      "forms": [
+        {
+          "form": "hourly rates",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "salary",
+          "word_id": null,
+          "difference_ru": "Оклад за период, hourly rate — за час."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "pay-per-hour-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The freelancer charges an {{blank}} of $30.",
+          "hint_ru": "Почасовая ставка.",
+          "answers": [
+            "hourly rate"
+          ],
+          "explanation_ru": "Charge an hourly rate of + сумма."
+        },
+        {
+          "id": "pay-per-hour-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Your total pay depends on your {{blank}} and hours worked.",
+          "hint_ru": "Ставка за час.",
+          "answers": [
+            "hourly rate"
+          ],
+          "explanation_ru": "Hourly rate умножается на отработанные часы."
+        },
+        {
+          "id": "pay-per-hour-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Спроси исполнителя, какая у него почасовая ставка.",
+          "target_forms": [
+            "hourly rate"
+          ],
+          "sample_answers": [
+            "What's your hourly rate for this kind of work?"
+          ],
+          "grading": "open",
+          "explanation_ru": "For уточняет вид работы."
+        },
+        {
+          "id": "pay-per-hour-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: I can fix the website this week.",
+          "prompt_ru": "Спроси, сколько он берёт в час.",
+          "target_forms": [
+            "hourly rate"
+          ],
+          "sample_answers": [
+            "What's your hourly rate?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Так спрашивают о цене одного часа."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

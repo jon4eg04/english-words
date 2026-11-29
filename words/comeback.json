@@ -12,7 +12,105 @@
       "examples": [
         {
           "en": "She's making a comeback.",
-          "ru": "Она возвращается к успеху."
+          "ru": "Она возвращается к успеху.",
+          "id": "return-to-success-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "The team made a remarkable comeback in the second half.",
+          "ru": "Команда великолепно отыгралась во втором тайме.",
+          "id": "return-to-success-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "His new album marked a comeback.",
+          "ru": "Новый альбом ознаменовал его возвращение.",
+          "id": "return-to-success-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "sports"
+          ]
+        }
+      ],
+      "id": "return-to-success",
+      "part_of_speech": "noun",
+      "definition_en": "A return to activity, popularity or success after a break or decline.",
+      "usage_ru": "О спортсменах, артистах, бизнесе и других возвращениях. Обычно make/stage a comeback.",
+      "patterns": [
+        {
+          "pattern_en": "make a comeback",
+          "explanation_ru": "успешно вернуться"
+        },
+        {
+          "pattern_en": "stage a comeback",
+          "explanation_ru": "осуществить возвращение"
+        }
+      ],
+      "forms": [
+        {
+          "form": "comebacks",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "return",
+          "word_id": null,
+          "difference_ru": "Любое возвращение, comeback подразумевает восстановление активности или успеха."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "She made comeback.",
+          "correct_en": "She made a comeback.",
+          "explanation_ru": "Comeback исчисляемое, нужен артикль."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "return-to-success-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "After two years away, the singer made a {{blank}}.",
+          "hint_ru": "Возвращение к успеху.",
+          "answers": [
+            "comeback"
+          ],
+          "explanation_ru": "Make a comeback — устойчивое сочетание."
+        },
+        {
+          "id": "return-to-success-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Fans are hoping for a {{blank}} next season.",
+          "hint_ru": "На успешное возвращение.",
+          "answers": [
+            "comeback"
+          ],
+          "explanation_ru": "Hope for a comeback — надеяться на возвращение."
+        },
+        {
+          "id": "return-to-success-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что спортсмен успешно вернулся после травмы.",
+          "target_forms": [
+            "comeback"
+          ],
+          "sample_answers": [
+            "He made a comeback after the injury."
+          ],
+          "grading": "open",
+          "explanation_ru": "Comeback обозначает возвращение после перерыва."
         }
       ]
     },
@@ -25,12 +123,105 @@
       "examples": [
         {
           "en": "That was a good comeback.",
-          "ru": "Хорошо ты ему ответил."
+          "ru": "Хорошо ты ему ответил.",
+          "id": "witty-reply-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "She always has a clever comeback.",
+          "ru": "У неё всегда найдётся остроумный ответ.",
+          "id": "witty-reply-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "I thought of the perfect comeback an hour later.",
+          "ru": "Идеальная ответная реплика пришла мне в голову через час.",
+          "id": "witty-reply-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "witty-reply",
+      "part_of_speech": "noun",
+      "definition_en": "A quick, often clever reply to a joke, insult or criticism.",
+      "usage_ru": "О реплике в словесной перепалке; обычно a witty/sharp comeback.",
+      "patterns": [
+        {
+          "pattern_en": "a quick comeback",
+          "explanation_ru": "быстрый ответный подкол"
+        },
+        {
+          "pattern_en": "have a comeback ready",
+          "explanation_ru": "иметь ответную реплику наготове"
+        }
+      ],
+      "forms": [
+        {
+          "form": "comebacks",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "reply",
+          "word_id": null,
+          "difference_ru": "Любой ответ, comeback часто остроумный ответ на выпад."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "witty-reply-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "His joke was rude, but her {{blank}} made everyone laugh.",
+          "hint_ru": "Остроумный ответный подкол.",
+          "answers": [
+            "comeback"
+          ],
+          "explanation_ru": "Her comeback здесь обозначает ответ на шутку."
+        },
+        {
+          "id": "witty-reply-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "I never have a good {{blank}} when someone insults me.",
+          "hint_ru": "Остроумный ответ.",
+          "answers": [
+            "comeback"
+          ],
+          "explanation_ru": "A good comeback — удачная ответная реплика."
+        },
+        {
+          "id": "witty-reply-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что зритель придумал отличный ответ на шутку комика.",
+          "target_forms": [
+            "comeback"
+          ],
+          "sample_answers": [
+            "The audience member had a brilliant comeback."
+          ],
+          "grading": "open",
+          "explanation_ru": "Речь о реплике, не возвращении."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

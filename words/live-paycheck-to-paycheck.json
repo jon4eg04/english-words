@@ -11,12 +11,110 @@
       "examples": [
         {
           "en": "They're living paycheck to paycheck.",
-          "ru": "Они живут от зарплаты до зарплаты."
+          "ru": "Они живут от зарплаты до зарплаты.",
+          "id": "no-financial-buffer-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "Many workers live paycheck to paycheck.",
+          "ru": "Многие работники живут от зарплаты до зарплаты.",
+          "id": "no-financial-buffer-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "We stopped living paycheck to paycheck after paying off the loan.",
+          "ru": "После погашения кредита мы перестали жить от зарплаты до зарплаты.",
+          "id": "no-financial-buffer-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "no-financial-buffer",
+      "part_of_speech": "idiom",
+      "definition_en": "To spend nearly all of each regular paycheck before the next one arrives.",
+      "usage_ru": "Американское выражение о жизни без заметного денежного запаса. Paycheck в британском контексте может заменяться paycheque.",
+      "patterns": [
+        {
+          "pattern_en": "live paycheck to paycheck",
+          "explanation_ru": "жить от зарплаты до зарплаты"
+        }
+      ],
+      "forms": [
+        {
+          "form": "lives paycheck to paycheck",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "lived paycheck to paycheck",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "living paycheck to paycheck",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "in debt",
+          "word_id": null,
+          "difference_ru": "Быть в долгах, жить от зарплаты до зарплаты не обязательно означает долги."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "no-financial-buffer-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She has no savings and {{blank}}.",
+          "hint_ru": "Живёт от зарплаты до зарплаты.",
+          "answers": [
+            "lives paycheck to paycheck"
+          ],
+          "explanation_ru": "She требует lives."
+        },
+        {
+          "id": "no-financial-buffer-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "For years, we {{blank}} with nothing left at the end of the month.",
+          "hint_ru": "Жили от зарплаты до зарплаты.",
+          "answers": [
+            "lived paycheck to paycheck"
+          ],
+          "explanation_ru": "Прошедшая форма lived."
+        },
+        {
+          "id": "no-financial-buffer-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что твоя семья раньше жила от зарплаты до зарплаты.",
+          "target_forms": [
+            "lived paycheck to paycheck",
+            "used to live paycheck to paycheck"
+          ],
+          "sample_answers": [
+            "We used to live paycheck to paycheck."
+          ],
+          "grading": "open",
+          "explanation_ru": "Used to описывает прошлое положение."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

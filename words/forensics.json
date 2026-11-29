@@ -12,12 +12,106 @@
       "examples": [
         {
           "en": "She works in forensics.",
-          "ru": "Она работает в сфере криминалистики."
+          "ru": "Она работает в сфере криминалистики.",
+          "id": "scientific-evidence-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "law"
+          ]
+        },
+        {
+          "en": "Forensics helped identify the source of the DNA.",
+          "ru": "Криминалистика помогла установить источник ДНК.",
+          "id": "scientific-evidence-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "law"
+          ]
+        },
+        {
+          "en": "He's interested in digital forensics.",
+          "ru": "Он интересуется цифровой криминалистикой.",
+          "id": "scientific-evidence-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "law"
+          ]
+        }
+      ],
+      "id": "scientific-evidence",
+      "part_of_speech": "noun",
+      "definition_en": "The use of scientific methods to examine evidence for legal investigations.",
+      "usage_ru": "О криминалистической экспертизе, часто work in forensics. Forensic — прилагательное.",
+      "patterns": [
+        {
+          "pattern_en": "work in forensics",
+          "explanation_ru": "работать в криминалистике"
+        },
+        {
+          "pattern_en": "digital forensics",
+          "explanation_ru": "цифровая криминалистика"
+        }
+      ],
+      "forms": [
+        {
+          "form": "forensic",
+          "note_ru": "судебный, криминалистический"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "investigation",
+          "word_id": null,
+          "difference_ru": "Расследование вообще, forensics — научное исследование доказательств."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "scientific-evidence-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "She specializes in digital {{blank}}.",
+          "hint_ru": "Цифровая криминалистика.",
+          "answers": [
+            "forensics"
+          ],
+          "explanation_ru": "Digital forensics — исследование цифровых доказательств."
+        },
+        {
+          "id": "scientific-evidence-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The detective asked the {{blank}} team to examine the evidence.",
+          "hint_ru": "Команда криминалистической экспертизы.",
+          "answers": [
+            "forensics",
+            "forensic"
+          ],
+          "explanation_ru": "Forensics team или forensic team — специалисты по исследованию доказательств."
+        },
+        {
+          "id": "scientific-evidence-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Скажи, что друг работает в сфере криминалистической экспертизы.",
+          "target_forms": [
+            "forensics"
+          ],
+          "sample_answers": [
+            "My friend works in forensics."
+          ],
+          "grading": "open",
+          "explanation_ru": "Work in указывает на профессиональную область."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

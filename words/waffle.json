@@ -11,12 +11,120 @@
       "examples": [
         {
           "en": "I'd like a waffle.",
-          "ru": "Я бы хотел вафлю."
+          "ru": "Я бы хотел вафлю.",
+          "id": "grid-pattern-cake-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "We had waffles for breakfast.",
+          "ru": "Мы ели вафли на завтрак.",
+          "id": "grid-pattern-cake-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "She ordered a waffle with fruit.",
+          "ru": "Она заказала вафлю с фруктами.",
+          "id": "grid-pattern-cake-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "grid-pattern-cake",
+      "part_of_speech": "noun",
+      "definition_en": "A baked food made from batter in a hot iron that leaves a grid pattern.",
+      "usage_ru": "Исчисляемое блюдо: a waffle, waffles. Обычно едят на завтрак или как десерт. Не путать с британским глаголом waffle — говорить долго и бессодержательно.",
+      "patterns": [
+        {
+          "pattern_en": "Belgian waffle",
+          "explanation_ru": "бельгийская вафля"
+        },
+        {
+          "pattern_en": "waffles with syrup",
+          "explanation_ru": "вафли с сиропом"
+        }
+      ],
+      "forms": [
+        {
+          "form": "waffles",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "pancake",
+          "word_id": null,
+          "difference_ru": "Блин или оладья, waffle имеет характерный рельеф."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "grid-pattern-cake-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "I'd like a Belgian {{blank}} with strawberries.",
+          "hint_ru": "Бельгийская вафля.",
+          "answers": [
+            "waffle"
+          ],
+          "explanation_ru": "Belgian waffle — разновидность блюда."
+        },
+        {
+          "id": "grid-pattern-cake-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The café serves hot {{blank}} with syrup.",
+          "hint_ru": "Горячие вафли, мн. число.",
+          "answers": [
+            "waffles"
+          ],
+          "explanation_ru": "Plural waffles обозначает несколько изделий."
+        },
+        {
+          "id": "grid-pattern-cake-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Закажи в кафе вафлю с мороженым.",
+          "target_forms": [
+            "waffle"
+          ],
+          "sample_answers": [
+            "I'd like a waffle with ice cream, please."
+          ],
+          "grading": "open",
+          "explanation_ru": "A waffle — одна порция или изделие."
+        },
+        {
+          "id": "grid-pattern-cake-dialogue",
+          "type": "dialogue",
+          "level": "A2",
+          "context_en": "A: Would you like anything for dessert?",
+          "prompt_ru": "Закажи вафлю с фруктами.",
+          "target_forms": [
+            "waffle"
+          ],
+          "sample_answers": [
+            "A waffle with fruit, please."
+          ],
+          "grading": "open",
+          "explanation_ru": "Короткий естественный заказ."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "A2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

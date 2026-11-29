@@ -12,12 +12,100 @@
       "examples": [
         {
           "en": "She booked a cuddle therapy session.",
-          "ru": "Она записалась на сеанс объятий."
+          "ru": "Она записалась на сеанс объятий.",
+          "id": "platonic-touch-service-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "The provider explains the boundaries of cuddle therapy.",
+          "ru": "Специалист объясняет границы практики объятий.",
+          "id": "platonic-touch-service-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "He read about cuddle therapy as a form of platonic touch.",
+          "ru": "Он прочитал о практике объятий как форме платонического контакта.",
+          "id": "platonic-touch-service-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "platonic-touch-service",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A service involving consensual platonic cuddling for comfort or relaxation.",
+      "usage_ru": "Название услуги, не обязательно признанный клинический метод. Важны согласие и границы.",
+      "patterns": [
+        {
+          "pattern_en": "a cuddle therapy session",
+          "explanation_ru": "сеанс практики объятий"
+        },
+        {
+          "pattern_en": "offer cuddle therapy",
+          "explanation_ru": "предлагать такую услугу"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "professional cuddler",
+          "word_id": "professional-cuddler",
+          "difference_ru": "Человек, cuddle therapy — услуга."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "platonic-touch-service-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The service offers {{blank}} for people who want platonic physical contact.",
+          "hint_ru": "Практика объятий.",
+          "answers": [
+            "cuddle therapy"
+          ],
+          "explanation_ru": "Название услуги употребляется без артикля."
+        },
+        {
+          "id": "platonic-touch-service-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Before the {{blank}} session, they discussed consent and boundaries.",
+          "hint_ru": "Сеанс практики объятий.",
+          "answers": [
+            "cuddle therapy"
+          ],
+          "explanation_ru": "Cuddle therapy уточняет тип сеанса."
+        },
+        {
+          "id": "platonic-touch-service-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что практика объятий предполагает платонический контакт по согласию.",
+          "target_forms": [
+            "cuddle therapy"
+          ],
+          "sample_answers": [
+            "Cuddle therapy involves consensual platonic touch."
+          ],
+          "grading": "open",
+          "explanation_ru": "Название услуги не означает автоматически медицинское лечение."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

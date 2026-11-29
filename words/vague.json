@@ -13,12 +13,122 @@
       "examples": [
         {
           "en": "You're being too vague.",
-          "ru": "Ты говоришь слишком неконкретно."
+          "ru": "Ты говоришь слишком неконкретно.",
+          "id": "unclear-or-unspecific-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "His instructions were too vague to follow.",
+          "ru": "Его инструкции были слишком расплывчатыми, чтобы им следовать.",
+          "id": "unclear-or-unspecific-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "I have a vague memory of that place.",
+          "ru": "У меня смутное воспоминание об этом месте.",
+          "id": "unclear-or-unspecific-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "unclear-or-unspecific",
+      "part_of_speech": "adjective",
+      "definition_en": "Not clear, precise or specific enough to understand easily.",
+      "usage_ru": "О ответах, обещаниях, воспоминаниях и инструкциях. Vague может описывать недостаток деталей или нечёткое понимание.",
+      "patterns": [
+        {
+          "pattern_en": "a vague answer",
+          "explanation_ru": "расплывчатый ответ"
+        },
+        {
+          "pattern_en": "be vague about something",
+          "explanation_ru": "говорить неконкретно"
+        },
+        {
+          "pattern_en": "a vague memory",
+          "explanation_ru": "смутное воспоминание"
+        }
+      ],
+      "forms": [
+        {
+          "form": "vaguer",
+          "note_ru": "более расплывчатый"
+        },
+        {
+          "form": "vaguest",
+          "note_ru": "самый расплывчатый"
+        },
+        {
+          "form": "vaguely",
+          "note_ru": "смутно"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "broad",
+          "word_id": "broad",
+          "difference_ru": "Широкий по охвату, но не обязательно неясный."
+        },
+        {
+          "word": "generic",
+          "word_id": "generic",
+          "difference_ru": "Типовой, без индивидуальных особенностей."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "unclear-or-unspecific-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Can you be more specific? Your answer is too {{blank}}.",
+          "hint_ru": "Слишком расплывчатый.",
+          "answers": [
+            "vague"
+          ],
+          "explanation_ru": "Vague противопоставляется specific."
+        },
+        {
+          "id": "unclear-or-unspecific-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She gave a {{blank}} explanation without any dates or names.",
+          "hint_ru": "Неконкретное объяснение.",
+          "answers": [
+            "vague"
+          ],
+          "explanation_ru": "Vague описывает нехватку точной информации."
+        },
+        {
+          "id": "unclear-or-unspecific-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Попроси коллегу уточнить инструкцию, потому что она слишком расплывчатая.",
+          "target_forms": [
+            "vague"
+          ],
+          "sample_answers": [
+            "The instruction is too vague. Could you be more specific?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Vague подчёркивает недостаток ясности."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

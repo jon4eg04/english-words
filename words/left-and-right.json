@@ -13,12 +13,100 @@
       "examples": [
         {
           "en": "He's getting diagnosed with things left and right.",
-          "ru": "Ему ставят диагноз за диагнозом."
+          "ru": "Ему ставят диагноз за диагнозом.",
+          "id": "frequent-or-widespread-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The company was hiring people left and right.",
+          "ru": "Компания нанимала людей направо и налево.",
+          "id": "frequent-or-widespread-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "He was making mistakes left and right.",
+          "ru": "Он совершал ошибки одну за другой.",
+          "id": "frequent-or-widespread-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "frequent-or-widespread",
+      "part_of_speech": "idiom",
+      "definition_en": "Frequently, repeatedly or in many places at once.",
+      "usage_ru": "Разговорное усиление количества или частоты, не буквальные направления.",
+      "patterns": [
+        {
+          "pattern_en": "fire people left and right",
+          "explanation_ru": "увольнять направо и налево"
+        },
+        {
+          "pattern_en": "make mistakes left and right",
+          "explanation_ru": "совершать ошибки одну за другой"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "right",
+          "word_id": "right",
+          "difference_ru": "Right отдельно обозначает направление, здесь целая идиома."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "frequent-or-widespread-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The team was winning games {{blank}} all season.",
+          "hint_ru": "Один за другим, направо и налево.",
+          "answers": [
+            "left and right"
+          ],
+          "explanation_ru": "Идиома подчёркивает многочисленность."
+        },
+        {
+          "id": "frequent-or-widespread-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "During the sale, customers were buying things {{blank}}.",
+          "hint_ru": "Направо и налево.",
+          "answers": [
+            "left and right"
+          ],
+          "explanation_ru": "Речь о массовых покупках, не о направлении."
+        },
+        {
+          "id": "frequent-or-widespread-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что на прошлой работе увольняли сотрудников направо и налево.",
+          "target_forms": [
+            "left and right"
+          ],
+          "sample_answers": [
+            "At my old job, they were firing people left and right."
+          ],
+          "grading": "open",
+          "explanation_ru": "Оборот усиливает масштаб."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

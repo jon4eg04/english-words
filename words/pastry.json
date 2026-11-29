@@ -13,12 +13,109 @@
       "examples": [
         {
           "en": "They sell coffee and pastries.",
-          "ru": "Они продают кофе и выпечку."
+          "ru": "Они продают кофе и выпечку.",
+          "id": "baked-food-or-dough-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "Roll out the pastry before adding the filling.",
+          "ru": "Раскатай тесто, прежде чем добавлять начинку.",
+          "id": "baked-food-or-dough-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "I bought two pastries for breakfast.",
+          "ru": "Я купил два кондитерских изделия на завтрак.",
+          "id": "baked-food-or-dough-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "baked-food-or-dough",
+      "part_of_speech": "noun",
+      "definition_en": "A type of dough used for baking, or a small baked item made with it.",
+      "usage_ru": "Pastry без артикля может означать тесто; a pastry и pastries — отдельные изделия. Не всякая выпечка обязательно pastry.",
+      "patterns": [
+        {
+          "pattern_en": "puff pastry",
+          "explanation_ru": "слоёное тесто"
+        },
+        {
+          "pattern_en": "a fresh pastry",
+          "explanation_ru": "свежая выпечка"
+        },
+        {
+          "pattern_en": "pastries",
+          "explanation_ru": "выпечка отдельными изделиями"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pastries",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "pasties",
+          "word_id": "pasties",
+          "difference_ru": "Накладки на соски в контексте одежды, либо британские пирожки с начинкой."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "baked-food-or-dough-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The baker made the pie with puff {{blank}}.",
+          "hint_ru": "Слоёное тесто.",
+          "answers": [
+            "pastry"
+          ],
+          "explanation_ru": "Puff pastry — слоёное тесто."
+        },
+        {
+          "id": "baked-food-or-dough-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "We shared two sweet {{blank}} at the café.",
+          "hint_ru": "Два изделия из выпечки, мн. число.",
+          "answers": [
+            "pastries"
+          ],
+          "explanation_ru": "Y меняется на ies."
+        },
+        {
+          "id": "baked-food-or-dough-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Скажи, что купил к кофе две сладкие булочки из теста.",
+          "target_forms": [
+            "pastries"
+          ],
+          "sample_answers": [
+            "I bought two pastries to have with my coffee."
+          ],
+          "grading": "open",
+          "explanation_ru": "Pastries обозначает отдельные изделия."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "She's a mature adult.",
-          "ru": "Она зрелый взрослый человек."
+          "ru": "Она зрелый взрослый человек.",
+          "id": "adult-with-maturity-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "A mature adult can admit when they're wrong.",
+          "ru": "Зрелый взрослый может признавать свою неправоту.",
+          "id": "adult-with-maturity-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "The course is designed for mature adults returning to education.",
+          "ru": "Курс рассчитан на взрослых зрелого возраста, возвращающихся к учёбе.",
+          "id": "adult-with-maturity-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "adult-with-maturity",
+      "part_of_speech": "noun phrase",
+      "definition_en": "An adult considered physically or emotionally mature.",
+      "usage_ru": "Не установленная возрастная категория. Mature может обозначать зрелость суждений или более старший возраст, в зависимости от контекста.",
+      "patterns": [
+        {
+          "pattern_en": "a mature adult",
+          "explanation_ru": "зрелый взрослый"
+        },
+        {
+          "pattern_en": "act like a mature adult",
+          "explanation_ru": "вести себя по-взрослому"
+        }
+      ],
+      "forms": [
+        {
+          "form": "mature adults",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "elderly",
+          "word_id": null,
+          "difference_ru": "Пожилой, mature не обязательно означает пожилой."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "adult-with-maturity-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Try to handle this like a {{blank}}.",
+          "hint_ru": "Как зрелый взрослый человек.",
+          "answers": [
+            "mature adult"
+          ],
+          "explanation_ru": "Mature описывает зрелость поведения."
+        },
+        {
+          "id": "adult-with-maturity-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The programme welcomes {{blank}} who want to study again.",
+          "hint_ru": "Взрослые зрелого возраста, мн. число.",
+          "answers": [
+            "mature adults"
+          ],
+          "explanation_ru": "После welcomes возможна группа людей."
+        },
+        {
+          "id": "adult-with-maturity-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Скажи, что зрелый взрослый умеет спокойно обсуждать разногласия.",
+          "target_forms": [
+            "mature adult"
+          ],
+          "sample_answers": [
+            "A mature adult can discuss disagreements calmly."
+          ],
+          "grading": "open",
+          "explanation_ru": "Mature здесь описывает психологическую зрелость."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

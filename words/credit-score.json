@@ -12,12 +12,105 @@
       "examples": [
         {
           "en": "What's your credit score?",
-          "ru": "Какой у тебя кредитный рейтинг?"
+          "ru": "Какой у тебя кредитный рейтинг?",
+          "id": "creditworthiness-number-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "A late payment can hurt your credit score.",
+          "ru": "Просрочка может ухудшить кредитный рейтинг.",
+          "id": "creditworthiness-number-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The bank checked my credit score before approving the loan.",
+          "ru": "Банк проверил мой рейтинг перед одобрением кредита.",
+          "id": "creditworthiness-number-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "creditworthiness-number",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A number used to estimate how likely someone is to repay borrowed money.",
+      "usage_ru": "В финансовых системах, особенно США, числовая оценка кредитного риска. Не равна самому кредитному отчёту или размеру долга.",
+      "patterns": [
+        {
+          "pattern_en": "a high credit score",
+          "explanation_ru": "высокий кредитный рейтинг"
+        },
+        {
+          "pattern_en": "improve your credit score",
+          "explanation_ru": "повысить кредитный рейтинг"
+        }
+      ],
+      "forms": [
+        {
+          "form": "credit scores",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "credit report",
+          "word_id": null,
+          "difference_ru": "Отчёт об истории, credit score — числовая оценка."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "creditworthiness-number-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Paying bills on time may improve your {{blank}}.",
+          "hint_ru": "Кредитный рейтинг, числовая оценка.",
+          "answers": [
+            "credit score"
+          ],
+          "explanation_ru": "Improve your credit score — повысить рейтинг."
+        },
+        {
+          "id": "creditworthiness-number-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The lender requires a good {{blank}}.",
+          "hint_ru": "Хороший кредитный рейтинг.",
+          "answers": [
+            "credit score"
+          ],
+          "explanation_ru": "Good описывает уровень числовой оценки."
+        },
+        {
+          "id": "creditworthiness-number-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси собеседника, проверял ли он недавно свой кредитный рейтинг.",
+          "target_forms": [
+            "credit score"
+          ],
+          "sample_answers": [
+            "Have you checked your credit score recently?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Check your credit score — проверить балл."
         }
       ]
     }
   ],
   "register": "financial",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

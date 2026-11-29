@@ -11,12 +11,109 @@
       "examples": [
         {
           "en": "The speaker criticized the influence of tech oligarchs.",
-          "ru": "Оратор раскритиковал влияние технологических олигархов."
+          "ru": "Оратор раскритиковал влияние технологических олигархов.",
+          "id": "powerful-elite-member-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "politics"
+          ]
+        },
+        {
+          "en": "The book describes the influence of several oligarchs.",
+          "ru": "Книга описывает влияние нескольких олигархов.",
+          "id": "powerful-elite-member-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "politics"
+          ]
+        },
+        {
+          "en": "The journalist called the businessman an oligarch.",
+          "ru": "Журналист назвал бизнесмена олигархом.",
+          "id": "powerful-elite-member-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "politics"
+          ]
+        }
+      ],
+      "id": "powerful-elite-member",
+      "part_of_speech": "noun",
+      "definition_en": "A member of a small group with substantial wealth or political power.",
+      "usage_ru": "О человеке с крупной экономической или политической властью. Не любой богатый человек; термин часто критический.",
+      "patterns": [
+        {
+          "pattern_en": "a wealthy oligarch",
+          "explanation_ru": "богатый олигарх"
+        },
+        {
+          "pattern_en": "tech oligarchs",
+          "explanation_ru": "технологические олигархи"
+        }
+      ],
+      "forms": [
+        {
+          "form": "oligarchs",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "oligarchy",
+          "note_ru": "олигархия"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "billionaire",
+          "word_id": null,
+          "difference_ru": "Миллиардер по размеру состояния, oligarch подчёркивает власть."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "powerful-elite-member-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The article discusses wealthy {{blank}} and political influence.",
+          "hint_ru": "Олигархи, мн. число.",
+          "answers": [
+            "oligarchs"
+          ],
+          "explanation_ru": "Plural oligarchs — группа влиятельных людей."
+        },
+        {
+          "id": "powerful-elite-member-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "He was described as an {{blank}}, not merely a rich investor.",
+          "hint_ru": "Олигарх, член влиятельной элиты.",
+          "answers": [
+            "oligarch"
+          ],
+          "explanation_ru": "An перед начальным гласным звуком."
+        },
+        {
+          "id": "powerful-elite-member-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, что олигарх — не просто богатый человек, но и обладатель значительного влияния.",
+          "target_forms": [
+            "oligarch"
+          ],
+          "sample_answers": [
+            "An oligarch is a wealthy or politically influential member of a powerful elite."
+          ],
+          "grading": "open",
+          "explanation_ru": "Смысл связан с концентрацией власти."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -12,7 +12,95 @@
       "examples": [
         {
           "en": "He was addicted to crack.",
-          "ru": "У него была зависимость от крэка."
+          "ru": "У него была зависимость от крэка.",
+          "id": "crack-cocaine-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The report discussed addiction to crack.",
+          "ru": "В докладе обсуждалась зависимость от крэка.",
+          "id": "crack-cocaine-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The film depicts the effects of crack addiction.",
+          "ru": "Фильм показывает последствия зависимости от крэка.",
+          "id": "crack-cocaine-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "crack-cocaine",
+      "part_of_speech": "noun",
+      "definition_en": "A form of cocaine commonly known as crack cocaine.",
+      "usage_ru": "В контексте наркотиков crack — название вещества, обычно неисчисляемое.",
+      "patterns": [
+        {
+          "pattern_en": "crack cocaine",
+          "explanation_ru": "крэк-кокаин"
+        },
+        {
+          "pattern_en": "addicted to crack",
+          "explanation_ru": "зависимый от крэка"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "cocaine",
+          "word_id": null,
+          "difference_ru": "Более общее название вещества."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "crack-cocaine-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The health article examines addiction to {{blank}}.",
+          "hint_ru": "Крэк-кокаин, разговорное название.",
+          "answers": [
+            "crack"
+          ],
+          "explanation_ru": "Название вещества здесь без артикля."
+        },
+        {
+          "id": "crack-cocaine-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The documentary focused on {{blank}} cocaine.",
+          "hint_ru": "Крэк как форма кокаина.",
+          "answers": [
+            "crack"
+          ],
+          "explanation_ru": "Crack cocaine — распространённое название."
+        },
+        {
+          "id": "crack-cocaine-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Скажи нейтрально, что фильм рассказывает о зависимости от крэка.",
+          "target_forms": [
+            "crack",
+            "crack cocaine"
+          ],
+          "sample_answers": [
+            "The film is about addiction to crack cocaine."
+          ],
+          "grading": "open",
+          "explanation_ru": "Название вещества в описательном контексте."
         }
       ]
     },
@@ -25,12 +113,105 @@
       "examples": [
         {
           "en": "There's a crack in the wall.",
-          "ru": "В стене трещина."
+          "ru": "В стене трещина.",
+          "id": "fracture-or-sharp-sound-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "A crack appeared in the glass.",
+          "ru": "В стекле появилась трещина.",
+          "id": "fracture-or-sharp-sound-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "We heard a loud crack outside.",
+          "ru": "Мы услышали громкий треск снаружи.",
+          "id": "fracture-or-sharp-sound-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "fracture-or-sharp-sound",
+      "part_of_speech": "noun",
+      "definition_en": "A narrow break in something or a sudden sharp sound.",
+      "usage_ru": "Сочетания a crack in the wall, a loud crack; контекст различает повреждение и резкий треск.",
+      "patterns": [
+        {
+          "pattern_en": "a crack in something",
+          "explanation_ru": "трещина в чём-либо"
+        },
+        {
+          "pattern_en": "a loud crack",
+          "explanation_ru": "громкий треск"
+        }
+      ],
+      "forms": [
+        {
+          "form": "cracks",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "scratch",
+          "word_id": null,
+          "difference_ru": "Царапина на поверхности, crack — трещина или резкий звук."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "fracture-or-sharp-sound-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "There's a small {{blank}} in the windshield.",
+          "hint_ru": "Трещина.",
+          "answers": [
+            "crack"
+          ],
+          "explanation_ru": "Crack in + материал или предмет."
+        },
+        {
+          "id": "fracture-or-sharp-sound-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The branch broke with a loud {{blank}}.",
+          "hint_ru": "С громким треском.",
+          "answers": [
+            "crack"
+          ],
+          "explanation_ru": "With a loud crack описывает резкий звук."
+        },
+        {
+          "id": "fracture-or-sharp-sound-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Сообщи, что обнаружил трещину в экране телефона.",
+          "target_forms": [
+            "crack"
+          ],
+          "sample_answers": [
+            "I found a crack in my phone screen."
+          ],
+          "grading": "open",
+          "explanation_ru": "Crack in обозначает повреждение материала."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

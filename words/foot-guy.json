@@ -11,12 +11,96 @@
       "examples": [
         {
           "en": "He's a foot guy.",
-          "ru": "Его особенно привлекают ступни."
+          "ru": "Его особенно привлекают ступни.",
+          "id": "foot-preference-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "He joked that he was a foot guy.",
+          "ru": "Он пошутил, что предпочитает ступни.",
+          "id": "foot-preference-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The comedian used foot guy as a playful self-description.",
+          "ru": "Комик шутливо назвал себя любителем ступней.",
+          "id": "foot-preference-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "foot-preference",
+      "part_of_speech": "noun phrase",
+      "definition_en": "An informal self-description for a man who is particularly attracted to feet.",
+      "usage_ru": "Разговорное, контекстное выражение о предпочтении. Без соответствующего контекста неоднозначно.",
+      "patterns": [
+        {
+          "pattern_en": "be a foot guy",
+          "explanation_ru": "назвать себя любителем ступней"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "ass man",
+          "word_id": "ass-man",
+          "difference_ru": "Указывает на другое предпочтение внешности."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "foot-preference-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In the dating joke, he described himself as a {{blank}}.",
+          "hint_ru": "Любитель ступней, неформально.",
+          "answers": [
+            "foot guy"
+          ],
+          "explanation_ru": "После a нужна именная фраза."
+        },
+        {
+          "id": "foot-preference-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She asked whether he was a {{blank}} in the context of attraction.",
+          "hint_ru": "Любитель ступней, контекст влечения.",
+          "answers": [
+            "foot guy"
+          ],
+          "explanation_ru": "Контекст определяет смысл сочетания."
+        },
+        {
+          "id": "foot-preference-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Передай, что комик шутливо назвал себя любителем ступней.",
+          "target_forms": [
+            "foot guy"
+          ],
+          "sample_answers": [
+            "He jokingly said he was a foot guy."
+          ],
+          "grading": "open",
+          "explanation_ru": "Неформальное самоописание."
         }
       ]
     }
   ],
   "register": "informal",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

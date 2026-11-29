@@ -13,7 +13,103 @@
       "examples": [
         {
           "en": "He's the host of the show.",
-          "ru": "Он ведущий шоу."
+          "ru": "Он ведущий шоу.",
+          "id": "event-host-or-home-host-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "Our host showed us around the house.",
+          "ru": "Хозяин показал нам дом.",
+          "id": "event-host-or-home-host-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The new host interviews musicians every week.",
+          "ru": "Новый ведущий каждую неделю беседует с музыкантами.",
+          "id": "event-host-or-home-host-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "event-host-or-home-host",
+      "part_of_speech": "noun",
+      "definition_en": "A person who welcomes guests or presents a show or event.",
+      "usage_ru": "Host может быть ведущим передачи, организатором или принимающей стороной. Пол человека не обязательно уточнять.",
+      "patterns": [
+        {
+          "pattern_en": "the host of a show",
+          "explanation_ru": "ведущий шоу"
+        },
+        {
+          "pattern_en": "our host",
+          "explanation_ru": "принимающая сторона"
+        }
+      ],
+      "forms": [
+        {
+          "form": "hosts",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "hosted",
+          "note_ru": "проводил мероприятие"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "guest",
+          "word_id": null,
+          "difference_ru": "Гость, host — тот, кто принимает гостей."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "event-host-or-home-host-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The {{blank}} welcomed the guests as they arrived.",
+          "hint_ru": "Хозяин или организатор, принимающий гостей.",
+          "answers": [
+            "host"
+          ],
+          "explanation_ru": "Host встречает гостей."
+        },
+        {
+          "id": "event-host-or-home-host-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Who's the {{blank}} of this podcast?",
+          "hint_ru": "Ведущий подкаста.",
+          "answers": [
+            "host"
+          ],
+          "explanation_ru": "Host of — ведущий конкретной передачи."
+        },
+        {
+          "id": "event-host-or-home-host-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Скажи, что ведущий шоу умеет задавать хорошие вопросы.",
+          "target_forms": [
+            "host"
+          ],
+          "sample_answers": [
+            "The host of the show asks great questions."
+          ],
+          "grading": "open",
+          "explanation_ru": "Host of a show — ведущий."
         }
       ]
     },
@@ -26,12 +122,134 @@
       "examples": [
         {
           "en": "Ask the host for a table.",
-          "ru": "Попроси администратора предоставить столик."
+          "ru": "Попроси администратора предоставить столик.",
+          "id": "restaurant-greeter-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The host checked our reservation.",
+          "ru": "Администратор проверил наше бронирование.",
+          "id": "restaurant-greeter-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "A host led us to a table by the window.",
+          "ru": "Администратор проводил нас к столику у окна.",
+          "id": "restaurant-greeter-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "restaurant-greeter",
+      "part_of_speech": "noun",
+      "definition_en": "A restaurant employee who welcomes customers and shows them to their tables.",
+      "usage_ru": "В ресторане host встречает и рассаживает гостей, не обязательно принимает заказ. Гендерно-нейтральное название.",
+      "patterns": [
+        {
+          "pattern_en": "restaurant host",
+          "explanation_ru": "администратор зала"
+        },
+        {
+          "pattern_en": "ask the host for a table",
+          "explanation_ru": "попросить столик"
+        }
+      ],
+      "forms": [
+        {
+          "form": "hosts",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "server",
+          "word_id": "server",
+          "difference_ru": "Обслуживает за столом, host встречает у входа"
+        },
+        {
+          "word": "hostess",
+          "word_id": "hostess",
+          "difference_ru": "Женщина, выполняющая эту роль."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "restaurant-greeter-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "When you arrive, tell the {{blank}} your name.",
+          "hint_ru": "Администратор у входа в ресторан.",
+          "answers": [
+            "host"
+          ],
+          "explanation_ru": "Host встречает гостей и проверяет брони."
+        },
+        {
+          "id": "restaurant-greeter-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The {{blank}} seated us near the kitchen.",
+          "hint_ru": "Администратор рассадил нас.",
+          "answers": [
+            "host"
+          ],
+          "explanation_ru": "Seat someone — усадить гостей за стол."
+        },
+        {
+          "id": "restaurant-greeter-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Расскажи, что администратор ресторана проводил вас к столику.",
+          "target_forms": [
+            "host"
+          ],
+          "sample_answers": [
+            "The host showed us to our table."
+          ],
+          "grading": "open",
+          "explanation_ru": "Show someone to a table — проводить к столику."
+        },
+        {
+          "id": "restaurant-greeter-usage-choice",
+          "type": "usage_choice",
+          "level": "B1",
+          "prompt_ru": "Кто обычно проверяет бронь у входа в ресторан?",
+          "options": [
+            {
+              "id": "a",
+              "text": "the host",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "the cook",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "the waiter serving the table",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "Host встречает и рассаживает гостей."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

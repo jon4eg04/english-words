@@ -12,12 +12,129 @@
       "examples": [
         {
           "en": "She tore up the letter.",
-          "ru": "Она разорвала письмо."
+          "ru": "Она разорвала письмо.",
+          "id": "rip-into-pieces-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "He tore up the old receipt.",
+          "ru": "Он разорвал старый чек.",
+          "id": "rip-into-pieces-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "Don't tear the paper up; I still need it.",
+          "ru": "Не разрывай бумагу, она мне ещё нужна.",
+          "id": "rip-into-pieces-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "rip-into-pieces",
+      "part_of_speech": "phrasal verb",
+      "definition_en": "To pull something apart into pieces, especially paper, or destroy it by tearing.",
+      "usage_ru": "Tear up с глаголом tear /ter/ (брит. /teə/) — разорвать. Разделяемый оборот: tear it up. Упомянутое в исходной записи грубое переносное употребление зависит от контекста и не подтверждено здесь как самостоятельное словарное значение. Отдельное tear up /tɪr/ — прослезиться; его не смешиваем с этим значением.",
+      "patterns": [
+        {
+          "pattern_en": "tear up a letter",
+          "explanation_ru": "разорвать письмо"
+        },
+        {
+          "pattern_en": "tear something up",
+          "explanation_ru": "разорвать что-либо"
+        }
+      ],
+      "forms": [
+        {
+          "form": "tears up",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "tore up",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "torn up",
+          "note_ru": "причастие"
+        },
+        {
+          "form": "tearing up",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "tear up (become tearful)",
+          "word_id": null,
+          "difference_ru": "Иное произношение и значение: прослезиться, а не разорвать."
+        },
+        {
+          "word": "rip up",
+          "word_id": null,
+          "difference_ru": "Близкий глагол со значением разорвать на части."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "She tore up it.",
+          "correct_en": "She tore it up.",
+          "explanation_ru": "Местоимение стоит между tear и up."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "rip-into-pieces-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She was angry and {{blank}} the note.",
+          "hint_ru": "Разорвала записку, прошедшее время.",
+          "answers": [
+            "tore up"
+          ],
+          "explanation_ru": "Tore — неправильная прошедшая форма tear."
+        },
+        {
+          "id": "rip-into-pieces-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "I don't need the receipt. You can {{blank}}.",
+          "hint_ru": "Разорвать его (местоимение it).",
+          "answers": [
+            "tear it up"
+          ],
+          "explanation_ru": "В разделяемом фразовом глаголе местоимение it ставится между tear и up."
+        },
+        {
+          "id": "rip-into-pieces-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Попроси друга разорвать ненужный чек.",
+          "target_forms": [
+            "tear up",
+            "tear it up"
+          ],
+          "sample_answers": [
+            "Please tear up that receipt."
+          ],
+          "grading": "open",
+          "explanation_ru": "Tear up означает разорвать на части."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

@@ -13,12 +13,115 @@
       "examples": [
         {
           "en": "He felt anxiety before the exam.",
-          "ru": "Он испытывал тревогу перед экзаменом."
+          "ru": "Он испытывал тревогу перед экзаменом.",
+          "id": "worry-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "She feels anxiety about flying.",
+          "ru": "Она испытывает тревогу из-за перелётов.",
+          "id": "worry-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "Exercise helps him manage his anxiety.",
+          "ru": "Физические упражнения помогают ему справляться с тревожностью.",
+          "id": "worry-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "worry",
+      "part_of_speech": "noun",
+      "definition_en": "A feeling of fear or worry about what may happen.",
+      "usage_ru": "Обычная тревога, выраженная тревожность или симптом; само слово не устанавливает диагноз.",
+      "patterns": [
+        {
+          "pattern_en": "anxiety about something",
+          "explanation_ru": "тревога по поводу чего-либо"
+        },
+        {
+          "pattern_en": "feel anxiety",
+          "explanation_ru": "испытывать тревогу"
+        }
+      ],
+      "forms": [
+        {
+          "form": "anxious",
+          "note_ru": "тревожный"
+        },
+        {
+          "form": "anxiously",
+          "note_ru": "тревожно"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "fear",
+          "word_id": null,
+          "difference_ru": "Fear чаще связан с конкретной угрозой."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I am anxiety before interviews.",
+          "correct_en": "I feel anxiety before interviews.",
+          "explanation_ru": "Anxiety — существительное, с be нужно anxious."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "worry-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He felt a lot of {{blank}} before the surgery.",
+          "hint_ru": "Сильная тревога.",
+          "answers": [
+            "anxiety"
+          ],
+          "explanation_ru": "A lot of сочетается с неисчисляемым anxiety."
+        },
+        {
+          "id": "worry-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She experiences {{blank}} in crowded places.",
+          "hint_ru": "Тревожность.",
+          "answers": [
+            "anxiety"
+          ],
+          "explanation_ru": "Experience anxiety — испытывать тревогу."
+        },
+        {
+          "id": "worry-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что публичные выступления вызывают у тебя тревогу.",
+          "target_forms": [
+            "anxiety"
+          ],
+          "sample_answers": [
+            "Public speaking causes me anxiety."
+          ],
+          "grading": "open",
+          "explanation_ru": "Cause someone anxiety — вызывать тревогу."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

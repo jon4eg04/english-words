@@ -13,12 +13,114 @@
       "examples": [
         {
           "en": "They cuddled on the sofa.",
-          "ru": "Они лежали в обнимку на диване."
+          "ru": "Они лежали в обнимку на диване.",
+          "id": "affectionate-hold-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "The child cuddled her teddy bear.",
+          "ru": "Ребёнок нежно обнял плюшевого медведя.",
+          "id": "affectionate-hold-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "We cuddled up on the couch during the movie.",
+          "ru": "Мы устроились в обнимку на диване во время фильма.",
+          "id": "affectionate-hold-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "affectionate-hold",
+      "part_of_speech": "verb",
+      "definition_en": "To hold someone close in a gentle and affectionate way.",
+      "usage_ru": "О ласковом, часто продолжительном контакте; cuddle someone или cuddle up to/with someone.",
+      "patterns": [
+        {
+          "pattern_en": "cuddle someone",
+          "explanation_ru": "нежно обнимать кого-то"
+        },
+        {
+          "pattern_en": "cuddle up with someone",
+          "explanation_ru": "устроиться в обнимку"
+        }
+      ],
+      "forms": [
+        {
+          "form": "cuddles",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "cuddled",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "cuddling",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "hug",
+          "word_id": null,
+          "difference_ru": "Обычно отдельное объятие, cuddle — продолжительное прижимание."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "affectionate-hold-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The little boy wanted to {{blank}} his mother.",
+          "hint_ru": "Нежно обнять и прижаться.",
+          "answers": [
+            "cuddle"
+          ],
+          "explanation_ru": "После wanted to начальная форма."
+        },
+        {
+          "id": "affectionate-hold-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "They spent the evening {{blank}} on the sofa.",
+          "hint_ru": "Лёжа в обнимку.",
+          "answers": [
+            "cuddling"
+          ],
+          "explanation_ru": "После spent time используется -ing."
+        },
+        {
+          "id": "affectionate-hold-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Предложи близкому человеку уютно устроиться в обнимку на диване.",
+          "target_forms": [
+            "cuddle",
+            "cuddle up"
+          ],
+          "sample_answers": [
+            "Let's cuddle up on the couch."
+          ],
+          "grading": "open",
+          "explanation_ru": "Cuddle up — устроиться рядом, прижавшись."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

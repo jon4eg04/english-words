@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "He uses a pain pump.",
-          "ru": "Он пользуется обезболивающей помпой."
+          "ru": "Он пользуется обезболивающей помпой.",
+          "id": "pain-medication-device-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The patient received pain relief through a pain pump.",
+          "ru": "Пациент получал обезболивание через помпу.",
+          "id": "pain-medication-device-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The doctor discussed an implanted pain pump.",
+          "ru": "Врач обсудил имплантируемую обезболивающую помпу.",
+          "id": "pain-medication-device-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "pain-medication-device",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A device that delivers controlled amounts of medication for pain relief.",
+      "usage_ru": "Медицинское устройство для дозированного введения обезболивающих. Может быть внешним или имплантируемым; не название конкретного препарата.",
+      "patterns": [
+        {
+          "pattern_en": "use a pain pump",
+          "explanation_ru": "использовать обезболивающую помпу"
+        },
+        {
+          "pattern_en": "implanted pain pump",
+          "explanation_ru": "имплантируемая помпа"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pain pumps",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "painkiller",
+          "word_id": null,
+          "difference_ru": "Обезболивающее лекарство, pain pump — устройство."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "pain-medication-device-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "After surgery, the hospital used a {{blank}} to deliver pain medication.",
+          "hint_ru": "Обезболивающая помпа.",
+          "answers": [
+            "pain pump"
+          ],
+          "explanation_ru": "Pain pump обозначает устройство."
+        },
+        {
+          "id": "pain-medication-device-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The specialist explained how the {{blank}} delivers medication.",
+          "hint_ru": "Обезболивающая помпа.",
+          "answers": [
+            "pain pump"
+          ],
+          "explanation_ru": "Устройство вводит дозированные количества препарата."
+        },
+        {
+          "id": "pain-medication-device-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что пациент получает обезболивающее с помощью специальной помпы.",
+          "target_forms": [
+            "pain pump"
+          ],
+          "sample_answers": [
+            "The patient receives pain medication through a pain pump."
+          ],
+          "grading": "open",
+          "explanation_ru": "Through указывает способ введения."
         }
       ]
     }
   ],
   "register": "medical",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

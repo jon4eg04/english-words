@@ -11,12 +11,109 @@
       "examples": [
         {
           "en": "The interest rate is too high.",
-          "ru": "Процентная ставка слишком высокая."
+          "ru": "Процентная ставка слишком высокая.",
+          "id": "percentage-cost-or-return-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The bank offered a lower interest rate.",
+          "ru": "Банк предложил более низкую процентную ставку.",
+          "id": "percentage-cost-or-return-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The interest rate on my savings account changed.",
+          "ru": "Ставка по моему сберегательному счёту изменилась.",
+          "id": "percentage-cost-or-return-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "percentage-cost-or-return",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A percentage used to calculate interest on borrowed or saved money.",
+      "usage_ru": "Процентная ставка по кредиту или вкладу. Обычно on a loan, at a rate of; не сама сумма процентов.",
+      "patterns": [
+        {
+          "pattern_en": "a fixed interest rate",
+          "explanation_ru": "фиксированная ставка"
+        },
+        {
+          "pattern_en": "interest rate on a loan",
+          "explanation_ru": "ставка по кредиту"
+        },
+        {
+          "pattern_en": "raise interest rates",
+          "explanation_ru": "повысить ставки"
+        }
+      ],
+      "forms": [
+        {
+          "form": "interest rates",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "accrue",
+          "word_id": "accrue",
+          "difference_ru": "Начисляться или накапливаться; interest rate — процент, по которому считают."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "percentage-cost-or-return-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "What's the {{blank}} on this loan?",
+          "hint_ru": "Процентная ставка по кредиту.",
+          "answers": [
+            "interest rate"
+          ],
+          "explanation_ru": "Rate on a loan — ставка по кредиту."
+        },
+        {
+          "id": "percentage-cost-or-return-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The central bank raised {{blank}} last month.",
+          "hint_ru": "Процентные ставки, мн. число.",
+          "answers": [
+            "interest rates"
+          ],
+          "explanation_ru": "Множественное число обобщает несколько ставок."
+        },
+        {
+          "id": "percentage-cost-or-return-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси в банке, фиксированная ли ставка по кредиту.",
+          "target_forms": [
+            "interest rate"
+          ],
+          "sample_answers": [
+            "Is the interest rate on this loan fixed?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Fixed rate не меняется в оговорённый период."
         }
       ]
     }
   ],
   "register": "financial",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

@@ -11,12 +11,110 @@
       "examples": [
         {
           "en": "They filed for bankruptcy.",
-          "ru": "Они подали заявление о банкротстве."
+          "ru": "Они подали заявление о банкротстве.",
+          "id": "legal-insolvency-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The company is facing bankruptcy.",
+          "ru": "Компания оказалась на грани банкротства.",
+          "id": "legal-insolvency-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "Bankruptcy doesn't always erase every debt.",
+          "ru": "Банкротство не всегда списывает все долги.",
+          "id": "legal-insolvency-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "legal-insolvency",
+      "part_of_speech": "noun",
+      "definition_en": "A legal state or process involving debts that cannot be paid.",
+      "usage_ru": "File for bankruptcy — подать заявление о банкротстве; не тождественно любому финансовому затруднению.",
+      "patterns": [
+        {
+          "pattern_en": "file for bankruptcy",
+          "explanation_ru": "подать на банкротство"
+        },
+        {
+          "pattern_en": "declare bankruptcy",
+          "explanation_ru": "объявить о банкротстве"
+        }
+      ],
+      "forms": [
+        {
+          "form": "bankrupt",
+          "note_ru": "обанкротившийся"
+        },
+        {
+          "form": "bankruptcies",
+          "note_ru": "случаи банкротства"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "debt",
+          "word_id": "debt",
+          "difference_ru": "Долг, а не юридическая процедура."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "legal-insolvency-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "After years of losses, the firm filed for {{blank}}.",
+          "hint_ru": "Банкротство.",
+          "answers": [
+            "bankruptcy"
+          ],
+          "explanation_ru": "File for bankruptcy — устойчивое сочетание."
+        },
+        {
+          "id": "legal-insolvency-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The business narrowly avoided {{blank}}.",
+          "hint_ru": "Банкротства удалось избежать.",
+          "answers": [
+            "bankruptcy"
+          ],
+          "explanation_ru": "Avoid bankruptcy — избежать банкротства."
+        },
+        {
+          "id": "legal-insolvency-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Сообщи, что компания подала заявление о банкротстве.",
+          "target_forms": [
+            "filed for bankruptcy",
+            "file for bankruptcy"
+          ],
+          "sample_answers": [
+            "The company filed for bankruptcy."
+          ],
+          "grading": "open",
+          "explanation_ru": "File for bankruptcy — юридически нейтральная формулировка."
         }
       ]
     }
   ],
   "register": "financial",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

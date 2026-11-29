@@ -12,12 +12,113 @@
       "examples": [
         {
           "en": "My clothes were soaked.",
-          "ru": "Моя одежда промокла насквозь."
+          "ru": "Моя одежда промокла насквозь.",
+          "id": "very-wet-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "My shoes were soaked after the walk.",
+          "ru": "После прогулки мои ботинки промокли насквозь.",
+          "id": "very-wet-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "We got soaked in the rain.",
+          "ru": "Мы насквозь промокли под дождём.",
+          "id": "very-wet-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "very-wet",
+      "part_of_speech": "adjective",
+      "definition_en": "Completely wet, or filled with liquid.",
+      "usage_ru": "Сильнее wet. Soaked through — промокший насквозь, soaked in/with — пропитанный. Soak — замачивать или пропитывать.",
+      "patterns": [
+        {
+          "pattern_en": "soaked through",
+          "explanation_ru": "промокший насквозь"
+        },
+        {
+          "pattern_en": "get soaked",
+          "explanation_ru": "сильно промокнуть"
+        },
+        {
+          "pattern_en": "soaked in water",
+          "explanation_ru": "пропитанный водой"
+        }
+      ],
+      "forms": [
+        {
+          "form": "soak",
+          "note_ru": "замачивать"
+        },
+        {
+          "form": "soaking wet",
+          "note_ru": "промокший насквозь"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "soggy",
+          "word_id": "soggy",
+          "difference_ru": "Размокший и потерявший форму, soaked просто сильно мокрый."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "very-wet-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "His jacket was completely {{blank}} after the storm.",
+          "hint_ru": "Промокшая насквозь.",
+          "answers": [
+            "soaked"
+          ],
+          "explanation_ru": "Completely soaked усиливает степень влажности."
+        },
+        {
+          "id": "very-wet-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "We forgot our umbrellas and got {{blank}}.",
+          "hint_ru": "Сильно промокли.",
+          "answers": [
+            "soaked"
+          ],
+          "explanation_ru": "Get soaked — промокнуть."
+        },
+        {
+          "id": "very-wet-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Расскажи, что попал под дождь и промок насквозь.",
+          "target_forms": [
+            "soaked"
+          ],
+          "sample_answers": [
+            "I got soaked in the rain."
+          ],
+          "grading": "open",
+          "explanation_ru": "Get soaked описывает переход в мокрое состояние."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "She works as a barista.",
-          "ru": "Она работает бариста."
+          "ru": "Она работает бариста.",
+          "id": "coffee-worker-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The barista made my coffee in two minutes.",
+          "ru": "Бариста приготовил мой кофе за две минуты.",
+          "id": "coffee-worker-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "Ask the barista for an extra shot.",
+          "ru": "Попроси бариста добавить порцию эспрессо.",
+          "id": "coffee-worker-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "coffee-worker",
+      "part_of_speech": "noun",
+      "definition_en": "A person who prepares and serves coffee drinks.",
+      "usage_ru": "Работник кофейни, который готовит кофе. Это не обязательно человек, обслуживающий столики.",
+      "patterns": [
+        {
+          "pattern_en": "work as a barista",
+          "explanation_ru": "работать бариста"
+        },
+        {
+          "pattern_en": "a skilled barista",
+          "explanation_ru": "опытный бариста"
+        }
+      ],
+      "forms": [
+        {
+          "form": "baristas",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "waiter",
+          "word_id": "waiter",
+          "difference_ru": "Обслуживает столики, barista готовит кофе."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "coffee-worker-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The {{blank}} made a heart in the foam.",
+          "hint_ru": "Бариста.",
+          "answers": [
+            "barista"
+          ],
+          "explanation_ru": "Barista готовит кофейные напитки."
+        },
+        {
+          "id": "coffee-worker-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "He's training to become a {{blank}}.",
+          "hint_ru": "Бариста, профессия.",
+          "answers": [
+            "barista"
+          ],
+          "explanation_ru": "После a нужен единственный экземпляр профессии."
+        },
+        {
+          "id": "coffee-worker-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Расскажи, что подруга работает бариста в кофейне.",
+          "target_forms": [
+            "barista"
+          ],
+          "sample_answers": [
+            "My friend works as a barista in a coffee shop."
+          ],
+          "grading": "open",
+          "explanation_ru": "Work as a + профессия."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "The humidity is high today.",
-          "ru": "Сегодня высокая влажность."
+          "ru": "Сегодня высокая влажность.",
+          "id": "air-moisture-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "weather"
+          ]
+        },
+        {
+          "en": "High humidity makes the heat feel worse.",
+          "ru": "Высокая влажность усиливает ощущение жары.",
+          "id": "air-moisture-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "weather"
+          ]
+        },
+        {
+          "en": "The device measures indoor humidity.",
+          "ru": "Устройство измеряет влажность в помещении.",
+          "id": "air-moisture-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "weather"
+          ]
+        }
+      ],
+      "id": "air-moisture",
+      "part_of_speech": "noun",
+      "definition_en": "The amount of water vapour in the air.",
+      "usage_ru": "О влажности воздуха, обычно неисчисляемое. Relative humidity — относительная влажность в процентах.",
+      "patterns": [
+        {
+          "pattern_en": "high humidity",
+          "explanation_ru": "высокая влажность"
+        },
+        {
+          "pattern_en": "relative humidity",
+          "explanation_ru": "относительная влажность"
+        }
+      ],
+      "forms": [
+        {
+          "form": "humid",
+          "note_ru": "влажный (о воздухе)"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "moisture",
+          "word_id": null,
+          "difference_ru": "Влага вообще, humidity — содержание водяного пара в воздухе."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "air-moisture-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The air feels sticky because of the high {{blank}}.",
+          "hint_ru": "Высокая влажность воздуха.",
+          "answers": [
+            "humidity"
+          ],
+          "explanation_ru": "High humidity — обычное сочетание."
+        },
+        {
+          "id": "air-moisture-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The weather report lists relative {{blank}} as 80 percent.",
+          "hint_ru": "Относительная влажность.",
+          "answers": [
+            "humidity"
+          ],
+          "explanation_ru": "Relative humidity выражают в процентах."
+        },
+        {
+          "id": "air-moisture-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Скажи, что из-за высокой влажности жара переносится тяжелее.",
+          "target_forms": [
+            "humidity"
+          ],
+          "sample_answers": [
+            "The high humidity makes the heat harder to bear."
+          ],
+          "grading": "open",
+          "explanation_ru": "Humidity относится к воздуху."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

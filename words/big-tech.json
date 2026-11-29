@@ -12,12 +12,100 @@
       "examples": [
         {
           "en": "Big Tech companies invest heavily in AI.",
-          "ru": "Крупнейшие технологические компании много инвестируют в ИИ."
+          "ru": "Крупнейшие технологические компании много инвестируют в ИИ.",
+          "id": "major-tech-companies-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "technology"
+          ]
+        },
+        {
+          "en": "Many graduates hope to work in Big Tech.",
+          "ru": "Многие выпускники надеются работать в крупных технологических компаниях.",
+          "id": "major-tech-companies-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "technology"
+          ]
+        },
+        {
+          "en": "Big Tech faces new competition.",
+          "ru": "Крупные технологические компании сталкиваются с новой конкуренцией.",
+          "id": "major-tech-companies-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "technology"
+          ]
+        }
+      ],
+      "id": "major-tech-companies",
+      "part_of_speech": "noun phrase",
+      "definition_en": "The large and influential companies in the technology industry, considered as a group.",
+      "usage_ru": "Собирательное название сектора и компаний, не фиксированный список фирм.",
+      "patterns": [
+        {
+          "pattern_en": "Big Tech companies",
+          "explanation_ru": "крупные технологические компании"
+        },
+        {
+          "pattern_en": "work in Big Tech",
+          "explanation_ru": "работать в крупном технологическом секторе"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "oligarch",
+          "word_id": "oligarch",
+          "difference_ru": "Влиятельный человек, Big Tech — компании или сектор."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "major-tech-companies-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She left a small startup to work in {{blank}}.",
+          "hint_ru": "Сектор крупнейших технологических компаний.",
+          "answers": [
+            "Big Tech"
+          ],
+          "explanation_ru": "Work in Big Tech описывает отрасль."
+        },
+        {
+          "id": "major-tech-companies-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The article discusses how {{blank}} companies collect data.",
+          "hint_ru": "Крупнейших технологических компаний.",
+          "answers": [
+            "Big Tech"
+          ],
+          "explanation_ru": "Big Tech уточняет companies."
+        },
+        {
+          "id": "major-tech-companies-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что крупнейшие технологические компании инвестируют в облачные сервисы.",
+          "target_forms": [
+            "Big Tech"
+          ],
+          "sample_answers": [
+            "Big Tech companies invest heavily in cloud services."
+          ],
+          "grading": "open",
+          "explanation_ru": "Big Tech — коллективное обозначение."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

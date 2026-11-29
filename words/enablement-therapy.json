@@ -11,12 +11,96 @@
       "examples": [
         {
           "en": "He described it as enablement therapy.",
-          "ru": "Он назвал это терапией, которая лишь потакает проблемам."
+          "ru": "Он назвал это терапией, которая лишь потакает проблемам.",
+          "id": "critical-therapy-label-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The speaker used the phrase enablement therapy as a criticism.",
+          "ru": "Оратор употребил выражение enablement therapy как критику.",
+          "id": "critical-therapy-label-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The term enablement therapy was his own description of the sessions.",
+          "ru": "Это выражение было его собственной характеристикой сеансов.",
+          "id": "critical-therapy-label-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "critical-therapy-label",
+      "part_of_speech": "noun phrase",
+      "definition_en": "An ironic label for therapy perceived as reinforcing unhealthy behaviour.",
+      "usage_ru": "Не устоявшееся клиническое название. Передавай как оценку говорящего.",
+      "patterns": [
+        {
+          "pattern_en": "call it enablement therapy",
+          "explanation_ru": "назвать это потакающей терапией"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "enable",
+          "word_id": "enable",
+          "difference_ru": "Глагол «позволять/потакать», не название терапии."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "critical-therapy-label-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The critic called the approach {{blank}}, not a medical term.",
+          "hint_ru": "Саркастическое название терапии, которая якобы потакает проблемам.",
+          "answers": [
+            "enablement therapy"
+          ],
+          "explanation_ru": "Это оценочное ситуативное обозначение."
+        },
+        {
+          "id": "critical-therapy-label-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "She asked what the speaker meant by {{blank}}.",
+          "hint_ru": "Его выражение о потакающей терапии.",
+          "answers": [
+            "enablement therapy"
+          ],
+          "explanation_ru": "Meant by вводит цитируемое выражение."
+        },
+        {
+          "id": "critical-therapy-label-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Передай, что собеседник назвал подход потакающей терапией, но это не официальный термин.",
+          "target_forms": [
+            "enablement therapy"
+          ],
+          "sample_answers": [
+            "He called it enablement therapy, but that's not a standard clinical term."
+          ],
+          "grading": "open",
+          "explanation_ru": "Сохраняется статус цитируемой оценки."
         }
       ]
     }
   ],
   "register": "informal",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

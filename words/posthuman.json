@@ -12,12 +12,110 @@
       "examples": [
         {
           "en": "The story imagines a posthuman society.",
-          "ru": "В этой истории представлено постчеловеческое общество."
+          "ru": "В этой истории представлено постчеловеческое общество.",
+          "id": "beyond-human-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "philosophy"
+          ]
+        },
+        {
+          "en": "The novel follows a posthuman being.",
+          "ru": "Роман повествует о постчеловеческом существе.",
+          "id": "beyond-human-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "philosophy"
+          ]
+        },
+        {
+          "en": "The lecture explored what a posthuman future might look like.",
+          "ru": "На лекции обсуждали, каким может быть постчеловеческое будущее.",
+          "id": "beyond-human-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "philosophy"
+          ]
+        }
+      ],
+      "id": "beyond-human",
+      "part_of_speech": "noun / adjective",
+      "definition_en": "A being or condition imagined as extending beyond familiar human limitations.",
+      "usage_ru": "В философии и фантастике posthuman может быть существительным или прилагательным. Точный смысл зависит от подхода, не обязательно киборг.",
+      "patterns": [
+        {
+          "pattern_en": "a posthuman being",
+          "explanation_ru": "постчеловек"
+        },
+        {
+          "pattern_en": "posthuman future",
+          "explanation_ru": "постчеловеческое будущее"
+        }
+      ],
+      "forms": [
+        {
+          "form": "posthumans",
+          "note_ru": "мн. число существительного"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "posthumanism",
+          "word_id": "posthumanism",
+          "difference_ru": "Философское направление, а posthuman — характеристика или существо."
+        },
+        {
+          "word": "transhumanism",
+          "word_id": "transhumanism",
+          "difference_ru": "Движение за расширение возможностей человека, не сам постчеловек."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "beyond-human-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The story imagines a {{blank}} civilization beyond ordinary human limits.",
+          "hint_ru": "Постчеловеческая цивилизация.",
+          "answers": [
+            "posthuman"
+          ],
+          "explanation_ru": "Прилагательное перед существительным."
+        },
+        {
+          "id": "beyond-human-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "In the novel, the transformed being is described as a {{blank}}.",
+          "hint_ru": "Постчеловек.",
+          "answers": [
+            "posthuman"
+          ],
+          "explanation_ru": "Здесь слово используется как существительное."
+        },
+        {
+          "id": "beyond-human-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Опиши фантастический роман о цивилизации за пределами привычных человеческих возможностей.",
+          "target_forms": [
+            "posthuman"
+          ],
+          "sample_answers": [
+            "The novel explores a posthuman civilization."
+          ],
+          "grading": "open",
+          "explanation_ru": "Posthuman уточняет характер цивилизации."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

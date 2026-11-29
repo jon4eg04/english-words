@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "Posthumanism questions the idea that humans are the center of everything.",
-          "ru": "Постгуманизм ставит под сомнение представление о человеке как центре всего."
+          "ru": "Постгуманизм ставит под сомнение представление о человеке как центре всего.",
+          "id": "philosophical-approaches-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "philosophy"
+          ]
+        },
+        {
+          "en": "The course introduces students to posthumanism.",
+          "ru": "Курс знакомит студентов с постгуманизмом.",
+          "id": "philosophical-approaches-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "philosophy"
+          ]
+        },
+        {
+          "en": "Posthumanism asks how humans relate to nonhuman beings.",
+          "ru": "Постгуманизм исследует отношения человека с нечеловеческими существами.",
+          "id": "philosophical-approaches-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "philosophy"
+          ]
+        }
+      ],
+      "id": "philosophical-approaches",
+      "part_of_speech": "noun",
+      "definition_en": "A group of philosophical approaches that rethink human identity and the central place of humans.",
+      "usage_ru": "Постгуманизм переосмысливает исключительное положение человека, отношения людей, животных и технологий. Не равен просто улучшению тела технологиями.",
+      "patterns": [
+        {
+          "pattern_en": "philosophical posthumanism",
+          "explanation_ru": "философский постгуманизм"
+        },
+        {
+          "pattern_en": "study posthumanism",
+          "explanation_ru": "изучать постгуманизм"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "transhumanism",
+          "word_id": "transhumanism",
+          "difference_ru": "Сильнее акцентирует технологическое расширение человеческих возможностей."
+        },
+        {
+          "word": "posthuman",
+          "word_id": "posthuman",
+          "difference_ru": "Существо или характеристика, не направление."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "philosophical-approaches-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The philosophy seminar focused on {{blank}} and the idea of human exceptionalism.",
+          "hint_ru": "Постгуманизм.",
+          "answers": [
+            "posthumanism"
+          ],
+          "explanation_ru": "Термин связан с переосмыслением исключительности человека."
+        },
+        {
+          "id": "philosophical-approaches-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The writer draws on {{blank}} to question the human-centred view of nature.",
+          "hint_ru": "Постгуманизм.",
+          "answers": [
+            "posthumanism"
+          ],
+          "explanation_ru": "Human-centred view указывает на философский контекст."
+        },
+        {
+          "id": "philosophical-approaches-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, что постгуманизм ставит под вопрос центральное положение человека.",
+          "target_forms": [
+            "posthumanism"
+          ],
+          "sample_answers": [
+            "Posthumanism questions the idea that humans must be at the centre of everything."
+          ],
+          "grading": "open",
+          "explanation_ru": "Речь о философских подходах."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

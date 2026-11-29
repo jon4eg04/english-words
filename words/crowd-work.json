@@ -12,12 +12,106 @@
       "examples": [
         {
           "en": "Most of his clips are crowd work.",
-          "ru": "Большинство его роликов — это работа с залом."
+          "ru": "Большинство его роликов — это работа с залом.",
+          "id": "comedy-audience-interaction-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "entertainment"
+          ]
+        },
+        {
+          "en": "The comedian is famous for his crowd work.",
+          "ru": "Комик известен работой с залом.",
+          "id": "comedy-audience-interaction-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "entertainment"
+          ]
+        },
+        {
+          "en": "Her crowd work feels natural and spontaneous.",
+          "ru": "Её общение с залом выглядит естественным и спонтанным.",
+          "id": "comedy-audience-interaction-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "entertainment"
+          ]
+        }
+      ],
+      "id": "comedy-audience-interaction",
+      "part_of_speech": "noun phrase",
+      "definition_en": "The part of a comedy performance in which the performer interacts directly with the audience.",
+      "usage_ru": "В стендапе: вопросы зрителям, импровизация и шутки на основе ответов. Обычно неисчисляемое.",
+      "patterns": [
+        {
+          "pattern_en": "do crowd work",
+          "explanation_ru": "работать с залом"
+        },
+        {
+          "pattern_en": "crowd work clips",
+          "explanation_ru": "нарезки общения с залом"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "stand-up",
+          "word_id": null,
+          "difference_ru": "Жанр в целом, crowd work — взаимодействие с публикой."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "He did a crowd work for ten minutes.",
+          "correct_en": "He did crowd work for ten minutes.",
+          "explanation_ru": "Crowd work обычно неисчисляемое."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "comedy-audience-interaction-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Instead of telling prepared jokes, he did {{blank}}.",
+          "hint_ru": "Импровизированная работа с залом.",
+          "answers": [
+            "crowd work"
+          ],
+          "explanation_ru": "Do crowd work — обычное сочетание."
+        },
+        {
+          "id": "comedy-audience-interaction-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The club posted a {{blank}} clip from last night.",
+          "hint_ru": "Нарезка общения с залом.",
+          "answers": [
+            "crowd work"
+          ],
+          "explanation_ru": "Crowd work уточняет тип ролика."
+        },
+        {
+          "id": "comedy-audience-interaction-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что тебе нравятся ролики, где комик общается с аудиторией.",
+          "target_forms": [
+            "crowd work"
+          ],
+          "sample_answers": [
+            "I enjoy watching crowd work clips."
+          ],
+          "grading": "open",
+          "explanation_ru": "В комедии это конкретный вид взаимодействия."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "Let's meet at a coffee shop.",
-          "ru": "Давай встретимся в кофейне."
+          "ru": "Давай встретимся в кофейне.",
+          "id": "cafe-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "There's a small coffee shop near my office.",
+          "ru": "Рядом с моим офисом есть маленькая кофейня.",
+          "id": "cafe-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "I worked at a coffee shop during college.",
+          "ru": "Во время учёбы я работал в кофейне.",
+          "id": "cafe-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "cafe",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A place where people buy and drink coffee, often with snacks.",
+      "usage_ru": "Обычная кофейня. В Нидерландах coffee shop и coffeeshop могут обозначать также заведение по продаже каннабиса; смысл определяется контекстом.",
+      "patterns": [
+        {
+          "pattern_en": "at a coffee shop",
+          "explanation_ru": "в кофейне"
+        },
+        {
+          "pattern_en": "meet at a coffee shop",
+          "explanation_ru": "встретиться в кофейне"
+        }
+      ],
+      "forms": [
+        {
+          "form": "coffee shops",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "coffeeshop",
+          "word_id": "coffeeshop",
+          "difference_ru": "В нидерландском контексте coffeeshop часто обозначает заведение по продаже каннабиса. В этом смысле встречается и раздельное написание."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "cafe-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "Let's grab a latte at the {{blank}} across the street.",
+          "hint_ru": "Обычная кофейня.",
+          "answers": [
+            "coffee shop"
+          ],
+          "explanation_ru": "Coffee shop — место, где продают кофе."
+        },
+        {
+          "id": "cafe-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "She opened two {{blank}} last year.",
+          "hint_ru": "Две кофейни.",
+          "answers": [
+            "coffee shops"
+          ],
+          "explanation_ru": "После two нужна форма множественного числа."
+        },
+        {
+          "id": "cafe-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Предложи встретиться в кофейне около вокзала.",
+          "target_forms": [
+            "coffee shop"
+          ],
+          "sample_answers": [
+            "Let's meet at the coffee shop near the station."
+          ],
+          "grading": "open",
+          "explanation_ru": "Meet at — встретиться в конкретном месте."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "A2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

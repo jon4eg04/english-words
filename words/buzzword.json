@@ -12,12 +12,105 @@
       "examples": [
         {
           "en": "Stop using buzzwords.",
-          "ru": "Хватит бросаться модными словечками."
+          "ru": "Хватит бросаться модными словечками.",
+          "id": "fashionable-term-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "AI has become a marketing buzzword.",
+          "ru": "ИИ стал модным маркетинговым словечком.",
+          "id": "fashionable-term-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "His speech was full of buzzwords but offered no plan.",
+          "ru": "Его речь была полна модных терминов, но плана не было.",
+          "id": "fashionable-term-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "work"
+          ]
+        }
+      ],
+      "id": "fashionable-term",
+      "part_of_speech": "noun",
+      "definition_en": "A fashionable word or phrase used frequently, sometimes without a clear meaning.",
+      "usage_ru": "Часто критически о модных словах в маркетинге и работе; термин не обязательно бессмысленный.",
+      "patterns": [
+        {
+          "pattern_en": "marketing buzzword",
+          "explanation_ru": "маркетинговое модное словечко"
+        },
+        {
+          "pattern_en": "just a buzzword",
+          "explanation_ru": "просто модный термин"
+        }
+      ],
+      "forms": [
+        {
+          "form": "buzzwords",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "jargon",
+          "word_id": null,
+          "difference_ru": "Профессиональная лексика вообще, buzzword — модный термин."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "fashionable-term-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Innovation is just a {{blank}} if nothing changes.",
+          "hint_ru": "Модное словечко.",
+          "answers": [
+            "buzzword"
+          ],
+          "explanation_ru": "A buzzword — отдельный модный термин."
+        },
+        {
+          "id": "fashionable-term-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The report is packed with empty {{blank}}.",
+          "hint_ru": "Модными словечками, мн. число.",
+          "answers": [
+            "buzzwords"
+          ],
+          "explanation_ru": "With + множественное число подходит к множеству терминов."
+        },
+        {
+          "id": "fashionable-term-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Скажи, что презентация полна модных слов, но не даёт конкретики.",
+          "target_forms": [
+            "buzzwords"
+          ],
+          "sample_answers": [
+            "Your presentation is full of buzzwords, but it lacks details."
+          ],
+          "grading": "open",
+          "explanation_ru": "Buzzwords часто употребляется критически."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

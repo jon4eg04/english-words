@@ -12,16 +12,130 @@
       "examples": [
         {
           "en": "Interest continues to accrue on the debt.",
-          "ru": "На долг продолжают начисляться проценты."
+          "ru": "На долг продолжают начисляться проценты.",
+          "id": "accumulate-over-time-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
         },
         {
           "en": "The loan is accruing interest.",
-          "ru": "По кредиту начисляются проценты."
+          "ru": "По кредиту начисляются проценты.",
+          "id": "accumulate-over-time-original-2",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "Interest accrued while I was away.",
+          "ru": "Пока меня не было, начислялись проценты.",
+          "id": "accumulate-over-time-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "Employees accrue paid leave each month.",
+          "ru": "Работники ежемесячно накапливают оплачиваемые дни отпуска.",
+          "id": "accumulate-over-time-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "accumulate-over-time",
+      "part_of_speech": "verb",
+      "definition_en": "To build up or become due gradually over time.",
+      "usage_ru": "Проценты начисляются на сумму; также накапливаются отпускные дни или льготы. Глагол переходный или непереходный.",
+      "patterns": [
+        {
+          "pattern_en": "interest accrues on a loan",
+          "explanation_ru": "проценты начисляются на кредит"
+        },
+        {
+          "pattern_en": "accrue vacation days",
+          "explanation_ru": "накапливать дни отпуска"
+        }
+      ],
+      "forms": [
+        {
+          "form": "accrues",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "accrued",
+          "note_ru": "прошедшее и причастие"
+        },
+        {
+          "form": "accruing",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "interest rate",
+          "word_id": "interest-rate",
+          "difference_ru": "Ставка, а не процесс накопления."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "Interest is accrue daily.",
+          "correct_en": "Interest accrues daily.",
+          "explanation_ru": "В Present Simple с interest нужна форма accrues."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "accumulate-over-time-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Unpaid interest will {{blank}} over time.",
+          "hint_ru": "Будет накапливаться.",
+          "answers": [
+            "accrue"
+          ],
+          "explanation_ru": "После will начальная форма."
+        },
+        {
+          "id": "accumulate-over-time-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The account has {{blank}} interest since January.",
+          "hint_ru": "Накопил проценты, Present Perfect.",
+          "answers": [
+            "accrued"
+          ],
+          "explanation_ru": "После has нужна форма accrued."
+        },
+        {
+          "id": "accumulate-over-time-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, что проценты по долгу начисляются ежедневно.",
+          "target_forms": [
+            "accrue",
+            "accrues"
+          ],
+          "sample_answers": [
+            "Interest accrues on the debt every day."
+          ],
+          "grading": "open",
+          "explanation_ru": "Accrue on указывает на сумму, на которую начисляются проценты."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

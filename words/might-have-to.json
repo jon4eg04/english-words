@@ -11,12 +11,117 @@
       "examples": [
         {
           "en": "I might have to leave early.",
-          "ru": "Возможно, мне придётся уйти пораньше."
+          "ru": "Возможно, мне придётся уйти пораньше.",
+          "id": "possible-necessity-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "grammar"
+          ]
+        },
+        {
+          "en": "We might have to cancel the trip.",
+          "ru": "Возможно, нам придётся отменить поездку.",
+          "id": "possible-necessity-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "grammar"
+          ]
+        },
+        {
+          "en": "She might have to work late tonight.",
+          "ru": "Возможно, ей придётся задержаться на работе.",
+          "id": "possible-necessity-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "grammar"
+          ]
+        }
+      ],
+      "id": "possible-necessity",
+      "part_of_speech": "grammar construction",
+      "definition_en": "A phrase expressing that something may become necessary.",
+      "usage_ru": "Might + have to + начальная форма. Выражает возможную необходимость, не уверенное обязательство.",
+      "patterns": [
+        {
+          "pattern_en": "might have to do something",
+          "explanation_ru": "возможно, придётся что-то сделать"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "must",
+          "word_id": null,
+          "difference_ru": "Выражает сильную необходимость, might have to — лишь возможную."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I might has to leave.",
+          "correct_en": "I might have to leave.",
+          "explanation_ru": "После модального might начальная форма have."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "possible-necessity-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "If the train is cancelled, we {{blank}} take a taxi.",
+          "hint_ru": "Возможно, придётся взять такси.",
+          "answers": [
+            "might have to"
+          ],
+          "explanation_ru": "Might выражает возможность, have to — необходимость."
+        },
+        {
+          "id": "possible-necessity-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "I {{blank}} call the doctor if it gets worse.",
+          "hint_ru": "Возможно, придётся позвонить врачу.",
+          "answers": [
+            "might have to"
+          ],
+          "explanation_ru": "После выражения стоит начальная форма call."
+        },
+        {
+          "id": "possible-necessity-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Предупреди друга, что, возможно, придётся уйти раньше.",
+          "target_forms": [
+            "might have to"
+          ],
+          "sample_answers": [
+            "I might have to leave early today."
+          ],
+          "grading": "open",
+          "explanation_ru": "Это возможная, а не гарантированная необходимость."
+        },
+        {
+          "id": "possible-necessity-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: Will you stay until the end?",
+          "prompt_ru": "Ответь, что, возможно, придётся уйти раньше.",
+          "target_forms": [
+            "might have to"
+          ],
+          "sample_answers": [
+            "I might have to leave early."
+          ],
+          "grading": "open",
+          "explanation_ru": "Might оставляет неопределённость."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

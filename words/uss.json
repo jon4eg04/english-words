@@ -11,12 +11,125 @@
       "examples": [
         {
           "en": "The USS Enterprise was an aircraft carrier.",
-          "ru": "USS Enterprise был авианосцем."
+          "ru": "USS Enterprise был авианосцем.",
+          "id": "us-navy-prefix-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "navy"
+          ]
+        },
+        {
+          "en": "USS Constitution is a historic naval ship.",
+          "ru": "USS Constitution — исторический военный корабль.",
+          "id": "us-navy-prefix-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "navy"
+          ]
+        },
+        {
+          "en": "The documentary follows sailors aboard USS Nimitz.",
+          "ru": "Документальный фильм рассказывает о моряках на борту USS Nimitz.",
+          "id": "us-navy-prefix-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "navy"
+          ]
+        }
+      ],
+      "id": "us-navy-prefix",
+      "part_of_speech": "abbreviation",
+      "definition_en": "The prefix United States Ship used for commissioned ships of the US Navy.",
+      "usage_ru": "Префикс введённых в строй кораблей ВМС США. Не путать с USNS или HMS. Артикль the перед USS + имя часто допустим в обычной речи.",
+      "patterns": [
+        {
+          "pattern_en": "USS + ship name",
+          "explanation_ru": "префикс названия корабля"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "HMS",
+          "word_id": "hms",
+          "difference_ru": "Корабль британского флота."
+        },
+        {
+          "word": "HMP",
+          "word_id": "hmp",
+          "difference_ru": "Британская тюрьма."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "us-navy-prefix-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The abbreviation {{blank}} stands for United States Ship.",
+          "hint_ru": "Корабельный префикс ВМС США.",
+          "answers": [
+            "USS"
+          ],
+          "explanation_ru": "United States Ship сокращается до USS."
+        },
+        {
+          "id": "us-navy-prefix-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The US Navy ship {{blank}} Constitution is known for its long history.",
+          "hint_ru": "Префикс американского корабля.",
+          "answers": [
+            "USS"
+          ],
+          "explanation_ru": "USS относится к американскому флоту."
+        },
+        {
+          "id": "us-navy-prefix-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что означает USS перед названием американского военного корабля.",
+          "target_forms": [
+            "USS"
+          ],
+          "sample_answers": [
+            "USS stands for United States Ship."
+          ],
+          "grading": "open",
+          "explanation_ru": "Префикс относится к кораблям ВМС США."
+        },
+        {
+          "id": "us-navy-prefix-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Какой префикс обозначает корабль ВМС США?",
+          "options": [
+            {
+              "id": "c",
+              "text": "HMP",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "USS",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "HMS",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "USS — United States Ship, HMS — британский корабль, HMP — тюрьма."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

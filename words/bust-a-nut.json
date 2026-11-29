@@ -12,12 +12,105 @@
       "examples": [
         {
           "en": "He busted a nut.",
-          "ru": "Он кончил."
+          "ru": "Он кончил.",
+          "id": "vulgar-ejaculation-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The phrase bust a nut is vulgar slang.",
+          "ru": "Фраза bust a nut — вульгарный сленг.",
+          "id": "vulgar-ejaculation-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "She asked what bust a nut meant in the joke.",
+          "ru": "Она спросила, что значит эта грубая фраза в шутке.",
+          "id": "vulgar-ejaculation-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "vulgar-ejaculation",
+      "part_of_speech": "idiom",
+      "definition_en": "A vulgar slang expression meaning to ejaculate.",
+      "usage_ru": "Грубый американский сленг. В нейтральной речи используй ejaculate.",
+      "patterns": [
+        {
+          "pattern_en": "bust a nut",
+          "explanation_ru": "грубое выражение"
+        }
+      ],
+      "forms": [
+        {
+          "form": "busted a nut",
+          "note_ru": "прошедшее время"
+        },
+        {
+          "form": "busting a nut",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "ejaculate",
+          "word_id": null,
+          "difference_ru": "Нейтральное медицинское или описательное слово."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "vulgar-ejaculation-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "In informal slang, the phrase {{blank}} means to ejaculate.",
+          "hint_ru": "Грубое выражение из трёх слов.",
+          "answers": [
+            "bust a nut"
+          ],
+          "explanation_ru": "Вульгарный идиоматический оборот."
+        },
+        {
+          "id": "vulgar-ejaculation-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The past tense of bust a nut is {{blank}}.",
+          "hint_ru": "Прошедшая форма грубого выражения.",
+          "answers": [
+            "busted a nut"
+          ],
+          "explanation_ru": "В этой фразе допустима форма busted, артикль a сохраняется."
+        },
+        {
+          "id": "vulgar-ejaculation-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Назови грубое американское выражение, которое обсуждают как синоним ejaculate.",
+          "target_forms": [
+            "bust a nut"
+          ],
+          "sample_answers": [
+            "The slang expression is bust a nut."
+          ],
+          "grading": "open",
+          "explanation_ru": "Проверяется распознавание регистра."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

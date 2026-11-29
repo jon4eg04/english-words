@@ -12,7 +12,99 @@
       "examples": [
         {
           "en": "Losing my job was a wake-up call.",
-          "ru": "Потеря работы заставила меня одуматься."
+          "ru": "Потеря работы заставила меня одуматься.",
+          "id": "realization-trigger-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The failed exam was a wake-up call for him.",
+          "ru": "Проваленный экзамен стал для него тревожным сигналом.",
+          "id": "realization-trigger-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The incident should serve as a wake-up call to the company.",
+          "ru": "Инцидент должен стать для компании поводом пересмотреть подход.",
+          "id": "realization-trigger-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "realization-trigger",
+      "part_of_speech": "noun / idiom",
+      "definition_en": "An event that makes someone realize a serious problem and the need to change.",
+      "usage_ru": "Переносно: тревожный сигнал, заставляющий пересмотреть поведение или ситуацию. Часто a wake-up call for someone.",
+      "patterns": [
+        {
+          "pattern_en": "a wake-up call for someone",
+          "explanation_ru": "тревожный сигнал для кого-либо"
+        },
+        {
+          "pattern_en": "serve as a wake-up call",
+          "explanation_ru": "послужить встряской"
+        }
+      ],
+      "forms": [
+        {
+          "form": "wake-up calls",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "warning",
+          "word_id": null,
+          "difference_ru": "Предупреждение, wake-up call обычно подчёркивает осознание необходимости изменений."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "realization-trigger-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The huge electricity bill was a {{blank}} to reduce our energy use.",
+          "hint_ru": "Тревожный звоночек, заставивший задуматься.",
+          "answers": [
+            "wake-up call"
+          ],
+          "explanation_ru": "Wake-up call здесь событие, побуждающее измениться."
+        },
+        {
+          "id": "realization-trigger-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The accident served as a serious {{blank}} for the whole team.",
+          "hint_ru": "Отрезвляющий сигнал для команды.",
+          "answers": [
+            "wake-up call"
+          ],
+          "explanation_ru": "Serve as a wake-up call — послужить встряской."
+        },
+        {
+          "id": "realization-trigger-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что неудачный проект заставил команду осознать серьёзность проблемы.",
+          "target_forms": [
+            "wake-up call"
+          ],
+          "sample_answers": [
+            "The failed project was a wake-up call for the team."
+          ],
+          "grading": "open",
+          "explanation_ru": "Переносное значение, не буквальный звонок."
         }
       ]
     },
@@ -24,12 +116,120 @@
       "examples": [
         {
           "en": "I'd like a wake-up call at seven.",
-          "ru": "Разбудите меня звонком в семь."
+          "ru": "Разбудите меня звонком в семь.",
+          "id": "hotel-waking-service-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "travel"
+          ]
+        },
+        {
+          "en": "The receptionist arranged a wake-up call for six.",
+          "ru": "Администратор организовал звонок для пробуждения на шесть утра.",
+          "id": "hotel-waking-service-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "travel"
+          ]
+        },
+        {
+          "en": "I missed my wake-up call and overslept.",
+          "ru": "Я пропустил звонок для пробуждения и проспал.",
+          "id": "hotel-waking-service-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "travel"
+          ]
+        }
+      ],
+      "id": "hotel-waking-service",
+      "part_of_speech": "noun",
+      "definition_en": "A telephone call arranged to wake someone at a particular time, especially at a hotel.",
+      "usage_ru": "Услуга отеля: request a wake-up call, a wake-up call at seven. Не будильник, а звонок.",
+      "patterns": [
+        {
+          "pattern_en": "request a wake-up call",
+          "explanation_ru": "заказать звонок для пробуждения"
+        },
+        {
+          "pattern_en": "a wake-up call at seven",
+          "explanation_ru": "звонок в семь"
+        }
+      ],
+      "forms": [
+        {
+          "form": "wake-up calls",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "alarm clock",
+          "word_id": null,
+          "difference_ru": "Будильник, wake-up call — телефонный звонок."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "hotel-waking-service-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Could I get a {{blank}} at 5:30 tomorrow morning?",
+          "hint_ru": "Звонок для пробуждения в отеле.",
+          "answers": [
+            "wake-up call"
+          ],
+          "explanation_ru": "At вводит нужное время звонка."
+        },
+        {
+          "id": "hotel-waking-service-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The hotel offers free {{blank}} for early departures.",
+          "hint_ru": "Звонки для пробуждения, мн. число.",
+          "answers": [
+            "wake-up calls"
+          ],
+          "explanation_ru": "Plural calls для нескольких звонков."
+        },
+        {
+          "id": "hotel-waking-service-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Попроси администратора отеля разбудить тебя звонком в семь утра.",
+          "target_forms": [
+            "wake-up call"
+          ],
+          "sample_answers": [
+            "Could I have a wake-up call at seven tomorrow morning?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Have a wake-up call — заказать звонок."
+        },
+        {
+          "id": "hotel-waking-service-dialogue",
+          "type": "dialogue",
+          "level": "B2",
+          "context_en": "A: What time would you like to be woken up?",
+          "prompt_ru": "Закажи звонок на шесть утра.",
+          "target_forms": [
+            "wake-up call"
+          ],
+          "sample_answers": [
+            "A wake-up call at six, please."
+          ],
+          "grading": "open",
+          "explanation_ru": "Краткий ответ на вопрос администратора."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

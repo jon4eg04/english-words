@@ -12,12 +12,100 @@
       "examples": [
         {
           "en": "He's in a better place now.",
-          "ru": "Он теперь в лучшем мире."
+          "ru": "Он теперь в лучшем мире.",
+          "id": "better-place-euphemism-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "I hope she's in a better place now.",
+          "ru": "Надеюсь, теперь она в лучшем мире.",
+          "id": "better-place-euphemism-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "They moved to a better place near the sea.",
+          "ru": "Они переехали в более хорошее место у моря.",
+          "id": "better-place-euphemism-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "better-place-euphemism",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A more pleasant place; gently, the place someone is believed to be after death.",
+      "usage_ru": "После смерти be in a better place — утешительный эвфемизм, связанный с верой или надеждой; без такого контекста значение буквальное.",
+      "patterns": [
+        {
+          "pattern_en": "be in a better place",
+          "explanation_ru": "находиться в лучшем мире"
+        },
+        {
+          "pattern_en": "go to a better place",
+          "explanation_ru": "уйти в лучший мир"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "pass away",
+          "word_id": null,
+          "difference_ru": "Означает умереть, а не находиться в лучшем мире."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "better-place-euphemism-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "After his death, she told the children he was in {{blank}}.",
+          "hint_ru": "В лучшем мире, эвфемизм.",
+          "answers": [
+            "a better place"
+          ],
+          "explanation_ru": "In a better place смягчает разговор о смерти."
+        },
+        {
+          "id": "better-place-euphemism-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "We need to find {{blank}} to live.",
+          "hint_ru": "Место получше, буквально.",
+          "answers": [
+            "a better place"
+          ],
+          "explanation_ru": "Find a better place to live — найти более подходящее жильё."
+        },
+        {
+          "id": "better-place-euphemism-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Мягко вырази надежду, что умерший близкий теперь в лучшем мире.",
+          "target_forms": [
+            "a better place"
+          ],
+          "sample_answers": [
+            "I hope he's in a better place now."
+          ],
+          "grading": "open",
+          "explanation_ru": "Выражение уместно, если соответствует убеждениям собеседника."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

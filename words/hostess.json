@@ -12,7 +12,104 @@
       "examples": [
         {
           "en": "The hostess showed us to our table.",
-          "ru": "Хостес проводила нас к столику."
+          "ru": "Хостес проводила нас к столику.",
+          "id": "female-restaurant-greeter-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The hostess asked if we had a reservation.",
+          "ru": "Хостес спросила, есть ли у нас бронь.",
+          "id": "female-restaurant-greeter-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "We waited near the hostess stand.",
+          "ru": "Мы ждали возле стойки администратора.",
+          "id": "female-restaurant-greeter-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "female-restaurant-greeter",
+      "part_of_speech": "noun",
+      "definition_en": "A woman who welcomes restaurant guests and shows them to their tables.",
+      "usage_ru": "В ресторане hostess — женщина, встречающая гостей. Host — нейтральная альтернатива.",
+      "patterns": [
+        {
+          "pattern_en": "restaurant hostess",
+          "explanation_ru": "хостес ресторана"
+        },
+        {
+          "pattern_en": "hostess stand",
+          "explanation_ru": "стойка администратора"
+        }
+      ],
+      "forms": [
+        {
+          "form": "hostesses",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "waitress",
+          "word_id": "waitress",
+          "difference_ru": "Принимает заказы и обслуживает столики, hostess встречает гостей."
+        },
+        {
+          "word": "host",
+          "word_id": "host",
+          "difference_ru": "Гендерно-нейтральное название."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "female-restaurant-greeter-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The {{blank}} greeted us at the restaurant entrance.",
+          "hint_ru": "Женщина-администратор у входа.",
+          "answers": [
+            "hostess"
+          ],
+          "explanation_ru": "Hostess встречает гостей, не обязательно обслуживает столики."
+        },
+        {
+          "id": "female-restaurant-greeter-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Two {{blank}} were checking reservations.",
+          "hint_ru": "Две хостес, мн. число.",
+          "answers": [
+            "hostesses"
+          ],
+          "explanation_ru": "После two форма множественного числа."
+        },
+        {
+          "id": "female-restaurant-greeter-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что хостес проверила бронь и проводила вас к столику.",
+          "target_forms": [
+            "hostess"
+          ],
+          "sample_answers": [
+            "The hostess checked our reservation and showed us to our table."
+          ],
+          "grading": "open",
+          "explanation_ru": "Show someone to a table — проводить к столику."
         }
       ]
     },
@@ -25,12 +122,105 @@
       "examples": [
         {
           "en": "She was a wonderful hostess.",
-          "ru": "Она была замечательной хозяйкой."
+          "ru": "Она была замечательной хозяйкой.",
+          "id": "female-host-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "Our hostess made everyone feel at home.",
+          "ru": "Хозяйка сделала так, что все почувствовали себя как дома.",
+          "id": "female-host-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "She was the hostess at the charity dinner.",
+          "ru": "Она была ведущей благотворительного ужина.",
+          "id": "female-host-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "female-host",
+      "part_of_speech": "noun",
+      "definition_en": "A woman who welcomes guests or presents an event.",
+      "usage_ru": "О принимающей хозяйке или ведущей. Host часто используется независимо от пола.",
+      "patterns": [
+        {
+          "pattern_en": "a gracious hostess",
+          "explanation_ru": "радушная хозяйка"
+        },
+        {
+          "pattern_en": "party hostess",
+          "explanation_ru": "хозяйка вечеринки"
+        }
+      ],
+      "forms": [
+        {
+          "form": "hostesses",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "host",
+          "word_id": "host",
+          "difference_ru": "Гендерно-нейтральное обозначение принимающей стороны или ведущего."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "female-host-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The {{blank}} greeted everyone at her front door.",
+          "hint_ru": "Принимающая хозяйка, женщина.",
+          "answers": [
+            "hostess"
+          ],
+          "explanation_ru": "Hostess здесь встречает гостей дома."
+        },
+        {
+          "id": "female-host-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She was a warm and generous {{blank}}.",
+          "hint_ru": "Радушная хозяйка.",
+          "answers": [
+            "hostess"
+          ],
+          "explanation_ru": "Сочетание описывает женщину, принимающую гостей."
+        },
+        {
+          "id": "female-host-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Поблагодари хозяйку за радушный приём.",
+          "target_forms": [
+            "hostess"
+          ],
+          "sample_answers": [
+            "Thank you for being such a wonderful hostess."
+          ],
+          "grading": "open",
+          "explanation_ru": "Thank you for being — благодарность за роль или поведение."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

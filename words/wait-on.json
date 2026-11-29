@@ -12,7 +12,113 @@
       "examples": [
         {
           "en": "She waited on our table.",
-          "ru": "Она обслуживала наш столик."
+          "ru": "Она обслуживала наш столик.",
+          "id": "serve-customers-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "She waited on several tables at once.",
+          "ru": "Она обслуживала несколько столиков одновременно.",
+          "id": "serve-customers-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "He was waiting on customers all evening.",
+          "ru": "Он весь вечер обслуживал клиентов.",
+          "id": "serve-customers-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "serve-customers",
+      "part_of_speech": "phrasal verb",
+      "definition_en": "To serve someone, especially a customer in a restaurant.",
+      "usage_ru": "Wait on someone или wait on a table — обслуживать. Не путать с wait for — ждать. В ресторане wait tables — работать официантом.",
+      "patterns": [
+        {
+          "pattern_en": "wait on a customer",
+          "explanation_ru": "обслуживать клиента"
+        },
+        {
+          "pattern_en": "wait on a table",
+          "explanation_ru": "обслуживать столик"
+        }
+      ],
+      "forms": [
+        {
+          "form": "waits on",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "waited on",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "waiting on",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "wait tables",
+          "word_id": "wait-tables",
+          "difference_ru": "Работать официантом вообще, wait on кого-то — обслуживать конкретных гостей."
+        },
+        {
+          "word": "wait for",
+          "word_id": null,
+          "difference_ru": "Ждать, а не обслуживать."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "serve-customers-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The restaurant was busy, and she had to {{blank}} six tables.",
+          "hint_ru": "Обслуживать столики.",
+          "answers": [
+            "wait on"
+          ],
+          "explanation_ru": "Wait on в ресторанном контексте означает обслуживать."
+        },
+        {
+          "id": "serve-customers-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He {{blank}} us when we visited the café yesterday.",
+          "hint_ru": "Обслуживал нас, прошедшее время.",
+          "answers": [
+            "waited on"
+          ],
+          "explanation_ru": "Waited on + дополнение."
+        },
+        {
+          "id": "serve-customers-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что официант обслуживал вашу компанию вчера.",
+          "target_forms": [
+            "waited on",
+            "wait on"
+          ],
+          "sample_answers": [
+            "He waited on our group yesterday."
+          ],
+          "grading": "open",
+          "explanation_ru": "В ресторанном контексте речь об обслуживании."
         }
       ]
     },
@@ -24,12 +130,130 @@
       "examples": [
         {
           "en": "We're waiting on a reply.",
-          "ru": "Мы ждём ответа."
+          "ru": "Мы ждём ответа.",
+          "id": "await-response-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "We're still waiting on approval from the client.",
+          "ru": "Мы всё ещё ждём согласования от клиента.",
+          "id": "await-response-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "I can't finish the report until I get the data I'm waiting on.",
+          "ru": "Я не могу закончить отчёт, пока не получу данные, которых жду.",
+          "id": "await-response-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "await-response",
+      "part_of_speech": "phrasal verb",
+      "definition_en": "To wait for something or someone, often while a decision or action is pending.",
+      "usage_ru": "Особенно американское употребление waiting on a reply/approval. Wait for нейтральнее и распространено в разных вариантах английского.",
+      "patterns": [
+        {
+          "pattern_en": "wait on a reply",
+          "explanation_ru": "ждать ответа"
+        },
+        {
+          "pattern_en": "wait on approval",
+          "explanation_ru": "ждать согласования"
+        }
+      ],
+      "forms": [
+        {
+          "form": "waited on",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "waiting on",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "wait for",
+          "word_id": null,
+          "difference_ru": "Общее «ждать», нейтральная альтернатива."
+        },
+        {
+          "word": "wait on (serve)",
+          "word_id": null,
+          "difference_ru": "В ресторанном контексте — обслуживать, а не ждать."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "await-response-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "We're still {{blank}} a reply from the supplier.",
+          "hint_ru": "Ждём ответа, используй американский оборот с on.",
+          "answers": [
+            "waiting on"
+          ],
+          "explanation_ru": "Present Continuous: waiting on a reply."
+        },
+        {
+          "id": "await-response-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The project is delayed because we are {{blank}} final approval.",
+          "hint_ru": "Ждём окончательного согласования, оборот с on.",
+          "answers": [
+            "waiting on"
+          ],
+          "explanation_ru": "Waiting on означает ожидание необходимого решения."
+        },
+        {
+          "id": "await-response-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Сообщи коллеге, что пока ждёшь ответа клиента.",
+          "target_forms": [
+            "waiting on",
+            "wait on"
+          ],
+          "sample_answers": [
+            "I'm still waiting on a response from the client."
+          ],
+          "grading": "open",
+          "explanation_ru": "Waiting on a response часто употребляется в американском деловом общении."
+        },
+        {
+          "id": "await-response-dialogue",
+          "type": "dialogue",
+          "level": "B2",
+          "context_en": "A: Can we start the project now?",
+          "prompt_ru": "Ответь, что пока ждёте согласования.",
+          "target_forms": [
+            "waiting on"
+          ],
+          "sample_answers": [
+            "We're still waiting on approval."
+          ],
+          "grading": "open",
+          "explanation_ru": "Ответ объясняет задержку."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

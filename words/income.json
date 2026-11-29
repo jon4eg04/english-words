@@ -11,12 +11,114 @@
       "examples": [
         {
           "en": "What's your monthly income?",
-          "ru": "Каков твой месячный доход?"
+          "ru": "Каков твой месячный доход?",
+          "id": "money-received-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "Her income comes from two jobs.",
+          "ru": "Её доход складывается из двух работ.",
+          "id": "money-received-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "They have a stable source of income.",
+          "ru": "У них стабильный источник дохода.",
+          "id": "money-received-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "money-received",
+      "part_of_speech": "noun",
+      "definition_en": "Money received from work, investments or other sources.",
+      "usage_ru": "О поступлениях за период. Income может быть gross или net и не равно только зарплате.",
+      "patterns": [
+        {
+          "pattern_en": "annual income",
+          "explanation_ru": "годовой доход"
+        },
+        {
+          "pattern_en": "monthly income",
+          "explanation_ru": "месячный доход"
+        },
+        {
+          "pattern_en": "source of income",
+          "explanation_ru": "источник дохода"
+        }
+      ],
+      "forms": [
+        {
+          "form": "incomes",
+          "note_ru": "доходы разных людей или групп"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "salary",
+          "word_id": null,
+          "difference_ru": "Зарплата от работы, income шире"
+        },
+        {
+          "word": "expenses",
+          "word_id": "expenses",
+          "difference_ru": "Расходы, а не поступления."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "money-received-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "He has a second source of {{blank}}.",
+          "hint_ru": "Источник дохода.",
+          "answers": [
+            "income"
+          ],
+          "explanation_ru": "Source of income — устойчивое сочетание."
+        },
+        {
+          "id": "money-received-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Our total {{blank}} increased this year.",
+          "hint_ru": "Общий доход.",
+          "answers": [
+            "income"
+          ],
+          "explanation_ru": "Income охватывает все поступления."
+        },
+        {
+          "id": "money-received-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Спроси, есть ли у человека доход помимо основной работы.",
+          "target_forms": [
+            "income"
+          ],
+          "sample_answers": [
+            "Do you have any other sources of income?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Sources of income может быть несколько."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

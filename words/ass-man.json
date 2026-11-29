@@ -11,12 +11,102 @@
       "examples": [
         {
           "en": "I'm an ass man.",
-          "ru": "Я больше по задницам."
+          "ru": "Я больше по задницам.",
+          "id": "physical-preference-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "He joked that he was an ass man.",
+          "ru": "Он пошутил, что предпочитает ягодицы.",
+          "id": "physical-preference-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The comedian described himself as an ass man.",
+          "ru": "Комик назвал себя любителем задниц.",
+          "id": "physical-preference-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "physical-preference",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A man especially attracted to someone's buttocks.",
+      "usage_ru": "Грубоватое самоописание предпочтения во внешности; неуместно в формальной речи, не означает конкретную сексуальную практику.",
+      "patterns": [
+        {
+          "pattern_en": "be an ass man",
+          "explanation_ru": "говорить о таком предпочтении"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "foot guy",
+          "word_id": "foot-guy",
+          "difference_ru": "Предпочтение ступней, а не ягодиц."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I'm a ass man.",
+          "correct_en": "I'm an ass man.",
+          "explanation_ru": "Перед гласным звуком нужен an."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "physical-preference-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In the joke, he said he was an {{blank}}.",
+          "hint_ru": "Любитель задниц, грубоватое самоописание.",
+          "answers": [
+            "ass man"
+          ],
+          "explanation_ru": "После an нужна именная фраза."
+        },
+        {
+          "id": "physical-preference-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He calls himself an {{blank}}, not a foot guy.",
+          "hint_ru": "Любитель ягодиц.",
+          "answers": [
+            "ass man"
+          ],
+          "explanation_ru": "Выражение указывает на предпочтение внешности."
+        },
+        {
+          "id": "physical-preference-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Передай, как комик грубовато назвал своё предпочтение ягодиц.",
+          "target_forms": [
+            "ass man"
+          ],
+          "sample_answers": [
+            "He said he was an ass man."
+          ],
+          "grading": "open",
+          "explanation_ru": "Не нейтральная характеристика."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

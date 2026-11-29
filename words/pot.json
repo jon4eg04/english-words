@@ -12,7 +12,94 @@
       "examples": [
         {
           "en": "Pot is legal in New Mexico.",
-          "ru": "В Нью-Мексико марихуана легальна."
+          "ru": "В Нью-Мексико марихуана легальна.",
+          "id": "cannabis-slang-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The documentary discusses laws concerning pot.",
+          "ru": "Документальный фильм обсуждает законодательство о марихуане.",
+          "id": "cannabis-slang-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The article notes that pot is an informal word for cannabis.",
+          "ru": "В статье отмечается, что pot — разговорное название каннабиса.",
+          "id": "cannabis-slang-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "cannabis-slang",
+      "part_of_speech": "noun",
+      "definition_en": "An informal term for cannabis or marijuana.",
+      "usage_ru": "Разговорное, преимущественно американское название вещества. Обычно неисчисляемое, контекст отличает от посуды.",
+      "patterns": [
+        {
+          "pattern_en": "smoke pot",
+          "explanation_ru": "разговорное выражение об употреблении каннабиса"
+        },
+        {
+          "pattern_en": "pot use",
+          "explanation_ru": "употребление каннабиса"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "cannabis",
+          "word_id": null,
+          "difference_ru": "Более нейтральное и официальное название."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "cannabis-slang-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In American slang, {{blank}} is another word for cannabis.",
+          "hint_ru": "Разговорное название марихуаны.",
+          "answers": [
+            "pot"
+          ],
+          "explanation_ru": "В этом контексте pot — неисчисляемое название вещества."
+        },
+        {
+          "id": "cannabis-slang-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The reporter used the informal term {{blank}} when discussing cannabis laws.",
+          "hint_ru": "Разговорный термин для марихуаны.",
+          "answers": [
+            "pot"
+          ],
+          "explanation_ru": "Речь о слове в контексте каннабиса, а не посуде."
+        },
+        {
+          "id": "cannabis-slang-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что pot в интервью — разговорное название каннабиса.",
+          "target_forms": [
+            "pot"
+          ],
+          "sample_answers": [
+            "Here, pot is an informal word for cannabis."
+          ],
+          "grading": "open",
+          "explanation_ru": "Контекст определяет значение."
         }
       ]
     },
@@ -25,12 +112,109 @@
       "examples": [
         {
           "en": "Put the soup in the pot.",
-          "ru": "Налей суп в кастрюлю."
+          "ru": "Налей суп в кастрюлю.",
+          "id": "container-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "Heat the water in a large pot.",
+          "ru": "Нагрей воду в большой кастрюле.",
+          "id": "container-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "She put the plant in a new pot.",
+          "ru": "Она пересадила растение в новый горшок.",
+          "id": "container-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "container",
+      "part_of_speech": "noun",
+      "definition_en": "A round container used for cooking, growing plants or storing things.",
+      "usage_ru": "Исчисляемое: a cooking pot, a flower pot, a pot of tea. В кухонном контексте также saucepan, pan.",
+      "patterns": [
+        {
+          "pattern_en": "a pot of soup",
+          "explanation_ru": "кастрюля супа"
+        },
+        {
+          "pattern_en": "flower pot",
+          "explanation_ru": "цветочный горшок"
+        },
+        {
+          "pattern_en": "put something in a pot",
+          "explanation_ru": "положить в кастрюлю"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pots",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "pan",
+          "word_id": null,
+          "difference_ru": "Обычно сковорода или широкая посуда, pot часто глубокая ёмкость."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "container-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Cook the vegetables in a large {{blank}}.",
+          "hint_ru": "Глубокая кастрюля.",
+          "answers": [
+            "pot"
+          ],
+          "explanation_ru": "In a pot — в кастрюле."
+        },
+        {
+          "id": "container-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The gardener bought three flower {{blank}}.",
+          "hint_ru": "Цветочные горшки, мн. число.",
+          "answers": [
+            "pots"
+          ],
+          "explanation_ru": "Three требует множественного числа."
+        },
+        {
+          "id": "container-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Попроси поставить на плиту большую кастрюлю воды.",
+          "target_forms": [
+            "pot"
+          ],
+          "sample_answers": [
+            "Put a large pot of water on the stove, please."
+          ],
+          "grading": "open",
+          "explanation_ru": "A pot of water — кастрюля с водой."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

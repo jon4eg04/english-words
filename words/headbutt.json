@@ -11,12 +11,117 @@
       "examples": [
         {
           "en": "He headbutted the door.",
-          "ru": "Он ударил дверь головой."
+          "ru": "Он ударил дверь головой.",
+          "id": "strike-with-head-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "The player was sent off for headbutting an opponent.",
+          "ru": "Игрока удалили за удар соперника головой.",
+          "id": "strike-with-head-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "The goat headbutted the gate.",
+          "ru": "Коза ударила ворота головой.",
+          "id": "strike-with-head-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "sports"
+          ]
+        }
+      ],
+      "id": "strike-with-head",
+      "part_of_speech": "verb",
+      "definition_en": "To hit someone or something with the head.",
+      "usage_ru": "О намеренном или случайном ударе головой; headbutt также существительное.",
+      "patterns": [
+        {
+          "pattern_en": "headbutt someone",
+          "explanation_ru": "ударить кого-то головой"
+        }
+      ],
+      "forms": [
+        {
+          "form": "headbutts",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "headbutted",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "headbutting",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "nod",
+          "word_id": null,
+          "difference_ru": "Кивнуть, а не ударить головой."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "He headbuted the wall.",
+          "correct_en": "He headbutted the wall.",
+          "explanation_ru": "Перед -ed удваивается t."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "strike-with-head-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The referee saw him {{blank}} another player.",
+          "hint_ru": "Ударить головой.",
+          "answers": [
+            "headbutt",
+            "headbutting"
+          ],
+          "explanation_ru": "После saw him можно употребить начальную форму или -ing."
+        },
+        {
+          "id": "strike-with-head-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The animal {{blank}} the fence yesterday.",
+          "hint_ru": "Ударило ограду головой, прошлое.",
+          "answers": [
+            "headbutted"
+          ],
+          "explanation_ru": "Headbutted — прошедшая форма."
+        },
+        {
+          "id": "strike-with-head-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что футболист получил красную карточку за удар соперника головой.",
+          "target_forms": [
+            "headbutted",
+            "headbutting"
+          ],
+          "sample_answers": [
+            "He got a red card for headbutting an opponent."
+          ],
+          "grading": "open",
+          "explanation_ru": "После for используется -ing."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

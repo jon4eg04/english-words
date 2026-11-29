@@ -12,12 +12,105 @@
       "examples": [
         {
           "en": "She's insufferable.",
-          "ru": "Она невыносима."
+          "ru": "Она невыносима.",
+          "id": "extremely-annoying-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "He's insufferable when he starts bragging.",
+          "ru": "Он невыносим, когда начинает хвастаться.",
+          "id": "extremely-annoying-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The noise became insufferable.",
+          "ru": "Шум стал невыносимым.",
+          "id": "extremely-annoying-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "extremely-annoying",
+      "part_of_speech": "adjective",
+      "definition_en": "So unpleasant or annoying that it is difficult to tolerate.",
+      "usage_ru": "Сильная негативная оценка человека, поведения или ситуации. Звучит резче annoying.",
+      "patterns": [
+        {
+          "pattern_en": "an insufferable person",
+          "explanation_ru": "несносный человек"
+        },
+        {
+          "pattern_en": "become insufferable",
+          "explanation_ru": "стать невыносимым"
+        }
+      ],
+      "forms": [
+        {
+          "form": "insufferably",
+          "note_ru": "невыносимо"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "annoying",
+          "word_id": null,
+          "difference_ru": "Раздражающий, insufferable — крайне неприятный, терпеть невозможно."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "extremely-annoying-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Her constant bragging is absolutely {{blank}}.",
+          "hint_ru": "Совершенно невыносимо.",
+          "answers": [
+            "insufferable"
+          ],
+          "explanation_ru": "Absolutely усиливает крайнее прилагательное."
+        },
+        {
+          "id": "extremely-annoying-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "I left because the man's behaviour had become {{blank}}.",
+          "hint_ru": "Несносным.",
+          "answers": [
+            "insufferable"
+          ],
+          "explanation_ru": "Become + прилагательное описывает изменение."
+        },
+        {
+          "id": "extremely-annoying-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Скажи, что собеседник становится невыносимым, когда постоянно перебивает.",
+          "target_forms": [
+            "insufferable"
+          ],
+          "sample_answers": [
+            "He's insufferable when he keeps interrupting people."
+          ],
+          "grading": "open",
+          "explanation_ru": "Сильная оценка поведения, а не нейтральное описание."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

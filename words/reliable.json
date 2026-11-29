@@ -12,12 +12,113 @@
       "examples": [
         {
           "en": "I need you to be reliable.",
-          "ru": "Мне нужно, чтобы я мог на тебя положиться."
+          "ru": "Мне нужно, чтобы я мог на тебя положиться.",
+          "id": "dependable-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "We need a reliable internet connection.",
+          "ru": "Нам нужно надёжное интернет-соединение.",
+          "id": "dependable-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "She's a reliable colleague who always meets deadlines.",
+          "ru": "Она надёжная коллега, всегда соблюдает сроки.",
+          "id": "dependable-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "work"
+          ]
+        }
+      ],
+      "id": "dependable",
+      "part_of_speech": "adjective",
+      "definition_en": "Able to be trusted to work well or provide accurate information.",
+      "usage_ru": "О людях, технике, услугах и источниках информации. Не всегда означает «правдивый», может быть «стабильно работающий».",
+      "patterns": [
+        {
+          "pattern_en": "a reliable source",
+          "explanation_ru": "надёжный источник"
+        },
+        {
+          "pattern_en": "a reliable person",
+          "explanation_ru": "надёжный человек"
+        },
+        {
+          "pattern_en": "reliable service",
+          "explanation_ru": "надёжная услуга"
+        }
+      ],
+      "forms": [
+        {
+          "form": "reliability",
+          "note_ru": "надёжность"
+        },
+        {
+          "form": "more reliable",
+          "note_ru": "более надёжный"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "trustworthy",
+          "word_id": null,
+          "difference_ru": "Заслуживающий доверия, reliable подчёркивает стабильность или точность."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "dependable-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "I don't trust rumours. I need a {{blank}} source.",
+          "hint_ru": "Надёжный источник.",
+          "answers": [
+            "reliable"
+          ],
+          "explanation_ru": "Reliable source — источник, которому можно доверять."
+        },
+        {
+          "id": "dependable-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "This car is old but very {{blank}}.",
+          "hint_ru": "Надёжная, редко подводит.",
+          "answers": [
+            "reliable"
+          ],
+          "explanation_ru": "Reliable описывает стабильность работы."
+        },
+        {
+          "id": "dependable-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Скажи, что ищешь надёжного сотрудника, который соблюдает сроки.",
+          "target_forms": [
+            "reliable"
+          ],
+          "sample_answers": [
+            "I'm looking for a reliable employee who meets deadlines."
+          ],
+          "grading": "open",
+          "explanation_ru": "Reliable описывает человека, на которого можно положиться."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

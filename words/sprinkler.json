@@ -12,12 +12,109 @@
       "examples": [
         {
           "en": "He fixes the sprinklers.",
-          "ru": "Он чинит оросители."
+          "ru": "Он чинит оросители.",
+          "id": "water-spraying-device-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "The sprinkler waters the lawn every morning.",
+          "ru": "Разбрызгиватель поливает газон каждое утро.",
+          "id": "water-spraying-device-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "The fire sprinklers activated automatically.",
+          "ru": "Противопожарные оросители сработали автоматически.",
+          "id": "water-spraying-device-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "water-spraying-device",
+      "part_of_speech": "noun",
+      "definition_en": "A device that sprays water, for example to water grass or help control a fire.",
+      "usage_ru": "Garden sprinkler — полив, fire sprinkler — часть противопожарной системы. Не обычный ручной распылитель во всех контекстах.",
+      "patterns": [
+        {
+          "pattern_en": "lawn sprinkler",
+          "explanation_ru": "разбрызгиватель для газона"
+        },
+        {
+          "pattern_en": "sprinkler system",
+          "explanation_ru": "система разбрызгивания"
+        },
+        {
+          "pattern_en": "fire sprinkler",
+          "explanation_ru": "противопожарный ороситель"
+        }
+      ],
+      "forms": [
+        {
+          "form": "sprinklers",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "hose",
+          "word_id": null,
+          "difference_ru": "Шланг, sprinkler распределяет воду распылением."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "water-spraying-device-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "We set up a garden {{blank}} to water the grass.",
+          "hint_ru": "Разбрызгиватель для полива.",
+          "answers": [
+            "sprinkler"
+          ],
+          "explanation_ru": "Garden sprinkler — устройство для распыления воды."
+        },
+        {
+          "id": "water-spraying-device-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The building has a fire {{blank}} system.",
+          "hint_ru": "Противопожарная спринклерная система.",
+          "answers": [
+            "sprinkler"
+          ],
+          "explanation_ru": "Fire sprinkler system — система водяного пожаротушения."
+        },
+        {
+          "id": "water-spraying-device-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Сообщи, что разбрызгиватель на газоне сломался.",
+          "target_forms": [
+            "sprinkler"
+          ],
+          "sample_answers": [
+            "The lawn sprinkler is broken."
+          ],
+          "grading": "open",
+          "explanation_ru": "Lawn уточняет тип оросителя."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

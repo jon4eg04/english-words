@@ -13,12 +13,116 @@
       "examples": [
         {
           "en": "A swath of examples supports the argument.",
-          "ru": "Множество примеров подкрепляет этот аргумент."
+          "ru": "Множество примеров подкрепляет этот аргумент.",
+          "id": "large-strip-or-portion-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The storm damaged a wide swath of forest.",
+          "ru": "Буря повредила обширную полосу леса.",
+          "id": "large-strip-or-portion-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The policy affects large swaths of the population.",
+          "ru": "Политика затрагивает значительные группы населения.",
+          "id": "large-strip-or-portion-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "large-strip-or-portion",
+      "part_of_speech": "noun",
+      "definition_en": "A wide strip of land or a large part of something.",
+      "usage_ru": "A swath of land — полоса территории; a swath of the population — значительная часть населения. Swathe — вариант написания, особенно в британском английском.",
+      "patterns": [
+        {
+          "pattern_en": "a wide swath of land",
+          "explanation_ru": "широкая полоса земли"
+        },
+        {
+          "pattern_en": "large swaths of the population",
+          "explanation_ru": "значительная часть населения"
+        }
+      ],
+      "forms": [
+        {
+          "form": "swaths",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "swathe",
+          "note_ru": "вариант написания"
+        },
+        {
+          "form": "swathes",
+          "note_ru": "мн. число варианта swathe"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "strip",
+          "word_id": null,
+          "difference_ru": "Полоса, swath часто подчёркивает большую ширину или охват."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "large-strip-or-portion-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The wildfire spread across a wide {{blank}} of land.",
+          "hint_ru": "Широкая полоса земли.",
+          "answers": [
+            "swath",
+            "swathe"
+          ],
+          "explanation_ru": "A swath of land — широкая полоса территории."
+        },
+        {
+          "id": "large-strip-or-portion-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The survey covered large {{blank}} of the country.",
+          "hint_ru": "Обширные части страны, мн. число.",
+          "answers": [
+            "swaths",
+            "swathes"
+          ],
+          "explanation_ru": "Plural forms зависят от варианта написания."
+        },
+        {
+          "id": "large-strip-or-portion-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Расскажи, что шторм повредил большую полосу леса.",
+          "target_forms": [
+            "swath",
+            "swathe"
+          ],
+          "sample_answers": [
+            "The storm damaged a large swath of forest."
+          ],
+          "grading": "open",
+          "explanation_ru": "Swath of forest обозначает протяжённую часть леса."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

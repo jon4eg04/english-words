@@ -12,12 +12,109 @@
       "examples": [
         {
           "en": "They were shagging.",
-          "ru": "Они трахались."
+          "ru": "Они трахались.",
+          "id": "british-sexual-slang-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The subtitles translated shag as have sex.",
+          "ru": "В субтитрах shag перевели как «заниматься сексом».",
+          "id": "british-sexual-slang-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The comedy uses shagging as a deliberately crude word.",
+          "ru": "В комедии shagging используется как намеренно грубое слово.",
+          "id": "british-sexual-slang-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "british-sexual-slang",
+      "part_of_speech": "verb",
+      "definition_en": "A British slang verb meaning to have sex with someone.",
+      "usage_ru": "Британский грубоватый сексуальный сленг, не формальное слово. Shag someone — переспать с кем-либо; не путать с другими значениями shag.",
+      "patterns": [
+        {
+          "pattern_en": "shag someone",
+          "explanation_ru": "грубоватое «переспать с кем-то»"
+        }
+      ],
+      "forms": [
+        {
+          "form": "shagged",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "shagging",
+          "note_ru": "форма -ing"
+        },
+        {
+          "form": "shags",
+          "note_ru": "третье лицо"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "have sex",
+          "word_id": null,
+          "difference_ru": "Нейтральнее, shag — британский сленг."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "british-sexual-slang-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In British slang, the verb {{blank}} can mean to have sex with someone.",
+          "hint_ru": "Глагол из британского сленга.",
+          "answers": [
+            "shag"
+          ],
+          "explanation_ru": "Это разговорное, грубоватое употребление."
+        },
+        {
+          "id": "british-sexual-slang-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The -ing form of shag is {{blank}}.",
+          "hint_ru": "Форма на -ing.",
+          "answers": [
+            "shagging"
+          ],
+          "explanation_ru": "Перед -ing удваивается g."
+        },
+        {
+          "id": "british-sexual-slang-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что shag в британской комедии — грубоватый глагол со значением have sex.",
+          "target_forms": [
+            "shag"
+          ],
+          "sample_answers": [
+            "In British slang, shag means to have sex."
+          ],
+          "grading": "open",
+          "explanation_ru": "Важно понимать регистр."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

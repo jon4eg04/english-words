@@ -11,12 +11,134 @@
       "examples": [
         {
           "en": "Close your eyes and make a wish.",
-          "ru": "Закрой глаза и загадай желание."
+          "ru": "Закрой глаза и загадай желание.",
+          "id": "express-a-wish-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "He made a wish when he saw a shooting star.",
+          "ru": "Он загадал желание, когда увидел падающую звезду.",
+          "id": "express-a-wish-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "Don't tell anyone what you wished for after making a wish.",
+          "ru": "Не рассказывай никому, что загадал.",
+          "id": "express-a-wish-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "express-a-wish",
+      "part_of_speech": "verb phrase",
+      "definition_en": "To silently or openly hope for something to come true, often in a special ritual.",
+      "usage_ru": "Например, перед задуванием свечей. Make-A-Wish с дефисами — отдельное название организации, не сама фраза.",
+      "patterns": [
+        {
+          "pattern_en": "make a wish",
+          "explanation_ru": "загадать желание"
+        },
+        {
+          "pattern_en": "make a wish before blowing out candles",
+          "explanation_ru": "загадать желание перед свечами"
+        }
+      ],
+      "forms": [
+        {
+          "form": "makes a wish",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "made a wish",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "making a wish",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "wish for something",
+          "word_id": null,
+          "difference_ru": "Желать чего-то конкретного, make a wish — загадать желание."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "She did a wish.",
+          "correct_en": "She made a wish.",
+          "explanation_ru": "В английском make a wish, не do."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "express-a-wish-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "Before you blow out the candles, {{blank}}.",
+          "hint_ru": "Загадай желание.",
+          "answers": [
+            "make a wish"
+          ],
+          "explanation_ru": "Повелительное наклонение: начальная форма."
+        },
+        {
+          "id": "express-a-wish-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "Yesterday she closed her eyes and {{blank}}.",
+          "hint_ru": "Загадала желание.",
+          "answers": [
+            "made a wish"
+          ],
+          "explanation_ru": "После yesterday нужна прошедшая форма made."
+        },
+        {
+          "id": "express-a-wish-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Друг собирается задуть свечи. Предложи ему загадать желание.",
+          "target_forms": [
+            "make a wish"
+          ],
+          "sample_answers": [
+            "Make a wish!"
+          ],
+          "grading": "open",
+          "explanation_ru": "Так обычно предлагают загадать желание."
+        },
+        {
+          "id": "express-a-wish-dialogue",
+          "type": "dialogue",
+          "level": "A2",
+          "context_en": "A: I'm going to blow out the candles.",
+          "prompt_ru": "Предложи сначала загадать желание.",
+          "target_forms": [
+            "make a wish"
+          ],
+          "sample_answers": [
+            "Make a wish first!"
+          ],
+          "grading": "open",
+          "explanation_ru": "Повелительное наклонение."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "A2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

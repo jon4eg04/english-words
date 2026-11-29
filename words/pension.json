@@ -12,12 +12,113 @@
       "examples": [
         {
           "en": "He receives a monthly pension.",
-          "ru": "Он получает ежемесячную пенсию."
+          "ru": "Он получает ежемесячную пенсию.",
+          "id": "retirement-income-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "My grandmother lives on her pension.",
+          "ru": "Моя бабушка живёт на пенсию.",
+          "id": "retirement-income-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "He pays into a workplace pension.",
+          "ru": "Он делает взносы в пенсионную программу работодателя.",
+          "id": "retirement-income-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "retirement-income",
+      "part_of_speech": "noun",
+      "definition_en": "A regular payment made to someone after retirement or under certain benefit schemes.",
+      "usage_ru": "О пенсии как выплате. Receive a pension, pension scheme, retirement pension. Не сама дата выхода на пенсию.",
+      "patterns": [
+        {
+          "pattern_en": "receive a pension",
+          "explanation_ru": "получать пенсию"
+        },
+        {
+          "pattern_en": "state pension",
+          "explanation_ru": "государственная пенсия"
+        },
+        {
+          "pattern_en": "pension scheme",
+          "explanation_ru": "пенсионная программа"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pensions",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "pensioner",
+          "note_ru": "пенсионер"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "retirement",
+          "word_id": null,
+          "difference_ru": "Выход на пенсию или период жизни, pension — денежная выплата."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "retirement-income-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "After retirement, she began receiving a monthly {{blank}}.",
+          "hint_ru": "Пенсия.",
+          "answers": [
+            "pension"
+          ],
+          "explanation_ru": "Receive a pension — получать выплату."
+        },
+        {
+          "id": "retirement-income-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He relies on his state {{blank}} to pay the bills.",
+          "hint_ru": "Государственная пенсия.",
+          "answers": [
+            "pension"
+          ],
+          "explanation_ru": "State pension — государственная пенсионная выплата."
+        },
+        {
+          "id": "retirement-income-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси, получает ли человек государственную пенсию.",
+          "target_forms": [
+            "pension"
+          ],
+          "sample_answers": [
+            "Do you receive a state pension?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Receive a pension — получать пенсию."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -14,12 +14,132 @@
       "examples": [
         {
           "en": "I lowkey like this movie.",
-          "ru": "Мне, если честно, нравится этот фильм."
+          "ru": "Мне, если честно, нравится этот фильм.",
+          "id": "understated-slang-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "I'm lowkey nervous about the interview.",
+          "ru": "Я, если честно, немного нервничаю перед собеседованием.",
+          "id": "understated-slang-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "He lowkey misses his old job.",
+          "ru": "Он в глубине души скучает по старой работе.",
+          "id": "understated-slang-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "understated-slang",
+      "part_of_speech": "adverb",
+      "definition_en": "An informal word used to soften a feeling, preference or admission.",
+      "usage_ru": "Интернет-сленг, часто «чёт», «если честно», «немного». Может выражать скрытое или сдержанное признание. В формальной речи неуместно.",
+      "patterns": [
+        {
+          "pattern_en": "lowkey like something",
+          "explanation_ru": "втайне или немного нравиться"
+        },
+        {
+          "pattern_en": "lowkey want something",
+          "explanation_ru": "честно говоря, хотеть"
+        }
+      ],
+      "forms": [
+        {
+          "form": "low-key",
+          "note_ru": "вариант написания"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "highkey",
+          "word_id": "highkey",
+          "difference_ru": "Подчёркивает, а не смягчает признание."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "understated-slang-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "I {{blank}} want to stay home tonight.",
+          "hint_ru": "Чёт хочется остаться дома, интернет-сленг.",
+          "answers": [
+            "lowkey",
+            "low-key"
+          ],
+          "explanation_ru": "Lowkey смягчает признание."
+        },
+        {
+          "id": "understated-slang-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "That was {{blank}} funny, even though I didn't laugh.",
+          "hint_ru": "Втайне довольно смешно, сленг.",
+          "answers": [
+            "lowkey",
+            "low-key"
+          ],
+          "explanation_ru": "Lowkey выражает сдержанную реакцию."
+        },
+        {
+          "id": "understated-slang-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Неформально скажи, что тебе, если честно, немного нравится эта песня.",
+          "target_forms": [
+            "lowkey",
+            "low-key"
+          ],
+          "sample_answers": [
+            "I lowkey like this song."
+          ],
+          "grading": "open",
+          "explanation_ru": "Lowkey смягчает признание."
+        },
+        {
+          "id": "understated-slang-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Какое слово смягчает признание в неформальной переписке?",
+          "options": [
+            {
+              "id": "c",
+              "text": "definitely",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "lowkey",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "highkey",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "Lowkey выражает сдержанность, highkey — акцент."
         }
       ]
     }
   ],
   "register": "slang",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

@@ -12,12 +12,119 @@
       "examples": [
         {
           "en": "She was diagnosed with asthma.",
-          "ru": "У неё диагностировали астму."
+          "ru": "У неё диагностировали астму.",
+          "id": "identify-condition-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "Doctors diagnosed her with diabetes.",
+          "ru": "Врачи диагностировали у неё диабет.",
+          "id": "identify-condition-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The technician diagnosed the problem quickly.",
+          "ru": "Специалист быстро определил причину проблемы.",
+          "id": "identify-condition-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "identify-condition",
+      "part_of_speech": "verb",
+      "definition_en": "To identify a disease or the cause of a problem.",
+      "usage_ru": "Diagnose a condition; diagnose someone with a condition. Также о технических проблемах.",
+      "patterns": [
+        {
+          "pattern_en": "diagnose an illness",
+          "explanation_ru": "диагностировать болезнь"
+        },
+        {
+          "pattern_en": "be diagnosed with",
+          "explanation_ru": "получить диагноз"
+        }
+      ],
+      "forms": [
+        {
+          "form": "diagnosed",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "diagnosing",
+          "note_ru": "форма -ing"
+        },
+        {
+          "form": "diagnosis",
+          "note_ru": "диагноз"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "treat",
+          "word_id": null,
+          "difference_ru": "Лечить, а не выявлять."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "He was diagnosed asthma.",
+          "correct_en": "He was diagnosed with asthma.",
+          "explanation_ru": "Перед названием болезни нужен with."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "identify-condition-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The doctor hopes to {{blank}} the illness today.",
+          "hint_ru": "Поставить диагноз.",
+          "answers": [
+            "diagnose"
+          ],
+          "explanation_ru": "После to начальная форма."
+        },
+        {
+          "id": "identify-condition-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He was {{blank}} with pneumonia last week.",
+          "hint_ru": "Диагностировали пневмонию.",
+          "answers": [
+            "diagnosed"
+          ],
+          "explanation_ru": "Пассив: was diagnosed with."
+        },
+        {
+          "id": "identify-condition-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Сообщи, что у тебя диагностировали астму.",
+          "target_forms": [
+            "diagnosed with"
+          ],
+          "sample_answers": [
+            "I was diagnosed with asthma."
+          ],
+          "grading": "open",
+          "explanation_ru": "Be diagnosed with обозначает получение диагноза."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

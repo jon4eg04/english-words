@@ -13,12 +13,119 @@
       "examples": [
         {
           "en": "The drain is clogged.",
-          "ru": "Слив засорился."
+          "ru": "Слив засорился.",
+          "id": "blocked-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "The filter is clogged with dust.",
+          "ru": "Фильтр забит пылью.",
+          "id": "blocked-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "My nose gets clogged at night.",
+          "ru": "По ночам у меня закладывает нос.",
+          "id": "blocked-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "blocked",
+      "part_of_speech": "adjective",
+      "definition_en": "Blocked so that liquid or air cannot pass through normally.",
+      "usage_ru": "О трубах, сливе, фильтрах, носе. Часто clogged with + причина засора.",
+      "patterns": [
+        {
+          "pattern_en": "a clogged drain",
+          "explanation_ru": "забитый слив"
+        },
+        {
+          "pattern_en": "clogged with hair",
+          "explanation_ru": "забитый волосами"
+        },
+        {
+          "pattern_en": "get clogged",
+          "explanation_ru": "засоряться"
+        }
+      ],
+      "forms": [
+        {
+          "form": "clog",
+          "note_ru": "засорять"
+        },
+        {
+          "form": "clogging",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "blocked",
+          "word_id": null,
+          "difference_ru": "Более общее «перекрытый», clogged обычно из-за скопления вещества."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "The drain is clogged of hair.",
+          "correct_en": "The drain is clogged with hair.",
+          "explanation_ru": "Для материала используется with."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "blocked-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Water won't drain because the sink is {{blank}}.",
+          "hint_ru": "Засорённый.",
+          "answers": [
+            "clogged"
+          ],
+          "explanation_ru": "Be clogged описывает состояние."
+        },
+        {
+          "id": "blocked-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The pipe became {{blank}} with mud.",
+          "hint_ru": "Забитая грязью.",
+          "answers": [
+            "clogged"
+          ],
+          "explanation_ru": "Become clogged with — засориться чем-либо."
+        },
+        {
+          "id": "blocked-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Сообщи сантехнику, что слив забит и вода не уходит.",
+          "target_forms": [
+            "clogged"
+          ],
+          "sample_answers": [
+            "The drain is clogged, and the water won't go down."
+          ],
+          "grading": "open",
+          "explanation_ru": "Clogged — состояние забитого канала."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

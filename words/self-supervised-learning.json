@@ -12,12 +12,100 @@
       "examples": [
         {
           "en": "Language models often use self-supervised learning.",
-          "ru": "Языковые модели часто используют обучение с самоконтролем."
+          "ru": "Языковые модели часто используют обучение с самоконтролем.",
+          "id": "training-from-data-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "technology"
+          ]
+        },
+        {
+          "en": "The model uses self-supervised learning to predict missing words.",
+          "ru": "Модель использует обучение с самоконтролем для предсказания пропущенных слов.",
+          "id": "training-from-data-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "technology"
+          ]
+        },
+        {
+          "en": "Self-supervised learning can make use of large amounts of unlabelled data.",
+          "ru": "Обучение с самоконтролем позволяет использовать большие объёмы неразмеченных данных.",
+          "id": "training-from-data-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "technology"
+          ]
+        }
+      ],
+      "id": "training-from-data",
+      "part_of_speech": "noun phrase",
+      "definition_en": "Machine learning in which training targets are derived from the data itself rather than manually assigned labels.",
+      "usage_ru": "В машинном обучении, например предсказание пропущенного или следующего элемента. Не означает полного отсутствия обучающей цели или человеческих решений.",
+      "patterns": [
+        {
+          "pattern_en": "use self-supervised learning",
+          "explanation_ru": "использовать обучение с самоконтролем"
+        },
+        {
+          "pattern_en": "self-supervised learning task",
+          "explanation_ru": "задача такого обучения"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "supervised learning",
+          "word_id": null,
+          "difference_ru": "Обучение с предоставленными целевыми метками, self-supervised извлекает цели из данных."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "training-from-data-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "When training targets are derived from the input itself, this is called {{blank}}.",
+          "hint_ru": "Обучение с самоконтролем, термин.",
+          "answers": [
+            "self-supervised learning"
+          ],
+          "explanation_ru": "Цель формируется из самих данных."
+        },
+        {
+          "id": "training-from-data-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The researchers used {{blank}} rather than hand-labelled examples.",
+          "hint_ru": "Обучение с самоконтролем.",
+          "answers": [
+            "self-supervised learning"
+          ],
+          "explanation_ru": "В этом контексте противопоставляются ручные метки и цели из данных."
+        },
+        {
+          "id": "training-from-data-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Назови подход, в котором модель обучается на задачах, созданных из самих данных.",
+          "target_forms": [
+            "self-supervised learning"
+          ],
+          "sample_answers": [
+            "This is an example of self-supervised learning."
+          ],
+          "grading": "open",
+          "explanation_ru": "Термин описывает источник обучающих целей."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -12,12 +12,124 @@
       "examples": [
         {
           "en": "Don't enable his bad habits.",
-          "ru": "Не потакай его вредным привычкам."
+          "ru": "Не потакай его вредным привычкам.",
+          "id": "make-possible-or-facilitate-harm-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The app enables users to work offline.",
+          "ru": "Приложение позволяет пользователям работать без интернета.",
+          "id": "make-possible-or-facilitate-harm-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "Giving him money may enable his gambling habit.",
+          "ru": "Если давать ему деньги, это может потакать его увлечению азартными играми.",
+          "id": "make-possible-or-facilitate-harm-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "make-possible-or-facilitate-harm",
+      "part_of_speech": "verb",
+      "definition_en": "To make an action possible, including sometimes allowing harmful behaviour to continue.",
+      "usage_ru": "Enable someone to do — дать возможность. Enable harmful behaviour — потакать. В интерфейсе enable — включить функцию.",
+      "patterns": [
+        {
+          "pattern_en": "enable someone to do something",
+          "explanation_ru": "дать возможность сделать"
+        },
+        {
+          "pattern_en": "enable a feature",
+          "explanation_ru": "включить функцию"
+        },
+        {
+          "pattern_en": "enable bad behaviour",
+          "explanation_ru": "потворствовать поведению"
+        }
+      ],
+      "forms": [
+        {
+          "form": "enables",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "enabled",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "enabling",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "allow",
+          "word_id": null,
+          "difference_ru": "Разрешать, enable — создавать возможность."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "This tool enables me work faster.",
+          "correct_en": "This tool enables me to work faster.",
+          "explanation_ru": "После дополнения нужен to-инфинитив."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "make-possible-or-facilitate-harm-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "This setting will {{blank}} two-factor authentication.",
+          "hint_ru": "Включить функцию.",
+          "answers": [
+            "enable"
+          ],
+          "explanation_ru": "В интерфейсе enable означает активировать."
+        },
+        {
+          "id": "make-possible-or-facilitate-harm-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Her constant excuses {{blank}} his bad behaviour.",
+          "hint_ru": "Потакают его плохому поведению.",
+          "answers": [
+            "enable"
+          ],
+          "explanation_ru": "Подлежащее во множественном числе."
+        },
+        {
+          "id": "make-possible-or-facilitate-harm-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что функция позволяет сотрудникам работать из дома.",
+          "target_forms": [
+            "enables",
+            "enable"
+          ],
+          "sample_answers": [
+            "The new feature enables employees to work from home."
+          ],
+          "grading": "open",
+          "explanation_ru": "Enable + дополнение + to + глагол."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

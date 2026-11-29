@@ -12,7 +12,119 @@
       "examples": [
         {
           "en": "Turn right.",
-          "ru": "Поверни направо."
+          "ru": "Поверни направо.",
+          "id": "direction-original-1",
+          "level": "A1",
+          "purpose": "study",
+          "topics": [
+            "travel"
+          ]
+        },
+        {
+          "en": "The bank is on your right.",
+          "ru": "Банк находится справа от тебя.",
+          "id": "direction-example-1",
+          "level": "A1",
+          "purpose": "study",
+          "topics": [
+            "travel"
+          ]
+        },
+        {
+          "en": "Raise your right hand.",
+          "ru": "Подними правую руку.",
+          "id": "direction-example-2",
+          "level": "A1",
+          "purpose": "transfer",
+          "topics": [
+            "travel"
+          ]
+        }
+      ],
+      "id": "direction",
+      "part_of_speech": "adjective / adverb / noun",
+      "definition_en": "The side or direction opposite to left.",
+      "usage_ru": "Turn right — повернуть направо, on the right — справа, right hand — правая рука. В turn right артикль не нужен.",
+      "patterns": [
+        {
+          "pattern_en": "turn right",
+          "explanation_ru": "повернуть направо"
+        },
+        {
+          "pattern_en": "on the right",
+          "explanation_ru": "справа"
+        },
+        {
+          "pattern_en": "right hand",
+          "explanation_ru": "правая рука"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "left",
+          "word_id": null,
+          "difference_ru": "Противоположное направление."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "Turn to right at the corner.",
+          "correct_en": "Turn right at the corner.",
+          "explanation_ru": "В обычной команде turn right предлог не нужен."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "direction-cloze-1",
+          "type": "cloze",
+          "level": "A1",
+          "prompt_en": "At the traffic lights, turn {{blank}}.",
+          "hint_ru": "Направо.",
+          "answers": [
+            "right"
+          ],
+          "explanation_ru": "Turn right — указание направления."
+        },
+        {
+          "id": "direction-cloze-2",
+          "type": "cloze",
+          "level": "A1",
+          "prompt_en": "The shop is on the {{blank}} side of the street.",
+          "hint_ru": "На правой стороне улицы.",
+          "answers": [
+            "right"
+          ],
+          "explanation_ru": "Right перед side означает правый."
+        },
+        {
+          "id": "direction-situation",
+          "type": "situation",
+          "level": "A1",
+          "prompt_ru": "Объясни прохожему, что надо повернуть направо у банка.",
+          "target_forms": [
+            "right"
+          ],
+          "sample_answers": [
+            "Turn right at the bank."
+          ],
+          "grading": "open",
+          "explanation_ru": "Turn right не требует артикля."
+        },
+        {
+          "id": "direction-dialogue",
+          "type": "dialogue",
+          "level": "A1",
+          "context_en": "A: Which way should I go?",
+          "prompt_ru": "Скажи, что нужно повернуть направо у светофора.",
+          "target_forms": [
+            "right"
+          ],
+          "sample_answers": [
+            "Turn right at the traffic lights."
+          ],
+          "grading": "open",
+          "explanation_ru": "Right задаёт направление."
         }
       ]
     },
@@ -24,7 +136,110 @@
       "examples": [
         {
           "en": "You have the right to remain silent.",
-          "ru": "Ты имеешь право хранить молчание."
+          "ru": "Ты имеешь право хранить молчание.",
+          "id": "legal-entitlement-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "law"
+          ]
+        },
+        {
+          "en": "Everyone has the right to express an opinion.",
+          "ru": "Каждый имеет право выражать мнение.",
+          "id": "legal-entitlement-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "law"
+          ]
+        },
+        {
+          "en": "Workers have rights that employers must respect.",
+          "ru": "У работников есть права, которые работодатели должны уважать.",
+          "id": "legal-entitlement-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "law"
+          ]
+        }
+      ],
+      "id": "legal-entitlement",
+      "part_of_speech": "noun",
+      "definition_en": "Something a person is legally or morally entitled to have or do.",
+      "usage_ru": "A right to + существительное или инфинитив, the right to do something. Во множественном числе rights — права.",
+      "patterns": [
+        {
+          "pattern_en": "have the right to do something",
+          "explanation_ru": "иметь право делать"
+        },
+        {
+          "pattern_en": "human rights",
+          "explanation_ru": "права человека"
+        },
+        {
+          "pattern_en": "protect someone's rights",
+          "explanation_ru": "защищать права"
+        }
+      ],
+      "forms": [
+        {
+          "form": "rights",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "permission",
+          "word_id": null,
+          "difference_ru": "Разрешение от кого-то, right — право, которым человек обладает."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "You have right to speak.",
+          "correct_en": "You have the right to speak.",
+          "explanation_ru": "В этой конструкции обычно the right."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "legal-entitlement-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "You have the {{blank}} to refuse the offer.",
+          "hint_ru": "Право отказаться.",
+          "answers": [
+            "right"
+          ],
+          "explanation_ru": "The right to + глагол."
+        },
+        {
+          "id": "legal-entitlement-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The law protects children's {{blank}}.",
+          "hint_ru": "Права детей, мн. число.",
+          "answers": [
+            "rights"
+          ],
+          "explanation_ru": "Children's rights — права, принадлежащие детям."
+        },
+        {
+          "id": "legal-entitlement-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Скажи, что человек имеет право отказаться отвечать.",
+          "target_forms": [
+            "the right to",
+            "right"
+          ],
+          "sample_answers": [
+            "You have the right to refuse to answer."
+          ],
+          "grading": "open",
+          "explanation_ru": "Have the right to выражает право."
         }
       ]
     },
@@ -37,12 +252,125 @@
       "examples": [
         {
           "en": "You're right.",
-          "ru": "Ты прав."
+          "ru": "Ты прав.",
+          "id": "correct-original-1",
+          "level": "A1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "You were right about the time.",
+          "ru": "Ты был прав насчёт времени.",
+          "id": "correct-example-1",
+          "level": "A1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "Is this the right key for the door?",
+          "ru": "Это подходящий ключ от двери?",
+          "id": "correct-example-2",
+          "level": "A1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "correct",
+      "part_of_speech": "adjective",
+      "definition_en": "Correct, true or suitable for a particular purpose.",
+      "usage_ru": "Be right — быть правым; the right answer — правильный ответ; right choice — подходящий выбор. Не путать с направлением.",
+      "patterns": [
+        {
+          "pattern_en": "you're right",
+          "explanation_ru": "ты прав"
+        },
+        {
+          "pattern_en": "the right answer",
+          "explanation_ru": "правильный ответ"
+        },
+        {
+          "pattern_en": "the right way",
+          "explanation_ru": "правильный способ"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "correct",
+          "word_id": null,
+          "difference_ru": "Более явно означает правильный, right также «подходящий»."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "You have right about that.",
+          "correct_en": "You're right about that.",
+          "explanation_ru": "В этом значении используется be right, не have right."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "correct-cloze-1",
+          "type": "cloze",
+          "level": "A1",
+          "prompt_en": "You're absolutely {{blank}} about that.",
+          "hint_ru": "Совершенно прав.",
+          "answers": [
+            "right"
+          ],
+          "explanation_ru": "Be right about — быть правым насчёт чего-либо."
+        },
+        {
+          "id": "correct-cloze-2",
+          "type": "cloze",
+          "level": "A1",
+          "prompt_en": "I think this is the {{blank}} answer, not the wrong one.",
+          "hint_ru": "Правильный ответ.",
+          "answers": [
+            "right"
+          ],
+          "explanation_ru": "Right противопоставляется wrong."
+        },
+        {
+          "id": "correct-situation",
+          "type": "situation",
+          "level": "A1",
+          "prompt_ru": "Признай в разговоре, что друг был прав насчёт времени встречи.",
+          "target_forms": [
+            "right"
+          ],
+          "sample_answers": [
+            "You were right about the meeting time."
+          ],
+          "grading": "open",
+          "explanation_ru": "Were right — прошедшее время."
+        },
+        {
+          "id": "correct-dialogue",
+          "type": "dialogue",
+          "level": "A1",
+          "context_en": "A: I told you the shop closed at six.",
+          "prompt_ru": "Признай, что он был прав.",
+          "target_forms": [
+            "right"
+          ],
+          "sample_answers": [
+            "You were right."
+          ],
+          "grading": "open",
+          "explanation_ru": "Be right выражает правильность суждения."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "A1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

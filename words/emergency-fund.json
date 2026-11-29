@@ -12,12 +12,105 @@
       "examples": [
         {
           "en": "Build an emergency fund.",
-          "ru": "Создай финансовую подушку."
+          "ru": "Создай финансовую подушку.",
+          "id": "financial-reserve-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "She used her emergency fund to repair the car.",
+          "ru": "Она воспользовалась финансовой подушкой, чтобы отремонтировать машину.",
+          "id": "financial-reserve-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "I'm putting aside money for an emergency fund.",
+          "ru": "Я откладываю деньги на финансовую подушку.",
+          "id": "financial-reserve-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "financial-reserve",
+      "part_of_speech": "noun phrase",
+      "definition_en": "Money set aside for unexpected expenses or loss of income.",
+      "usage_ru": "Финансовая подушка на непредвиденные расходы, не обычные деньги на запланированную покупку.",
+      "patterns": [
+        {
+          "pattern_en": "build an emergency fund",
+          "explanation_ru": "создать резерв"
+        },
+        {
+          "pattern_en": "dip into an emergency fund",
+          "explanation_ru": "воспользоваться резервом"
+        }
+      ],
+      "forms": [
+        {
+          "form": "emergency funds",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "savings",
+          "word_id": "savings",
+          "difference_ru": "Любые сбережения, emergency fund выделяется на непредвиденные расходы."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "financial-reserve-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Unexpected medical bills are why I keep an {{blank}}.",
+          "hint_ru": "Финансовая подушка.",
+          "answers": [
+            "emergency fund"
+          ],
+          "explanation_ru": "Emergency fund — запас на незапланированные расходы."
+        },
+        {
+          "id": "financial-reserve-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "It took them a year to build an {{blank}}.",
+          "hint_ru": "Резерв на непредвиденные случаи.",
+          "answers": [
+            "emergency fund"
+          ],
+          "explanation_ru": "Build — постепенно сформировать резерв."
+        },
+        {
+          "id": "financial-reserve-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что хочешь сначала создать финансовую подушку.",
+          "target_forms": [
+            "emergency fund"
+          ],
+          "sample_answers": [
+            "I want to build an emergency fund first."
+          ],
+          "grading": "open",
+          "explanation_ru": "Build подчёркивает накопление."
         }
       ]
     }
   ],
   "register": "financial",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

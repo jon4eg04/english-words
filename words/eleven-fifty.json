@@ -13,12 +13,124 @@
       "examples": [
         {
           "en": "I make eleven fifty an hour.",
-          "ru": "Я получаю 11 долларов 50 центов в час."
+          "ru": "Я получаю 11 долларов 50 центов в час.",
+          "id": "number-or-price-reading-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "numbers"
+          ]
+        },
+        {
+          "en": "The train leaves at eleven fifty.",
+          "ru": "Поезд отправляется в 11:50.",
+          "id": "number-or-price-reading-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "numbers"
+          ]
+        },
+        {
+          "en": "The meal cost eleven fifty.",
+          "ru": "Обед стоил 11,50 (в местной валюте).",
+          "id": "number-or-price-reading-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "numbers"
+          ]
+        }
+      ],
+      "id": "number-or-price-reading",
+      "part_of_speech": "numeral phrase",
+      "definition_en": "A spoken reading that can refer to 11:50, $11.50 or 1,150, depending on context.",
+      "usage_ru": "Время, цена или число различаются контекстом.",
+      "patterns": [
+        {
+          "pattern_en": "at eleven fifty",
+          "explanation_ru": "в 11:50"
+        },
+        {
+          "pattern_en": "eleven fifty an hour",
+          "explanation_ru": "11,50 за час"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "eleven fifteen",
+          "word_id": null,
+          "difference_ru": "11:15 или 11,15, не 11:50."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "number-or-price-reading-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "My shift starts at {{blank}}.",
+          "hint_ru": "В 11:50, запиши время словами.",
+          "answers": [
+            "eleven fifty"
+          ],
+          "explanation_ru": "At задаёт время суток."
+        },
+        {
+          "id": "number-or-price-reading-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "I earn {{blank}} an hour.",
+          "hint_ru": "11 долларов 50 центов, запиши словами.",
+          "answers": [
+            "eleven fifty"
+          ],
+          "explanation_ru": "An hour задаёт почасовую оплату."
+        },
+        {
+          "id": "number-or-price-reading-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Скажи словами, что автобус отправляется в 11:50.",
+          "target_forms": [
+            "eleven fifty"
+          ],
+          "sample_answers": [
+            "The bus leaves at eleven fifty."
+          ],
+          "grading": "open",
+          "explanation_ru": "Расписание задаёт время."
+        },
+        {
+          "id": "number-or-price-reading-usage-choice",
+          "type": "usage_choice",
+          "level": "A2",
+          "prompt_ru": "В реплике I make eleven fifty an hour речь о чём?",
+          "options": [
+            {
+              "id": "c",
+              "text": "1150 долларов в год",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "11 долларов 50 центов за час",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "11:50 утра",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "An hour задаёт почасовую ставку."
         }
       ]
     }
   ],
   "register": "informal",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -12,7 +12,124 @@
       "examples": [
         {
           "en": "Is that gross or net?",
-          "ru": "Это до налогов или на руки?"
+          "ru": "Это до налогов или на руки?",
+          "id": "after-deductions-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "My net pay is lower than my gross pay.",
+          "ru": "Моя зарплата на руки меньше начисленной.",
+          "id": "after-deductions-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The company reported a net profit.",
+          "ru": "Компания сообщила о чистой прибыли.",
+          "id": "after-deductions-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "after-deductions",
+      "part_of_speech": "adjective",
+      "definition_en": "Calculated after taxes, costs or other deductions are subtracted.",
+      "usage_ru": "В финансовом контексте net — после вычетов, в отличие от gross. Net pay — сумма на руки.",
+      "patterns": [
+        {
+          "pattern_en": "net income",
+          "explanation_ru": "чистый доход"
+        },
+        {
+          "pattern_en": "net pay",
+          "explanation_ru": "оплата после удержаний"
+        },
+        {
+          "pattern_en": "net profit",
+          "explanation_ru": "чистая прибыль"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "gross",
+          "word_id": "gross",
+          "difference_ru": "До вычетов, net — после них."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "after-deductions-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Is that your {{blank}} salary after tax?",
+          "hint_ru": "Зарплата после налогов.",
+          "answers": [
+            "net"
+          ],
+          "explanation_ru": "Net означает после удержаний."
+        },
+        {
+          "id": "after-deductions-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "We calculate {{blank}} profit after expenses.",
+          "hint_ru": "Чистая прибыль после расходов.",
+          "answers": [
+            "net"
+          ],
+          "explanation_ru": "Net profit — прибыль после соответствующих вычетов."
+        },
+        {
+          "id": "after-deductions-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси, сколько человек получает на руки после налогов.",
+          "target_forms": [
+            "net pay",
+            "net income",
+            "net"
+          ],
+          "sample_answers": [
+            "What's your net pay after taxes?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Net pay — сумма после удержаний."
+        },
+        {
+          "id": "after-deductions-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Какой показатель соответствует сумме на руки после вычетов?",
+          "options": [
+            {
+              "id": "b",
+              "text": "gross pay",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "interest rate",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "net pay",
+              "correct": true
+            }
+          ],
+          "explanation_ru": "Net — после вычетов, gross — до."
         }
       ]
     },
@@ -25,12 +142,109 @@
       "examples": [
         {
           "en": "The ball hit the net.",
-          "ru": "Мяч попал в сетку."
+          "ru": "Мяч попал в сетку.",
+          "id": "mesh-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "They set up a volleyball net.",
+          "ru": "Они установили волейбольную сетку.",
+          "id": "mesh-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "sports"
+          ]
+        },
+        {
+          "en": "The fishermen repaired their nets.",
+          "ru": "Рыбаки починили сети.",
+          "id": "mesh-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "sports"
+          ]
+        }
+      ],
+      "id": "mesh",
+      "part_of_speech": "noun",
+      "definition_en": "Material made of crossed threads or ropes with spaces between them.",
+      "usage_ru": "О сетке: спортивной, рыболовной, защитной. В спортивном контексте hit the net или over the net.",
+      "patterns": [
+        {
+          "pattern_en": "a fishing net",
+          "explanation_ru": "рыболовная сеть"
+        },
+        {
+          "pattern_en": "hit the net",
+          "explanation_ru": "попасть в сетку"
+        },
+        {
+          "pattern_en": "over the net",
+          "explanation_ru": "через сетку"
+        }
+      ],
+      "forms": [
+        {
+          "form": "nets",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "web",
+          "word_id": null,
+          "difference_ru": "Сеть или паутина, net обычно физическая сетка."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "mesh-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The tennis ball went over the {{blank}}.",
+          "hint_ru": "Спортивная сетка.",
+          "answers": [
+            "net"
+          ],
+          "explanation_ru": "Over the net — через сетку."
+        },
+        {
+          "id": "mesh-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "They caught the fish in a {{blank}}.",
+          "hint_ru": "Рыболовная сеть.",
+          "answers": [
+            "net"
+          ],
+          "explanation_ru": "A net — физическая сетка."
+        },
+        {
+          "id": "mesh-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что мяч перелетел через сетку.",
+          "target_forms": [
+            "net"
+          ],
+          "sample_answers": [
+            "The ball went over the net."
+          ],
+          "grading": "open",
+          "explanation_ru": "Net здесь спортивная сетка."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

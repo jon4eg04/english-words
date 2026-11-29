@@ -12,12 +12,126 @@
       "examples": [
         {
           "en": "It costs two bucks.",
-          "ru": "Это стоит два бакса."
+          "ru": "Это стоит два бакса.",
+          "id": "dollar-slang-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "money"
+          ]
+        },
+        {
+          "en": "I paid a buck for this pen.",
+          "ru": "Я заплатил за эту ручку доллар.",
+          "id": "dollar-slang-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "money"
+          ]
+        },
+        {
+          "en": "Can you lend me twenty bucks?",
+          "ru": "Можешь одолжить мне двадцать баксов?",
+          "id": "dollar-slang-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "money"
+          ]
+        }
+      ],
+      "id": "dollar-slang",
+      "part_of_speech": "noun",
+      "definition_en": "An informal word for one dollar.",
+      "usage_ru": "В американском разговорном английском buck означает доллар; обычно с числом. В документах лучше dollar.",
+      "patterns": [
+        {
+          "pattern_en": "a buck",
+          "explanation_ru": "один доллар"
+        },
+        {
+          "pattern_en": "ten bucks",
+          "explanation_ru": "десять долларов"
+        }
+      ],
+      "forms": [
+        {
+          "form": "bucks",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "pound",
+          "word_id": "pound",
+          "difference_ru": "Фунт, а buck здесь доллар."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "It costs five buck.",
+          "correct_en": "It costs five bucks.",
+          "explanation_ru": "После числа больше одного нужна форма bucks."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "dollar-slang-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The coffee costs three {{blank}}.",
+          "hint_ru": "Три бакса.",
+          "answers": [
+            "bucks"
+          ],
+          "explanation_ru": "После three множественное число."
+        },
+        {
+          "id": "dollar-slang-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "He sold the old chair for a {{blank}}.",
+          "hint_ru": "За один доллар, разговорно.",
+          "answers": [
+            "buck"
+          ],
+          "explanation_ru": "A buck — один доллар."
+        },
+        {
+          "id": "dollar-slang-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Неформально скажи, что билет стоил пять баксов.",
+          "target_forms": [
+            "bucks"
+          ],
+          "sample_answers": [
+            "The ticket cost five bucks."
+          ],
+          "grading": "open",
+          "explanation_ru": "Bucks естественно в разговоре о цене."
+        },
+        {
+          "id": "dollar-slang-dialogue",
+          "type": "dialogue",
+          "level": "A2",
+          "context_en": "A: How much was lunch?",
+          "prompt_ru": "Ответь разговорно: десять баксов.",
+          "target_forms": [
+            "bucks"
+          ],
+          "sample_answers": [
+            "Ten bucks."
+          ],
+          "grading": "open",
+          "explanation_ru": "После ten нужна форма bucks."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

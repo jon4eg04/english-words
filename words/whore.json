@@ -12,12 +12,105 @@
       "examples": [
         {
           "en": "He called her a whore.",
-          "ru": "Он назвал её шлюхой."
+          "ru": "Он назвал её шлюхой.",
+          "id": "vulgar-sex-worker-insult-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The character used whore as an insult.",
+          "ru": "Персонаж употребил whore как оскорбление.",
+          "id": "vulgar-sex-worker-insult-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The subtitles replaced the word whore with a milder expression.",
+          "ru": "В субтитрах слово whore заменили более мягким выражением.",
+          "id": "vulgar-sex-worker-insult-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "vulgar-sex-worker-insult",
+      "part_of_speech": "noun",
+      "definition_en": "A vulgar and often insulting word for a prostitute or a person accused of sexual promiscuity.",
+      "usage_ru": "Грубое унизительное слово, часто направленное на женщин. Может быть оскорблением независимо от реальной профессии или поведения. В нейтральном контексте sex worker или prostitute по смыслу.",
+      "patterns": [
+        {
+          "pattern_en": "call someone a whore",
+          "explanation_ru": "грубо обозвать кого-то"
+        },
+        {
+          "pattern_en": "the insult whore",
+          "explanation_ru": "оскорбление"
+        }
+      ],
+      "forms": [
+        {
+          "form": "whores",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "sex worker",
+          "word_id": null,
+          "difference_ru": "Нейтральнее о секс-работе; whore может быть просто унизительным выпадом."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "vulgar-sex-worker-insult-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The dialogue contains the vulgar insult {{blank}}.",
+          "hint_ru": "Грубое оскорбление «шлюха».",
+          "answers": [
+            "whore"
+          ],
+          "explanation_ru": "Слово может использоваться как унизительное оскорбление."
+        },
+        {
+          "id": "vulgar-sex-worker-insult-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He insulted her by calling her a {{blank}}.",
+          "hint_ru": "Грубо обозвал её шлюхой.",
+          "answers": [
+            "whore"
+          ],
+          "explanation_ru": "Call someone a + оскорбление."
+        },
+        {
+          "id": "vulgar-sex-worker-insult-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что whore — грубое оскорбление, не нейтральное название профессии.",
+          "target_forms": [
+            "whore"
+          ],
+          "sample_answers": [
+            "Whore is often a vulgar insult, not a neutral description of a profession."
+          ],
+          "grading": "open",
+          "explanation_ru": "Не нужно принимать оскорбление за факт."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

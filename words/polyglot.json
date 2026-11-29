@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "She's a polyglot.",
-          "ru": "Она полиглот."
+          "ru": "Она полиглот.",
+          "id": "multilingual-person-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "language-learning"
+          ]
+        },
+        {
+          "en": "He's a polyglot who grew up speaking three languages.",
+          "ru": "Он полиглот, с детства говорил на трёх языках.",
+          "id": "multilingual-person-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "language-learning"
+          ]
+        },
+        {
+          "en": "The conference brought together polyglots from around the world.",
+          "ru": "На конференции собрались полиглоты со всего мира.",
+          "id": "multilingual-person-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "language-learning"
+          ]
+        }
+      ],
+      "id": "multilingual-person",
+      "part_of_speech": "noun",
+      "definition_en": "A person who speaks or knows several languages.",
+      "usage_ru": "О человеке, владеющем несколькими языками. Нет универсального минимального уровня или количества языков для этого названия.",
+      "patterns": [
+        {
+          "pattern_en": "a polyglot",
+          "explanation_ru": "полиглот"
+        },
+        {
+          "pattern_en": "become a polyglot",
+          "explanation_ru": "стать полиглотом"
+        }
+      ],
+      "forms": [
+        {
+          "form": "polyglots",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "bilingual",
+          "word_id": null,
+          "difference_ru": "Владеющий двумя языками, polyglot обычно несколькими."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "multilingual-person-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "She speaks six languages and describes herself as a {{blank}}.",
+          "hint_ru": "Полиглот.",
+          "answers": [
+            "polyglot"
+          ],
+          "explanation_ru": "Polyglot обозначает человека, владеющего несколькими языками."
+        },
+        {
+          "id": "multilingual-person-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Several {{blank}} shared their learning methods.",
+          "hint_ru": "Полиглоты, мн. число.",
+          "answers": [
+            "polyglots"
+          ],
+          "explanation_ru": "Several требует множественного числа."
+        },
+        {
+          "id": "multilingual-person-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Расскажи, что знакомый владеет пятью языками и является полиглотом.",
+          "target_forms": [
+            "polyglot"
+          ],
+          "sample_answers": [
+            "He's a polyglot who speaks five languages."
+          ],
+          "grading": "open",
+          "explanation_ru": "Polyglot — характеристика человека."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

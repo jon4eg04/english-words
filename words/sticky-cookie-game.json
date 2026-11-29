@@ -11,12 +11,96 @@
       "examples": [
         {
           "en": "They mentioned the sticky cookie game.",
-          "ru": "Они упомянули пошлую игру с печеньем."
+          "ru": "Они упомянули пошлую игру с печеньем.",
+          "id": "contextual-vulgar-reference-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The transcript mentions the sticky cookie game without explaining it.",
+          "ru": "В расшифровке упоминается выражение sticky cookie game без объяснения.",
+          "id": "contextual-vulgar-reference-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The phrase sticky cookie game may be a reference to a crude joke.",
+          "ru": "Фраза sticky cookie game может быть отсылкой к пошлой шутке.",
+          "id": "contextual-vulgar-reference-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "contextual-vulgar-reference",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A contextual phrase that may refer to a crude joke about a group game involving a cookie.",
+      "usage_ru": "Не общепринятое словарное название. В исходной записи это вероятная отсылка к soggy biscuit; для точного значения нужен оригинальный контекст. Не учи как универсальное устойчивое выражение.",
+      "patterns": [
+        {
+          "pattern_en": "mention the sticky cookie game",
+          "explanation_ru": "упомянуть это ситуативное название"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "soggy biscuit",
+          "word_id": "soggy-biscuit",
+          "difference_ru": "Более известное сленговое название, к которому может отсылать выражение."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "contextual-vulgar-reference-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "In the transcript, the phrase {{blank}} may refer to soggy biscuit.",
+          "hint_ru": "Ситуативное название «липкое печенье».",
+          "answers": [
+            "sticky cookie game"
+          ],
+          "explanation_ru": "Значение не гарантировано без контекста."
+        },
+        {
+          "id": "contextual-vulgar-reference-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The speaker mentioned the {{blank}}, but the joke was unclear.",
+          "hint_ru": "Выражение из обсуждаемой пошлой шутки.",
+          "answers": [
+            "sticky cookie game"
+          ],
+          "explanation_ru": "Это цитируемое словосочетание, а не установленный термин."
+        },
+        {
+          "id": "contextual-vulgar-reference-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, что это название игры требует контекста и может быть отсылкой к soggy biscuit.",
+          "target_forms": [
+            "sticky cookie game"
+          ],
+          "sample_answers": [
+            "The phrase sticky cookie game may refer to soggy biscuit, depending on context."
+          ],
+          "grading": "open",
+          "explanation_ru": "Сохраняется неопределённость значения."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

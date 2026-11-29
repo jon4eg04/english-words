@@ -11,12 +11,134 @@
       "examples": [
         {
           "en": "The waitress brought us the menu.",
-          "ru": "Официантка принесла нам меню."
+          "ru": "Официантка принесла нам меню.",
+          "id": "female-table-server-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The waitress took our order.",
+          "ru": "Официантка приняла наш заказ.",
+          "id": "female-table-server-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "She worked as a waitress during the summer.",
+          "ru": "Летом она работала официанткой.",
+          "id": "female-table-server-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "female-table-server",
+      "part_of_speech": "noun",
+      "definition_en": "A woman who takes orders and serves food or drinks in a restaurant.",
+      "usage_ru": "Традиционное женское обозначение официанта. Hostess встречает гостей у входа; server нейтрален по полу и особенно распространён в США.",
+      "patterns": [
+        {
+          "pattern_en": "work as a waitress",
+          "explanation_ru": "работать официанткой"
+        },
+        {
+          "pattern_en": "ask the waitress",
+          "explanation_ru": "спросить официантку"
+        }
+      ],
+      "forms": [
+        {
+          "form": "waitresses",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "hostess",
+          "word_id": "hostess",
+          "difference_ru": "В ресторане встречает и рассаживает гостей, waitress обслуживает столики."
+        },
+        {
+          "word": "server",
+          "word_id": "server",
+          "difference_ru": "Гендерно-нейтральное обозначение официанта."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "female-table-server-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The {{blank}} asked if we were ready to order.",
+          "hint_ru": "Официантка, обслуживающая столик.",
+          "answers": [
+            "waitress"
+          ],
+          "explanation_ru": "Waitress принимает заказ."
+        },
+        {
+          "id": "female-table-server-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The café hired two new {{blank}} last week.",
+          "hint_ru": "Официантки, мн. число.",
+          "answers": [
+            "waitresses"
+          ],
+          "explanation_ru": "К waitress добавляется -es."
+        },
+        {
+          "id": "female-table-server-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Скажи, что официантка порекомендовала десерт.",
+          "target_forms": [
+            "waitress"
+          ],
+          "sample_answers": [
+            "The waitress recommended the dessert."
+          ],
+          "grading": "open",
+          "explanation_ru": "Waitress — работница, обслуживающая столики."
+        },
+        {
+          "id": "female-table-server-usage-choice",
+          "type": "usage_choice",
+          "level": "A2",
+          "prompt_ru": "Кто в ресторане обычно принимает заказ у уже сидящих за столиком гостей?",
+          "options": [
+            {
+              "id": "b",
+              "text": "the hostess at the entrance",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "the customer",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "the waitress",
+              "correct": true
+            }
+          ],
+          "explanation_ru": "Waitress обслуживает столик, hostess встречает у входа."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "A2",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

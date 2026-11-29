@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "The lawn needs mowing.",
-          "ru": "Газон пора постричь."
+          "ru": "Газон пора постричь.",
+          "id": "short-grass-area-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "The children played on the lawn.",
+          "ru": "Дети играли на газоне.",
+          "id": "short-grass-area-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "Our front lawn is quite small.",
+          "ru": "Газон перед нашим домом довольно маленький.",
+          "id": "short-grass-area-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "short-grass-area",
+      "part_of_speech": "noun",
+      "definition_en": "An area of short grass, usually near a house or building.",
+      "usage_ru": "Газон — участок подстриженной травы. Не любая трава или поле.",
+      "patterns": [
+        {
+          "pattern_en": "mow the lawn",
+          "explanation_ru": "косить газон"
+        },
+        {
+          "pattern_en": "on the lawn",
+          "explanation_ru": "на газоне"
+        }
+      ],
+      "forms": [
+        {
+          "form": "lawns",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "grass",
+          "word_id": null,
+          "difference_ru": "Трава как растение, lawn — участок травы."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "short-grass-area-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "I need to mow the {{blank}} this weekend.",
+          "hint_ru": "Газон.",
+          "answers": [
+            "lawn"
+          ],
+          "explanation_ru": "Mow the lawn — стричь газон."
+        },
+        {
+          "id": "short-grass-area-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Please keep off the {{blank}}.",
+          "hint_ru": "Не ходить по газону.",
+          "answers": [
+            "lawn"
+          ],
+          "explanation_ru": "Keep off the lawn — распространённая табличка."
+        },
+        {
+          "id": "short-grass-area-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Скажи соседу, что собираешься постричь газон завтра.",
+          "target_forms": [
+            "lawn"
+          ],
+          "sample_answers": [
+            "I'm going to mow the lawn tomorrow."
+          ],
+          "grading": "open",
+          "explanation_ru": "Mow the lawn — обычное сочетание."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

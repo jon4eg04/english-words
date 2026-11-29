@@ -13,7 +13,104 @@
       "examples": [
         {
           "en": "There are lumps in the sauce.",
-          "ru": "В соусе комки."
+          "ru": "В соусе комки.",
+          "id": "irregular-mass-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "There was a lump of sugar in the bowl.",
+          "ru": "В миске лежал кусок сахара.",
+          "id": "irregular-mass-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "She noticed a small lump under her skin.",
+          "ru": "Она заметила небольшое уплотнение под кожей.",
+          "id": "irregular-mass-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "irregular-mass",
+      "part_of_speech": "noun",
+      "definition_en": "A small solid mass or swelling with an irregular shape.",
+      "usage_ru": "О комках в еде, шишках и уплотнениях. A lump in/on + место; не диагноз.",
+      "patterns": [
+        {
+          "pattern_en": "a lump in the sauce",
+          "explanation_ru": "комок в соусе"
+        },
+        {
+          "pattern_en": "a lump under the skin",
+          "explanation_ru": "уплотнение под кожей"
+        }
+      ],
+      "forms": [
+        {
+          "form": "lumps",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "lumpy",
+          "note_ru": "с комками"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "bump",
+          "word_id": null,
+          "difference_ru": "Чаще выступ или шишка снаружи, lump — масса или уплотнение."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "irregular-mass-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Stir the mixture until there are no {{blank}}.",
+          "hint_ru": "Комки, мн. число.",
+          "answers": [
+            "lumps"
+          ],
+          "explanation_ru": "No lumps — без комков."
+        },
+        {
+          "id": "irregular-mass-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He found a small {{blank}} on his neck.",
+          "hint_ru": "Шишка, уплотнение.",
+          "answers": [
+            "lump"
+          ],
+          "explanation_ru": "A lump описывает наблюдаемое уплотнение."
+        },
+        {
+          "id": "irregular-mass-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что в соусе появились комки.",
+          "target_forms": [
+            "lumps",
+            "lump"
+          ],
+          "sample_answers": [
+            "There are lumps in the sauce."
+          ],
+          "grading": "open",
+          "explanation_ru": "Lumps — отдельные комки."
         }
       ]
     },
@@ -25,12 +122,101 @@
       "examples": [
         {
           "en": "I had a lump in my throat.",
-          "ru": "У меня стоял ком в горле."
+          "ru": "У меня стоял ком в горле.",
+          "id": "emotion-in-throat-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "I got a lump in my throat during her speech.",
+          "ru": "Во время её речи у меня встал ком в горле.",
+          "id": "emotion-in-throat-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "The ending of the film left me with a lump in my throat.",
+          "ru": "После финала фильма у меня стоял ком в горле.",
+          "id": "emotion-in-throat-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "emotion-in-throat",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A feeling of tightness in the throat caused by strong emotion.",
+      "usage_ru": "A lump in one's throat — образное выражение о волнении, грусти или трогательном моменте.",
+      "patterns": [
+        {
+          "pattern_en": "have a lump in your throat",
+          "explanation_ru": "почувствовать ком в горле"
+        },
+        {
+          "pattern_en": "get a lump in your throat",
+          "explanation_ru": "почувствовать ком в горле"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "choked up",
+          "word_id": null,
+          "difference_ru": "Стать неспособным нормально говорить из-за эмоций, lump описывает ощущение."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "emotion-in-throat-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "When I said goodbye, I had a {{blank}} in my throat.",
+          "hint_ru": "Ком в горле от эмоций.",
+          "answers": [
+            "lump"
+          ],
+          "explanation_ru": "A lump in one's throat — идиоматическое сочетание."
+        },
+        {
+          "id": "emotion-in-throat-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The song gave her a {{blank}} in her throat.",
+          "hint_ru": "Ком в горле от сильных чувств.",
+          "answers": [
+            "lump"
+          ],
+          "explanation_ru": "Give someone a lump in their throat — вызвать такое ощущение."
+        },
+        {
+          "id": "emotion-in-throat-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Опиши, что трогательное письмо вызвало у тебя ком в горле.",
+          "target_forms": [
+            "a lump in my throat",
+            "lump"
+          ],
+          "sample_answers": [
+            "The letter gave me a lump in my throat."
+          ],
+          "grading": "open",
+          "explanation_ru": "Оборот описывает эмоциональную реакцию."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }
