@@ -1,0 +1,23 @@
+{
+  "word": "cuddle therapy",
+  "type": "phrase",
+  "transcription": "/ˈkʌdəl ˈθerəpi/",
+  "meanings": [
+    {
+      "translations": [
+        "практика объятий",
+        "терапия объятиями"
+      ],
+      "description": "Сеансы согласованного платонического физического контакта; название услуги не обязательно означает клиническую психотерапию.",
+      "examples": [
+        {
+          "en": "She booked a cuddle therapy session.",
+          "ru": "Она записалась на сеанс объятий."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

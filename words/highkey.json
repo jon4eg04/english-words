@@ -1,0 +1,25 @@
+{
+  "word": "highkey",
+  "type": "adverb",
+  "transcription": "/ˌhaɪˈkiː/",
+  "meanings": [
+    {
+      "translations": [
+        "реально",
+        "очень",
+        "открыто",
+        "не скрывая"
+      ],
+      "description": "Интернет-сленг, противоположный lowkey: подчёркивает силу или открытость признания.",
+      "examples": [
+        {
+          "en": "I highkey want to go home.",
+          "ru": "Я реально хочу домой."
+        }
+      ]
+    }
+  ],
+  "register": "slang",
+  "level": null,
+  "added_at": "2026-11-29"
+}

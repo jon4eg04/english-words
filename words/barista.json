@@ -1,0 +1,22 @@
+{
+  "word": "barista",
+  "type": "noun",
+  "transcription": "/bəˈriːstə/",
+  "meanings": [
+    {
+      "translations": [
+        "бариста"
+      ],
+      "description": "Работник, готовящий и подающий кофе и кофейные напитки.",
+      "examples": [
+        {
+          "en": "She works as a barista.",
+          "ru": "Она работает бариста."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-29"
+}

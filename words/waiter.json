@@ -1,0 +1,22 @@
+{
+  "word": "waiter",
+  "type": "noun",
+  "transcription": "/ˈweɪtər/",
+  "meanings": [
+    {
+      "translations": [
+        "официант"
+      ],
+      "description": "Работник ресторана, обслуживающий посетителей за столиками; традиционно мужчина.",
+      "examples": [
+        {
+          "en": "The waiter took our order.",
+          "ru": "Официант принял наш заказ."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "added_at": "2026-11-29"
+}

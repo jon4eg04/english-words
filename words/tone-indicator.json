@@ -1,0 +1,23 @@
+{
+  "word": "tone indicator",
+  "type": "noun",
+  "transcription": "/toʊn ˈɪndɪkeɪtər/",
+  "meanings": [
+    {
+      "translations": [
+        "маркер интонации",
+        "указатель тона"
+      ],
+      "description": "Текстовое обозначение того, как следует понимать сообщение, например /s для сарказма или /j для шутки. Не путать с кодами скрытых эмодзи TikTok.",
+      "examples": [
+        {
+          "en": "He added a tone indicator to make the joke clear.",
+          "ru": "Он добавил маркер интонации, чтобы было понятно, что это шутка."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

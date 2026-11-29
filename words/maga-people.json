@@ -1,0 +1,24 @@
+{
+  "word": "MAGA people",
+  "type": "phrase",
+  "transcription": "/ˈmæɡə ˈpiːpəl/",
+  "meanings": [
+    {
+      "translations": [
+        "сторонники MAGA",
+        "сторонники Трампа",
+        "трамписты"
+      ],
+      "description": "MAGA — Make America Great Again («Сделаем Америку снова великой»), лозунг и обозначение политического движения. Выражение может быть нейтральным или пренебрежительным в зависимости от контекста.",
+      "examples": [
+        {
+          "en": "The video sparked a debate about MAGA people.",
+          "ru": "Ролик вызвал дискуссию о сторонниках MAGA."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": null,
+  "added_at": "2026-11-29"
+}

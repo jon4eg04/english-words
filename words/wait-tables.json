@@ -1,0 +1,23 @@
+{
+  "word": "wait tables",
+  "type": "phrase",
+  "transcription": "/weɪt ˈteɪbəlz/",
+  "meanings": [
+    {
+      "translations": [
+        "работать официантом",
+        "обслуживать столики"
+      ],
+      "description": "Выражение, обозначающее работу официанта; wait здесь употребляется в значении обслуживания.",
+      "examples": [
+        {
+          "en": "He waited tables while he was in college.",
+          "ru": "Во время учёбы в колледже он работал официантом."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-29"
+}

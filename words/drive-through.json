@@ -1,0 +1,23 @@
+{
+  "word": "drive-through",
+  "type": "noun",
+  "transcription": "/ˈdraɪv θruː/",
+  "meanings": [
+    {
+      "translations": [
+        "обслуживание не выходя из машины",
+        "автораздача"
+      ],
+      "description": "Окно или зона обслуживания автомобилистов, где можно заказать и получить товар, не выходя из машины. Также drive-thru.",
+      "examples": [
+        {
+          "en": "We got coffee at the drive-through.",
+          "ru": "Мы взяли кофе, не выходя из машины."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-29"
+}

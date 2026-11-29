@@ -1,0 +1,35 @@
+{
+  "word": "wait on",
+  "type": "phrasal verb",
+  "transcription": "/weɪt ɑːn/",
+  "meanings": [
+    {
+      "translations": [
+        "обслуживать",
+        "прислуживать"
+      ],
+      "description": "Wait on someone — обслуживать человека, например в ресторане.",
+      "examples": [
+        {
+          "en": "She waited on our table.",
+          "ru": "Она обслуживала наш столик."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "ждать"
+      ],
+      "description": "Особенно в американском английском может означать ждать кого-либо или чего-либо.",
+      "examples": [
+        {
+          "en": "We're waiting on a reply.",
+          "ru": "Мы ждём ответа."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-29"
+}

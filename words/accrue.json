@@ -1,0 +1,27 @@
+{
+  "word": "accrue",
+  "type": "verb",
+  "transcription": "/əˈkruː/",
+  "meanings": [
+    {
+      "translations": [
+        "начисляться",
+        "накапливаться"
+      ],
+      "description": "О процентах, долгах, выплатах и других величинах, которые накапливаются со временем. Accruing — форма с -ing.",
+      "examples": [
+        {
+          "en": "Interest continues to accrue on the debt.",
+          "ru": "На долг продолжают начисляться проценты."
+        },
+        {
+          "en": "The loan is accruing interest.",
+          "ru": "По кредиту начисляются проценты."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-29"
+}

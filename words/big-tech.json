@@ -1,0 +1,23 @@
+{
+  "word": "Big Tech",
+  "type": "phrase",
+  "transcription": "/bɪɡ tek/",
+  "meanings": [
+    {
+      "translations": [
+        "крупнейшие технологические компании",
+        "бигтех"
+      ],
+      "description": "Собирательное название крупнейших и наиболее влиятельных технологических корпораций.",
+      "examples": [
+        {
+          "en": "Big Tech companies invest heavily in AI.",
+          "ru": "Крупнейшие технологические компании много инвестируют в ИИ."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

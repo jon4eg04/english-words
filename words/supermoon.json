@@ -1,0 +1,22 @@
+{
+  "word": "supermoon",
+  "type": "noun",
+  "transcription": "/ˈsuːpərmuːn/",
+  "meanings": [
+    {
+      "translations": [
+        "суперлуние"
+      ],
+      "description": "Полнолуние (или, в более широком употреблении, новолуние) вблизи перигея лунной орбиты.",
+      "examples": [
+        {
+          "en": "The supermoon looked unusually large.",
+          "ru": "Во время суперлуния Луна казалась необычно большой."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

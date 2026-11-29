@@ -1,0 +1,35 @@
+{
+  "word": "dispensary",
+  "type": "noun",
+  "transcription": "/dɪˈspensəri/",
+  "meanings": [
+    {
+      "translations": [
+        "пункт выдачи лекарств",
+        "аптека при учреждении"
+      ],
+      "description": "Место, где выдают лекарства или медицинские препараты.",
+      "examples": [
+        {
+          "en": "Collect your medicine from the dispensary.",
+          "ru": "Забери лекарство в пункте выдачи."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "магазин каннабиса"
+      ],
+      "description": "В Северной Америке часто обозначает лицензированный магазин каннабиса.",
+      "examples": [
+        {
+          "en": "There is a cannabis dispensary nearby.",
+          "ru": "Рядом есть магазин каннабиса."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-29"
+}

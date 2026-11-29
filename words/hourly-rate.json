@@ -1,0 +1,23 @@
+{
+  "word": "hourly rate",
+  "type": "phrase",
+  "transcription": "/ˈaʊərli reɪt/",
+  "meanings": [
+    {
+      "translations": [
+        "почасовая ставка",
+        "оплата за час"
+      ],
+      "description": "Сумма, выплачиваемая за один час работы.",
+      "examples": [
+        {
+          "en": "What's your hourly rate?",
+          "ru": "Какая у тебя почасовая ставка?"
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-29"
+}

@@ -1,0 +1,23 @@
+{
+  "word": "crowd work",
+  "type": "phrase",
+  "transcription": "/kraʊd wɜːrk/",
+  "meanings": [
+    {
+      "translations": [
+        "работа с залом",
+        "импровизированное общение с публикой"
+      ],
+      "description": "В стендапе — взаимодействие комика со зрителями, часто с импровизированными шутками.",
+      "examples": [
+        {
+          "en": "Most of his clips are crowd work.",
+          "ru": "Большинство его роликов — это работа с залом."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

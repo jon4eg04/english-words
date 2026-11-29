@@ -1,0 +1,24 @@
+{
+  "word": "pastry",
+  "type": "noun",
+  "transcription": "/ˈpeɪstri/",
+  "meanings": [
+    {
+      "translations": [
+        "выпечка",
+        "кондитерское изделие",
+        "тесто"
+      ],
+      "description": "Изделие из теста или само тесто. Множественное число — pastries; не путать с pasties в значении накладок на соски.",
+      "examples": [
+        {
+          "en": "They sell coffee and pastries.",
+          "ru": "Они продают кофе и выпечку."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-29"
+}

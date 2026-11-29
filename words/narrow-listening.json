@@ -1,0 +1,22 @@
+{
+  "word": "narrow listening",
+  "type": "phrase",
+  "transcription": "/ˈnæroʊ ˈlɪsənɪŋ/",
+  "meanings": [
+    {
+      "translations": [
+        "аудирование на ограниченную тему"
+      ],
+      "description": "Метод изучения языка через прослушивание материалов на одну тему или с повторяющимися собеседниками и лексикой.",
+      "examples": [
+        {
+          "en": "Narrow listening helps you get used to a speaker's accent.",
+          "ru": "Аудирование похожих материалов помогает привыкнуть к акценту говорящего."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

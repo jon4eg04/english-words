@@ -1,0 +1,37 @@
+{
+  "word": "host",
+  "type": "noun",
+  "transcription": "/hoʊst/",
+  "meanings": [
+    {
+      "translations": [
+        "хозяин",
+        "ведущий",
+        "организатор"
+      ],
+      "description": "Человек, принимающий гостей или ведущий мероприятие.",
+      "examples": [
+        {
+          "en": "He's the host of the show.",
+          "ru": "Он ведущий шоу."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "хост",
+        "администратор зала"
+      ],
+      "description": "В ресторане встречает и рассаживает гостей.",
+      "examples": [
+        {
+          "en": "Ask the host for a table.",
+          "ru": "Попроси администратора предоставить столик."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-29"
+}

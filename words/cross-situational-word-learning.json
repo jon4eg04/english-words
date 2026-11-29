@@ -1,0 +1,22 @@
+{
+  "word": "cross-situational word learning",
+  "type": "phrase",
+  "transcription": "/krɔːs ˌsɪtʃuˈeɪʃənəl wɜːrd ˈlɜːrnɪŋ/",
+  "meanings": [
+    {
+      "translations": [
+        "усвоение слов по множеству ситуаций"
+      ],
+      "description": "Выведение значения незнакомого слова путём сопоставления нескольких контекстов, в которых оно встречается.",
+      "examples": [
+        {
+          "en": "Repeated exposure supports cross-situational word learning.",
+          "ru": "Повторные встречи со словом помогают усвоить его значение по разным ситуациям."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

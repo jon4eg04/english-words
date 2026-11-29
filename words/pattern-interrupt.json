@@ -1,0 +1,23 @@
+{
+  "word": "pattern interrupt",
+  "type": "phrase",
+  "transcription": "/ˈpætərn ˈɪntərʌpt/",
+  "meanings": [
+    {
+      "translations": [
+        "разрыв привычного шаблона",
+        "прерывание паттерна"
+      ],
+      "description": "Неожиданный стимул или действие, нарушающее привычную последовательность поведения или удерживающее внимание.",
+      "examples": [
+        {
+          "en": "The sudden pause was a pattern interrupt.",
+          "ru": "Внезапная пауза нарушила привычный ход происходящего."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

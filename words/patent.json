@@ -1,0 +1,22 @@
+{
+  "word": "patent",
+  "type": "noun",
+  "transcription": "/ˈpætənt/",
+  "meanings": [
+    {
+      "translations": [
+        "патент"
+      ],
+      "description": "Исключительное право на изобретение, предоставленное государством на ограниченный срок.",
+      "examples": [
+        {
+          "en": "They applied for a patent.",
+          "ru": "Они подали заявку на патент."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-29"
+}

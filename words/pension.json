@@ -1,0 +1,23 @@
+{
+  "word": "pension",
+  "type": "noun",
+  "transcription": "/ˈpenʃən/",
+  "meanings": [
+    {
+      "translations": [
+        "пенсия",
+        "пенсионные выплаты"
+      ],
+      "description": "Регулярные выплаты после выхода на пенсию или по другому установленному основанию.",
+      "examples": [
+        {
+          "en": "He receives a monthly pension.",
+          "ru": "Он получает ежемесячную пенсию."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-29"
+}

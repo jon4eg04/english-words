@@ -1,0 +1,22 @@
+{
+  "word": "bikini barista",
+  "type": "phrase",
+  "transcription": "/bɪˈkiːni bəˈriːstə/",
+  "meanings": [
+    {
+      "translations": [
+        "бариста в бикини"
+      ],
+      "description": "Работница или работник кофейной точки, обслуживающие клиентов в бикини или другой откровенной одежде; особенно характерно для некоторых американских drive-through.",
+      "examples": [
+        {
+          "en": "They stopped at a bikini barista stand.",
+          "ru": "Они остановились у кофейного киоска с бариста в бикини."
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": null,
+  "added_at": "2026-11-29"
+}

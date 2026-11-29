@@ -1,0 +1,24 @@
+{
+  "word": "penchant",
+  "type": "noun",
+  "transcription": "/ˈpentʃənt/",
+  "meanings": [
+    {
+      "translations": [
+        "склонность",
+        "пристрастие",
+        "особая любовь"
+      ],
+      "description": "Устойчивое предпочтение; обычно a penchant for something.",
+      "examples": [
+        {
+          "en": "She has a penchant for expensive shoes.",
+          "ru": "У неё слабость к дорогой обуви."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-29"
+}

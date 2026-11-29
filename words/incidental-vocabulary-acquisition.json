@@ -1,0 +1,22 @@
+{
+  "word": "incidental vocabulary acquisition",
+  "type": "phrase",
+  "transcription": "/ˌɪnsɪˈdentəl voʊˈkæbjələri ˌækwɪˈzɪʃən/",
+  "meanings": [
+    {
+      "translations": [
+        "попутное усвоение лексики"
+      ],
+      "description": "Изучение новых слов в процессе другой деятельности — например просмотра видео или чтения — без специальной цели запомнить каждое слово.",
+      "examples": [
+        {
+          "en": "Watching videos can support incidental vocabulary acquisition.",
+          "ru": "Просмотр видео может способствовать попутному усвоению лексики."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

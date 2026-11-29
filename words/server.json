@@ -1,0 +1,35 @@
+{
+  "word": "server",
+  "type": "noun",
+  "transcription": "/ˈsɜːrvər/",
+  "meanings": [
+    {
+      "translations": [
+        "официант",
+        "официантка"
+      ],
+      "description": "В американском английском гендерно-нейтральное обозначение работника, обслуживающего столики.",
+      "examples": [
+        {
+          "en": "Our server was very friendly.",
+          "ru": "Наш официант был очень приветлив."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "сервер"
+      ],
+      "description": "Компьютер или программа, предоставляющие услуги другим устройствам или программам.",
+      "examples": [
+        {
+          "en": "The server is down.",
+          "ru": "Сервер не работает."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-29"
+}

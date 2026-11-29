@@ -1,0 +1,36 @@
+{
+  "word": "hostess",
+  "type": "noun",
+  "transcription": "/ˈhoʊstəs/",
+  "meanings": [
+    {
+      "translations": [
+        "хостес",
+        "администратор зала"
+      ],
+      "description": "В ресторане встречает гостей, проверяет бронирования и рассаживает по столикам.",
+      "examples": [
+        {
+          "en": "The hostess showed us to our table.",
+          "ru": "Хостес проводила нас к столику."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "хозяйка",
+        "ведущая"
+      ],
+      "description": "Женщина, принимающая гостей или ведущая мероприятие.",
+      "examples": [
+        {
+          "en": "She was a wonderful hostess.",
+          "ru": "Она была замечательной хозяйкой."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-29"
+}

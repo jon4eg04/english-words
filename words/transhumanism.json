@@ -1,0 +1,22 @@
+{
+  "word": "transhumanism",
+  "type": "noun",
+  "transcription": "/ˌtrænzˈhjuːmənɪzəm/",
+  "meanings": [
+    {
+      "translations": [
+        "трансгуманизм"
+      ],
+      "description": "Философское и интеллектуальное движение, выступающее за применение технологий для расширения человеческих возможностей.",
+      "examples": [
+        {
+          "en": "Transhumanism explores ways to extend human abilities.",
+          "ru": "Трансгуманизм исследует способы расширения человеческих возможностей."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

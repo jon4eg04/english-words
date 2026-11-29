@@ -1,0 +1,23 @@
+{
+  "word": "self-supervised learning",
+  "type": "phrase",
+  "transcription": "/self ˈsuːpərvaɪzd ˈlɜːrnɪŋ/",
+  "meanings": [
+    {
+      "translations": [
+        "самоконтролируемое обучение",
+        "обучение с самоконтролем"
+      ],
+      "description": "В машинном обучении — метод, при котором обучающие цели извлекаются из самих данных, без ручной разметки каждого примера.",
+      "examples": [
+        {
+          "en": "Language models often use self-supervised learning.",
+          "ru": "Языковые модели часто используют обучение с самоконтролем."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

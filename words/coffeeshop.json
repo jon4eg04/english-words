@@ -1,0 +1,23 @@
+{
+  "word": "coffeeshop",
+  "type": "noun",
+  "transcription": "/ˈkɔːfi ʃɑːp/",
+  "meanings": [
+    {
+      "translations": [
+        "кофешоп",
+        "заведение по продаже каннабиса"
+      ],
+      "description": "В нидерландском контексте coffeeshop часто обозначает заведение, где разрешена розничная продажа каннабиса; обычное английское coffee shop означает кофейню.",
+      "examples": [
+        {
+          "en": "In Amsterdam, a coffeeshop is not necessarily a café.",
+          "ru": "В Амстердаме кофешоп — не обязательно обычная кофейня."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

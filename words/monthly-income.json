@@ -1,0 +1,22 @@
+{
+  "word": "monthly income",
+  "type": "phrase",
+  "transcription": "/ˈmʌnθli ˈɪnkʌm/",
+  "meanings": [
+    {
+      "translations": [
+        "ежемесячный доход"
+      ],
+      "description": "Доход за месяц; может быть до или после налогов в зависимости от уточнения.",
+      "examples": [
+        {
+          "en": "My monthly income varies.",
+          "ru": "Мой ежемесячный доход меняется."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "added_at": "2026-11-29"
+}

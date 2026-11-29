@@ -1,0 +1,22 @@
+{
+  "word": "waitress",
+  "type": "noun",
+  "transcription": "/ˈweɪtrəs/",
+  "meanings": [
+    {
+      "translations": [
+        "официантка"
+      ],
+      "description": "Женщина, обслуживающая посетителей за столиками. Не hostess, которая встречает гостей у входа; гендерно-нейтральное server.",
+      "examples": [
+        {
+          "en": "The waitress brought us the menu.",
+          "ru": "Официантка принесла нам меню."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "added_at": "2026-11-29"
+}

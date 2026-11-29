@@ -1,0 +1,23 @@
+{
+  "word": "GOAT",
+  "type": "abbreviation",
+  "transcription": "/ɡoʊt/",
+  "meanings": [
+    {
+      "translations": [
+        "величайший всех времён",
+        "лучший в истории"
+      ],
+      "description": "Greatest of All Time; распространено в спортивных дискуссиях и поп-культуре. Не путать с обычным goat — козёл.",
+      "examples": [
+        {
+          "en": "Who is the GOAT of basketball?",
+          "ru": "Кто величайший баскетболист всех времён?"
+        }
+      ]
+    }
+  ],
+  "register": "informal",
+  "level": null,
+  "added_at": "2026-11-29"
+}

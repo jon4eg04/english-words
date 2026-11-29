@@ -1,0 +1,22 @@
+{
+  "word": "posthumanism",
+  "type": "noun",
+  "transcription": "/ˌpoʊstˈhjuːmənɪzəm/",
+  "meanings": [
+    {
+      "translations": [
+        "постгуманизм"
+      ],
+      "description": "Группа философских подходов, переосмысливающих центральное положение человека и традиционные представления о человеческой природе.",
+      "examples": [
+        {
+          "en": "Posthumanism questions the idea that humans are the center of everything.",
+          "ru": "Постгуманизм ставит под сомнение представление о человеке как центре всего."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}

@@ -1,0 +1,36 @@
+{
+  "word": "transcript",
+  "type": "noun",
+  "transcription": "/ˈtrænskrɪpt/",
+  "meanings": [
+    {
+      "translations": [
+        "расшифровка",
+        "стенограмма",
+        "текстовая запись"
+      ],
+      "description": "Текстовая запись речи, например из ролика, интервью, лекции или судебного заседания.",
+      "examples": [
+        {
+          "en": "I read the transcript of the video.",
+          "ru": "Я прочитал расшифровку видео."
+        }
+      ]
+    },
+    {
+      "translations": [
+        "выписка об успеваемости"
+      ],
+      "description": "Официальная запись оценок и пройденных дисциплин в учебном заведении.",
+      "examples": [
+        {
+          "en": "The university asked for my academic transcript.",
+          "ru": "Университет запросил выписку с моими оценками."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "added_at": "2026-11-29"
+}

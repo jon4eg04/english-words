@@ -1,0 +1,22 @@
+{
+  "word": "oligarch",
+  "type": "noun",
+  "transcription": "/ˈɑːlɪɡɑːrk/",
+  "meanings": [
+    {
+      "translations": [
+        "олигарх"
+      ],
+      "description": "Член небольшой группы, обладающей значительной экономической или политической властью. Big Tech oligarchs — критическое обозначение очень влиятельных владельцев и руководителей технологических компаний.",
+      "examples": [
+        {
+          "en": "The speaker criticized the influence of tech oligarchs.",
+          "ru": "Оратор раскритиковал влияние технологических олигархов."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": "C1",
+  "added_at": "2026-11-29"
+}

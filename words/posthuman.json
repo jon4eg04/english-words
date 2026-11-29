@@ -1,0 +1,23 @@
+{
+  "word": "posthuman",
+  "type": "noun/adjective",
+  "transcription": "/ˌpoʊstˈhjuːmən/",
+  "meanings": [
+    {
+      "translations": [
+        "постчеловек",
+        "постчеловеческий"
+      ],
+      "description": "Гипотетическое существо или состояние, существенно выходящее за рамки привычного человека, либо понятие в постгуманистической философии.",
+      "examples": [
+        {
+          "en": "The story imagines a posthuman society.",
+          "ru": "В этой истории представлено постчеловеческое общество."
+        }
+      ]
+    }
+  ],
+  "register": "neutral",
+  "level": null,
+  "added_at": "2026-11-29"
+}
