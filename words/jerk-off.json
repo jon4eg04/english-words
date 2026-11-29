@@ -12,12 +12,114 @@
       "examples": [
         {
           "en": "He jerked off.",
-          "ru": "Он подрочил."
+          "ru": "Он подрочил.",
+          "id": "vulgar-masturbation-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "She asked what jerk off meant in the comedy clip.",
+          "ru": "Она спросила, что значит jerk off в комедийном ролике.",
+          "id": "vulgar-masturbation-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The subtitles replaced jerking off with a milder phrase.",
+          "ru": "В субтитрах заменили грубое выражение на более мягкое.",
+          "id": "vulgar-masturbation-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "vulgar-masturbation",
+      "part_of_speech": "phrasal verb",
+      "definition_en": "A vulgar informal expression meaning to masturbate.",
+      "usage_ru": "Американский грубый сленг; неуместен в нейтральном общении. Jerk off также встречается как оскорбление в иных конструкциях.",
+      "patterns": [
+        {
+          "pattern_en": "jerk off",
+          "explanation_ru": "грубое выражение"
+        }
+      ],
+      "forms": [
+        {
+          "form": "jerks off",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "jerked off",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "jerking off",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "jack off",
+          "word_id": "jack-off",
+          "difference_ru": "Почти синоним в американском сленге."
+        },
+        {
+          "word": "wank",
+          "word_id": "wank",
+          "difference_ru": "Британский грубый аналог."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "vulgar-masturbation-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In American slang, {{blank}} is a vulgar way to say masturbate.",
+          "hint_ru": "Грубое выражение из двух слов с глаголом jerk.",
+          "answers": [
+            "jerk off"
+          ],
+          "explanation_ru": "Это вульгарный фразовый глагол."
+        },
+        {
+          "id": "vulgar-masturbation-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The -ing form of jerk off is {{blank}}.",
+          "hint_ru": "Форма на -ing.",
+          "answers": [
+            "jerking off"
+          ],
+          "explanation_ru": "Добавляется -ing к jerk."
+        },
+        {
+          "id": "vulgar-masturbation-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Поясни знакомому, что jerk off грубее нейтрального masturbate.",
+          "target_forms": [
+            "jerk off"
+          ],
+          "sample_answers": [
+            "Jerk off is much more vulgar than masturbate."
+          ],
+          "grading": "open",
+          "explanation_ru": "Разница в регистре, не в основной семантике."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

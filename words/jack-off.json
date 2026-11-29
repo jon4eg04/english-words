@@ -12,12 +12,115 @@
       "examples": [
         {
           "en": "He jacked off.",
-          "ru": "Он подрочил."
+          "ru": "Он подрочил.",
+          "id": "vulgar-masturbation-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The dictionary labels jack off as vulgar.",
+          "ru": "Словарь помечает jack off как вульгаризм.",
+          "id": "vulgar-masturbation-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "He used jacking off as a crude joke.",
+          "ru": "Он употребил jacking off в грубой шутке.",
+          "id": "vulgar-masturbation-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "vulgar-masturbation",
+      "part_of_speech": "phrasal verb",
+      "definition_en": "A vulgar informal expression meaning to masturbate.",
+      "usage_ru": "Преимущественно американский грубый сленг. В нейтральной речи masturbate.",
+      "patterns": [
+        {
+          "pattern_en": "jack off",
+          "explanation_ru": "грубое выражение"
+        }
+      ],
+      "forms": [
+        {
+          "form": "jacks off",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "jacked off",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "jacking off",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "jerk off",
+          "word_id": "jerk-off",
+          "difference_ru": "Почти синонимичный американский сленг."
+        },
+        {
+          "word": "wank",
+          "word_id": "wank",
+          "difference_ru": "Британский грубый аналог."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "vulgar-masturbation-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In American slang, {{blank}} can mean to masturbate.",
+          "hint_ru": "Грубое выражение из двух слов, начинающееся на j.",
+          "answers": [
+            "jack off",
+            "jerk off"
+          ],
+          "explanation_ru": "Оба выражения — американские вульгаризмы."
+        },
+        {
+          "id": "vulgar-masturbation-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The past tense of jack off is {{blank}}.",
+          "hint_ru": "Прошедшая форма.",
+          "answers": [
+            "jacked off"
+          ],
+          "explanation_ru": "К jack прибавляется -ed, off сохраняется."
+        },
+        {
+          "id": "vulgar-masturbation-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что jack off — грубый сленг, а не нейтральный медицинский термин.",
+          "target_forms": [
+            "jack off"
+          ],
+          "sample_answers": [
+            "Jack off is a vulgar slang expression."
+          ],
+          "grading": "open",
+          "explanation_ru": "Важно учитывать регистр."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

@@ -11,12 +11,100 @@
       "examples": [
         {
           "en": "Narrow listening helps you get used to a speaker's accent.",
-          "ru": "Аудирование похожих материалов помогает привыкнуть к акценту говорящего."
+          "ru": "Аудирование похожих материалов помогает привыкнуть к акценту говорящего.",
+          "id": "focused-listening-practice-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "language-learning"
+          ]
+        },
+        {
+          "en": "I practise narrow listening with several episodes of the same podcast.",
+          "ru": "Я практикую тематическое аудирование на нескольких выпусках одного подкаста.",
+          "id": "focused-listening-practice-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "language-learning"
+          ]
+        },
+        {
+          "en": "Narrow listening exposes learners to recurring vocabulary.",
+          "ru": "Тематическое аудирование знакомит учащихся с повторяющейся лексикой.",
+          "id": "focused-listening-practice-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "language-learning"
+          ]
+        }
+      ],
+      "id": "focused-listening-practice",
+      "part_of_speech": "noun phrase",
+      "definition_en": "Language listening practice focused on a limited topic, speaker or type of material.",
+      "usage_ru": "Повторяющиеся темы и лексика облегчают понимание на слух. Не означает прослушивание только одного файла.",
+      "patterns": [
+        {
+          "pattern_en": "practice narrow listening",
+          "explanation_ru": "практиковать тематическое аудирование"
+        },
+        {
+          "pattern_en": "narrow listening materials",
+          "explanation_ru": "материалы на ограниченную тему"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "extensive listening",
+          "word_id": null,
+          "difference_ru": "Большой объём материалов, narrow listening подчёркивает тематическую ограниченность."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "focused-listening-practice-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Listening to many episodes about one topic is a form of {{blank}}.",
+          "hint_ru": "Аудирование на ограниченную тему, термин.",
+          "answers": [
+            "narrow listening"
+          ],
+          "explanation_ru": "Ограниченная тема обеспечивает повторение лексики."
+        },
+        {
+          "id": "focused-listening-practice-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The teacher used {{blank}} to help students get used to a particular accent.",
+          "hint_ru": "Тематическое аудирование с повторяющимися собеседниками.",
+          "answers": [
+            "narrow listening"
+          ],
+          "explanation_ru": "Повторение похожего материала облегчает восприятие."
+        },
+        {
+          "id": "focused-listening-practice-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, как называется практика аудирования по нескольким роликам на одну тему.",
+          "target_forms": [
+            "narrow listening"
+          ],
+          "sample_answers": [
+            "That's narrow listening."
+          ],
+          "grading": "open",
+          "explanation_ru": "Термин подчёркивает ограниченность темы."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

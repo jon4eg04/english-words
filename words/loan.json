@@ -12,12 +12,114 @@
       "examples": [
         {
           "en": "He took out a loan.",
-          "ru": "Он взял кредит."
+          "ru": "Он взял кредит.",
+          "id": "borrowed-money-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "We took out a loan to buy the car.",
+          "ru": "Мы взяли кредит на покупку машины.",
+          "id": "borrowed-money-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "She paid back the loan early.",
+          "ru": "Она досрочно вернула заём.",
+          "id": "borrowed-money-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "borrowed-money",
+      "part_of_speech": "noun",
+      "definition_en": "Money borrowed with an agreement to repay it.",
+      "usage_ru": "Take out a loan — взять кредит; repay a loan — вернуть. Loan может обозначать и неформальный заём.",
+      "patterns": [
+        {
+          "pattern_en": "take out a loan",
+          "explanation_ru": "взять кредит"
+        },
+        {
+          "pattern_en": "repay a loan",
+          "explanation_ru": "погасить кредит"
+        },
+        {
+          "pattern_en": "a personal loan",
+          "explanation_ru": "потребительский заём"
+        }
+      ],
+      "forms": [
+        {
+          "form": "loans",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "debt",
+          "word_id": "debt",
+          "difference_ru": "Задолженность, loan — конкретный предоставленный заём."
+        },
+        {
+          "word": "mortgage",
+          "word_id": "mortgage",
+          "difference_ru": "Кредит под залог недвижимости."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "borrowed-money-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "He applied for a bank {{blank}}.",
+          "hint_ru": "Банковский кредит.",
+          "answers": [
+            "loan"
+          ],
+          "explanation_ru": "Apply for a loan — подать заявку."
+        },
+        {
+          "id": "borrowed-money-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "They finally repaid their student {{blank}}.",
+          "hint_ru": "Студенческий кредит.",
+          "answers": [
+            "loan"
+          ],
+          "explanation_ru": "Repay a loan — вернуть заём."
+        },
+        {
+          "id": "borrowed-money-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Скажи, что не хочешь брать кредит на отпуск.",
+          "target_forms": [
+            "loan"
+          ],
+          "sample_answers": [
+            "I don't want to take out a loan for a vacation."
+          ],
+          "grading": "open",
+          "explanation_ru": "Take out a loan — получить заём."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

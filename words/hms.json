@@ -11,12 +11,125 @@
       "examples": [
         {
           "en": "HMS Victory is a historic ship.",
-          "ru": "HMS Victory — исторический корабль."
+          "ru": "HMS Victory — исторический корабль.",
+          "id": "british-navy-prefix-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "navy"
+          ]
+        },
+        {
+          "en": "HMS Belfast is now a museum ship.",
+          "ru": "HMS Belfast сейчас является кораблём-музеем.",
+          "id": "british-navy-prefix-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "navy"
+          ]
+        },
+        {
+          "en": "The crew served aboard HMS Queen Elizabeth.",
+          "ru": "Экипаж служил на борту HMS Queen Elizabeth.",
+          "id": "british-navy-prefix-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "navy"
+          ]
+        }
+      ],
+      "id": "british-navy-prefix",
+      "part_of_speech": "abbreviation",
+      "definition_en": "The prefix His or Her Majesty's Ship, used for British naval vessels.",
+      "usage_ru": "Префикс названия корабля британского флота. Обычно без the перед HMS и именем корабля.",
+      "patterns": [
+        {
+          "pattern_en": "HMS + ship name",
+          "explanation_ru": "префикс названия корабля"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "HMP",
+          "word_id": "hmp",
+          "difference_ru": "Тюремный префикс"
+        },
+        {
+          "word": "USS",
+          "word_id": "uss",
+          "difference_ru": "Префикс кораблей ВМС США."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "british-navy-prefix-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The museum ship {{blank}} Belfast is in London.",
+          "hint_ru": "Британский корабельный префикс.",
+          "answers": [
+            "HMS"
+          ],
+          "explanation_ru": "HMS означает His/Her Majesty's Ship."
+        },
+        {
+          "id": "british-navy-prefix-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The naval abbreviation {{blank}} includes the word Majesty.",
+          "hint_ru": "Префикс корабля британского флота.",
+          "answers": [
+            "HMS"
+          ],
+          "explanation_ru": "Это сокращение названия корабля Его/Её Величества."
+        },
+        {
+          "id": "british-navy-prefix-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что означает HMS перед названием британского военного корабля.",
+          "target_forms": [
+            "HMS"
+          ],
+          "sample_answers": [
+            "HMS stands for His Majesty's Ship."
+          ],
+          "grading": "open",
+          "explanation_ru": "His или Her зависит от монарха."
+        },
+        {
+          "id": "british-navy-prefix-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Какой префикс относится к британскому военному кораблю?",
+          "options": [
+            {
+              "id": "b",
+              "text": "HMP",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "USS",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "HMS",
+              "correct": true
+            }
+          ],
+          "explanation_ru": "HMS — британский флот, HMP — тюрьмы, USS — американский флот."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

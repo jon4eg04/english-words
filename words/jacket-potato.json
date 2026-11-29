@@ -11,12 +11,116 @@
       "examples": [
         {
           "en": "I'd like a jacket potato with cheese.",
-          "ru": "Я бы хотел запечённую картофелину с сыром."
+          "ru": "Я бы хотел запечённую картофелину с сыром.",
+          "id": "whole-baked-potato-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "I ordered a jacket potato with beans.",
+          "ru": "Я заказал картофель в кожуре с фасолью.",
+          "id": "whole-baked-potato-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The café serves jacket potatoes for lunch.",
+          "ru": "В кафе на обед подают запечённый картофель.",
+          "id": "whole-baked-potato-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "whole-baked-potato",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A whole potato baked with its skin on.",
+      "usage_ru": "Великобритания: jacket potato, часто с начинкой. В США обычно baked potato.",
+      "patterns": [
+        {
+          "pattern_en": "a jacket potato with cheese",
+          "explanation_ru": "печёная картофелина с сыром"
+        }
+      ],
+      "forms": [
+        {
+          "form": "jacket potatoes",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "baked potato",
+          "word_id": null,
+          "difference_ru": "Более обычное американское название того же блюда."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "whole-baked-potato-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "In a British café, a baked potato with its skin on is called a {{blank}}.",
+          "hint_ru": "Британское название блюда.",
+          "answers": [
+            "jacket potato"
+          ],
+          "explanation_ru": "Jacket указывает на кожуру."
+        },
+        {
+          "id": "whole-baked-potato-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "They serve hot {{blank}} with different toppings.",
+          "hint_ru": "Печёные картофелины, британское название, мн. число.",
+          "answers": [
+            "jacket potatoes"
+          ],
+          "explanation_ru": "Potato во мн. числе potatoes."
+        },
+        {
+          "id": "whole-baked-potato-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Закажи в британском кафе картофель в кожуре с сыром.",
+          "target_forms": [
+            "jacket potato"
+          ],
+          "sample_answers": [
+            "I'd like a jacket potato with cheese, please."
+          ],
+          "grading": "open",
+          "explanation_ru": "With вводит начинку."
+        },
+        {
+          "id": "whole-baked-potato-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: What would you like for lunch?",
+          "prompt_ru": "Закажи картофель в кожуре с фасолью.",
+          "target_forms": [
+            "jacket potato"
+          ],
+          "sample_answers": [
+            "A jacket potato with beans, please."
+          ],
+          "grading": "open",
+          "explanation_ru": "Британское название блюда."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

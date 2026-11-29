@@ -13,12 +13,100 @@
       "examples": [
         {
           "en": "The video sparked a debate about MAGA people.",
-          "ru": "Ролик вызвал дискуссию о сторонниках MAGA."
+          "ru": "Ролик вызвал дискуссию о сторонниках MAGA.",
+          "id": "trump-movement-supporters-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "politics"
+          ]
+        },
+        {
+          "en": "The comedian asked if there were any MAGA people in the audience.",
+          "ru": "Комик спросил, есть ли в зале сторонники MAGA.",
+          "id": "trump-movement-supporters-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "politics"
+          ]
+        },
+        {
+          "en": "The article distinguishes MAGA people from other Republicans.",
+          "ru": "В статье сторонников MAGA отличают от других республиканцев.",
+          "id": "trump-movement-supporters-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "politics"
+          ]
+        }
+      ],
+      "id": "trump-movement-supporters",
+      "part_of_speech": "noun phrase",
+      "definition_en": "People who support the political movement associated with the slogan Make America Great Again.",
+      "usage_ru": "Неформальное обозначение сторонников движения MAGA. Может быть нейтральным или пренебрежительным, не означает всех республиканцев.",
+      "patterns": [
+        {
+          "pattern_en": "MAGA people",
+          "explanation_ru": "сторонники MAGA"
+        },
+        {
+          "pattern_en": "MAGA supporters",
+          "explanation_ru": "сторонники движения"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "Republicans",
+          "word_id": null,
+          "difference_ru": "Республиканцы в целом, не все поддерживают MAGA."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "trump-movement-supporters-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In the clip, the phrase {{blank}} refers to supporters of Trump's political movement.",
+          "hint_ru": "Сторонники MAGA, разговорное выражение.",
+          "answers": [
+            "MAGA people"
+          ],
+          "explanation_ru": "MAGA — сокращение Make America Great Again."
+        },
+        {
+          "id": "trump-movement-supporters-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "He said not all Republicans are {{blank}}.",
+          "hint_ru": "Сторонниками MAGA, разговорно.",
+          "answers": [
+            "MAGA people"
+          ],
+          "explanation_ru": "Категории могут пересекаться, но не тождественны."
+        },
+        {
+          "id": "trump-movement-supporters-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Нейтрально объясни, что означает MAGA people в американском политическом ролике.",
+          "target_forms": [
+            "MAGA people"
+          ],
+          "sample_answers": [
+            "MAGA people are supporters of the Make America Great Again movement."
+          ],
+          "grading": "open",
+          "explanation_ru": "Значение зависит от политического контекста."
         }
       ]
     }
   ],
   "register": "informal",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

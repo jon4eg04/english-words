@@ -12,12 +12,100 @@
       "examples": [
         {
           "en": "Her net worth is positive.",
-          "ru": "Стоимость её активов превышает долги."
+          "ru": "Стоимость её активов превышает долги.",
+          "id": "assets-minus-liabilities-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "His net worth increased after he paid off his debts.",
+          "ru": "Его чистая стоимость имущества выросла после погашения долгов.",
+          "id": "assets-minus-liabilities-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "A person can have a high income but a low net worth.",
+          "ru": "У человека может быть высокий доход, но небольшая чистая стоимость имущества.",
+          "id": "assets-minus-liabilities-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "assets-minus-liabilities",
+      "part_of_speech": "noun phrase",
+      "definition_en": "The value of someone's assets minus their debts and other liabilities.",
+      "usage_ru": "Не годовой доход и не только деньги на счету. Это расчёт чистой стоимости имущества на конкретный момент.",
+      "patterns": [
+        {
+          "pattern_en": "calculate your net worth",
+          "explanation_ru": "рассчитать чистую стоимость имущества"
+        },
+        {
+          "pattern_en": "negative net worth",
+          "explanation_ru": "отрицательная чистая стоимость"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "income",
+          "word_id": "income",
+          "difference_ru": "Поступления за период, net worth — баланс активов и обязательств."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "assets-minus-liabilities-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "To calculate your {{blank}}, subtract your debts from your assets.",
+          "hint_ru": "Чистая стоимость имущества.",
+          "answers": [
+            "net worth"
+          ],
+          "explanation_ru": "Из активов вычитаются обязательства."
+        },
+        {
+          "id": "assets-minus-liabilities-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Her house is part of her {{blank}}.",
+          "hint_ru": "Чистая стоимость имущества.",
+          "answers": [
+            "net worth"
+          ],
+          "explanation_ru": "При расчёте учитываются активы, включая недвижимость."
+        },
+        {
+          "id": "assets-minus-liabilities-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что чистая стоимость имущества — не то же самое, что годовой доход.",
+          "target_forms": [
+            "net worth"
+          ],
+          "sample_answers": [
+            "Net worth is not the same as annual income."
+          ],
+          "grading": "open",
+          "explanation_ru": "Net worth — запас стоимости, доход — поток денег."
         }
       ]
     }
   ],
   "register": "financial",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

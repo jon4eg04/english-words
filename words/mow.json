@@ -12,12 +12,121 @@
       "examples": [
         {
           "en": "He mows the lawn.",
-          "ru": "Он стрижёт газон."
+          "ru": "Он стрижёт газон.",
+          "id": "cut-grass-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "I mowed the lawn yesterday.",
+          "ru": "Я постриг газон вчера.",
+          "id": "cut-grass-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "The grass needs mowing again.",
+          "ru": "Траву снова надо косить.",
+          "id": "cut-grass-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "cut-grass",
+      "part_of_speech": "verb",
+      "definition_en": "To cut grass or similar plants, usually with a mower.",
+      "usage_ru": "Mow the lawn — стричь газон; mow grass — косить траву. Причастие mown или mowed.",
+      "patterns": [
+        {
+          "pattern_en": "mow the lawn",
+          "explanation_ru": "стричь газон"
+        },
+        {
+          "pattern_en": "mow the grass",
+          "explanation_ru": "косить траву"
+        }
+      ],
+      "forms": [
+        {
+          "form": "mows",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "mowed",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "mown",
+          "note_ru": "причастие, британский вариант"
+        },
+        {
+          "form": "mowed",
+          "note_ru": "также причастие"
+        },
+        {
+          "form": "mowing",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "cut",
+          "word_id": null,
+          "difference_ru": "Общий глагол «резать», mow — специально о траве."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "cut-grass-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Could you {{blank}} the lawn before dinner?",
+          "hint_ru": "Постричь газон.",
+          "answers": [
+            "mow"
+          ],
+          "explanation_ru": "После could начальная форма."
+        },
+        {
+          "id": "cut-grass-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "She {{blank}} the grass last Saturday.",
+          "hint_ru": "Покосила траву, прошедшее время.",
+          "answers": [
+            "mowed"
+          ],
+          "explanation_ru": "Прошедшая форма mowed."
+        },
+        {
+          "id": "cut-grass-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Предложи постричь газон в выходные.",
+          "target_forms": [
+            "mow"
+          ],
+          "sample_answers": [
+            "I'll mow the lawn this weekend."
+          ],
+          "grading": "open",
+          "explanation_ru": "Mow the lawn — обычное сочетание."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

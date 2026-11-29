@@ -12,12 +12,119 @@
       "examples": [
         {
           "en": "I implore you to stop.",
-          "ru": "Я умоляю тебя остановиться."
+          "ru": "Я умоляю тебя остановиться.",
+          "id": "plead-earnestly-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "She implored him to stay.",
+          "ru": "Она умоляла его остаться.",
+          "id": "plead-earnestly-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The letter implores the reader to act.",
+          "ru": "Письмо настоятельно призывает читателя действовать.",
+          "id": "plead-earnestly-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "plead-earnestly",
+      "part_of_speech": "verb",
+      "definition_en": "To ask someone to do something very urgently and earnestly.",
+      "usage_ru": "Сильная эмоциональная или книжная просьба. Implore someone to do something.",
+      "patterns": [
+        {
+          "pattern_en": "implore someone to stop",
+          "explanation_ru": "умолять прекратить"
+        },
+        {
+          "pattern_en": "implore someone for help",
+          "explanation_ru": "умолять о помощи"
+        }
+      ],
+      "forms": [
+        {
+          "form": "implores",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "implored",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "imploring",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "ask",
+          "word_id": null,
+          "difference_ru": "Нейтрально просить, implore — настойчиво умолять."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I implore you stop.",
+          "correct_en": "I implore you to stop.",
+          "explanation_ru": "После дополнения нужен to."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "plead-earnestly-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "I {{blank}} you to reconsider your decision.",
+          "hint_ru": "Умоляю, настоятельно прошу.",
+          "answers": [
+            "implore"
+          ],
+          "explanation_ru": "Implore + дополнение + to."
+        },
+        {
+          "id": "plead-earnestly-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "He {{blank}} them to listen, but they left.",
+          "hint_ru": "Умолял, прошедшее время.",
+          "answers": [
+            "implored"
+          ],
+          "explanation_ru": "Прошедшая форма implored."
+        },
+        {
+          "id": "plead-earnestly-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Настоятельно попроси человека не принимать поспешного решения.",
+          "target_forms": [
+            "implore"
+          ],
+          "sample_answers": [
+            "I implore you not to make a hasty decision."
+          ],
+          "grading": "open",
+          "explanation_ru": "Implore звучит сильнее ask."
         }
       ]
     }
   ],
   "register": "formal",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

@@ -12,12 +12,110 @@
       "examples": [
         {
           "en": "The small intestine absorbs nutrients.",
-          "ru": "Тонкий кишечник всасывает питательные вещества."
+          "ru": "Тонкий кишечник всасывает питательные вещества.",
+          "id": "digestive-organ-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The large intestine absorbs water.",
+          "ru": "Толстая кишка всасывает воду.",
+          "id": "digestive-organ-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The scan showed a problem in the intestine.",
+          "ru": "Снимок выявил проблему в кишечнике.",
+          "id": "digestive-organ-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "digestive-organ",
+      "part_of_speech": "noun",
+      "definition_en": "The long organ in the digestive system that processes food and absorbs nutrients and water.",
+      "usage_ru": "О кишечнике: small intestine — тонкая кишка, large intestine — толстая кишка. The intestines — кишечник в целом.",
+      "patterns": [
+        {
+          "pattern_en": "small intestine",
+          "explanation_ru": "тонкая кишка"
+        },
+        {
+          "pattern_en": "large intestine",
+          "explanation_ru": "толстая кишка"
+        }
+      ],
+      "forms": [
+        {
+          "form": "intestines",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "intestinal",
+          "note_ru": "кишечный"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "stomach",
+          "word_id": null,
+          "difference_ru": "Желудок, а intestine — кишечник."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "digestive-organ-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Food moves from the stomach into the small {{blank}}.",
+          "hint_ru": "Тонкая кишка.",
+          "answers": [
+            "intestine"
+          ],
+          "explanation_ru": "Small intestine — анатомическое название."
+        },
+        {
+          "id": "digestive-organ-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The large {{blank}} is part of the digestive system.",
+          "hint_ru": "Толстая кишка.",
+          "answers": [
+            "intestine"
+          ],
+          "explanation_ru": "Large intestine — анатомическое название."
+        },
+        {
+          "id": "digestive-organ-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что тонкий кишечник участвует в усвоении питательных веществ.",
+          "target_forms": [
+            "small intestine",
+            "intestine"
+          ],
+          "sample_answers": [
+            "The small intestine helps absorb nutrients."
+          ],
+          "grading": "open",
+          "explanation_ru": "Small intestine отличается от stomach."
         }
       ]
     }
   ],
   "register": "medical",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

@@ -11,12 +11,110 @@
       "examples": [
         {
           "en": "My account is in overdraft.",
-          "ru": "У меня минус на счёте."
+          "ru": "У меня минус на счёте.",
+          "id": "negative-bank-balance-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "I went into overdraft after paying rent.",
+          "ru": "После оплаты аренды я ушёл в минус по счёту.",
+          "id": "negative-bank-balance-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The bank charged an overdraft fee.",
+          "ru": "Банк списал комиссию за овердрафт.",
+          "id": "negative-bank-balance-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "negative-bank-balance",
+      "part_of_speech": "noun",
+      "definition_en": "A bank account arrangement or amount that allows spending more than the available balance.",
+      "usage_ru": "О расходовании сверх остатка счёта. Overdraft facility — лимит или услуга; overdraft fee — комиссия.",
+      "patterns": [
+        {
+          "pattern_en": "go into overdraft",
+          "explanation_ru": "уйти в минус"
+        },
+        {
+          "pattern_en": "overdraft fee",
+          "explanation_ru": "комиссия за овердрафт"
+        },
+        {
+          "pattern_en": "overdraft limit",
+          "explanation_ru": "лимит овердрафта"
+        }
+      ],
+      "forms": [
+        {
+          "form": "overdrafts",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "loan",
+          "word_id": "loan",
+          "difference_ru": "Отдельный заём, overdraft связан с отрицательным балансом счёта."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "negative-bank-balance-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "My bank account went into {{blank}} yesterday.",
+          "hint_ru": "Ушёл в минус, овердрафт.",
+          "answers": [
+            "overdraft"
+          ],
+          "explanation_ru": "Go into overdraft — выйти за пределы остатка."
+        },
+        {
+          "id": "negative-bank-balance-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The bank has set an {{blank}} limit of $200.",
+          "hint_ru": "Лимит овердрафта.",
+          "answers": [
+            "overdraft"
+          ],
+          "explanation_ru": "Overdraft limit ограничивает расход сверх остатка."
+        },
+        {
+          "id": "negative-bank-balance-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси, берёт ли банк комиссию за овердрафт.",
+          "target_forms": [
+            "overdraft fee",
+            "overdraft"
+          ],
+          "sample_answers": [
+            "Does the bank charge an overdraft fee?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Overdraft fee — комиссия за использование овердрафта."
         }
       ]
     }
   ],
   "register": "financial",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

@@ -11,12 +11,109 @@
       "examples": [
         {
           "en": "That's pure hypocrisy.",
-          "ru": "Это чистой воды лицемерие."
+          "ru": "Это чистой воды лицемерие.",
+          "id": "inconsistent-principles-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "I can't stand that kind of hypocrisy.",
+          "ru": "Не выношу такого лицемерия.",
+          "id": "inconsistent-principles-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The article points out the hypocrisy in his argument.",
+          "ru": "В статье указывают на лицемерие в его аргументации.",
+          "id": "inconsistent-principles-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "inconsistent-principles",
+      "part_of_speech": "noun",
+      "definition_en": "Behaviour that contradicts the values or standards a person claims to hold.",
+      "usage_ru": "Критика несоответствия заявленных принципов и поступков. Обычно неисчисляемое.",
+      "patterns": [
+        {
+          "pattern_en": "accuse someone of hypocrisy",
+          "explanation_ru": "обвинить в лицемерии"
+        },
+        {
+          "pattern_en": "expose hypocrisy",
+          "explanation_ru": "разоблачить лицемерие"
+        }
+      ],
+      "forms": [
+        {
+          "form": "hypocrite",
+          "note_ru": "лицемер"
+        },
+        {
+          "form": "hypocritical",
+          "note_ru": "лицемерный"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "lie",
+          "word_id": null,
+          "difference_ru": "Ложь может быть отдельным высказыванием, hypocrisy — несоответствие принципов поведению."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "inconsistent-principles-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "He condemns others for doing the same thing he does. That's {{blank}}.",
+          "hint_ru": "Лицемерие.",
+          "answers": [
+            "hypocrisy"
+          ],
+          "explanation_ru": "Речь о несоответствии своих поступков своим требованиям."
+        },
+        {
+          "id": "inconsistent-principles-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "They accused the leader of {{blank}}.",
+          "hint_ru": "Обвинили в лицемерии.",
+          "answers": [
+            "hypocrisy"
+          ],
+          "explanation_ru": "Accuse someone of + существительное."
+        },
+        {
+          "id": "inconsistent-principles-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, почему считаешь лицемерием требовать от других то, чего сам не соблюдаешь.",
+          "target_forms": [
+            "hypocrisy"
+          ],
+          "sample_answers": [
+            "It's hypocrisy to demand something from others that you don't do yourself."
+          ],
+          "grading": "open",
+          "explanation_ru": "Hypocrisy — несоответствие принципов поведению."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

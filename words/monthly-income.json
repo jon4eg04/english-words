@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "My monthly income varies.",
-          "ru": "Мой ежемесячный доход меняется."
+          "ru": "Мой ежемесячный доход меняется.",
+          "id": "income-per-month-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "My monthly income went up this year.",
+          "ru": "В этом году мой ежемесячный доход вырос.",
+          "id": "income-per-month-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The form asks for your net monthly income.",
+          "ru": "В форме спрашивают доход за месяц после вычетов.",
+          "id": "income-per-month-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "income-per-month",
+      "part_of_speech": "noun phrase",
+      "definition_en": "The money a person or organization receives in one month.",
+      "usage_ru": "Общий доход за месяц, не обязательно зарплата. Gross/net уточняют, учитываются ли удержания.",
+      "patterns": [
+        {
+          "pattern_en": "gross monthly income",
+          "explanation_ru": "месячный доход до вычетов"
+        },
+        {
+          "pattern_en": "net monthly income",
+          "explanation_ru": "месячный доход после вычетов"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "income",
+          "word_id": "income",
+          "difference_ru": "Общее понятие дохода, monthly уточняет период."
+        },
+        {
+          "word": "hourly rate",
+          "word_id": "hourly-rate",
+          "difference_ru": "Ставка за час, не доход за месяц."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "income-per-month-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "What's your average {{blank}} after taxes?",
+          "hint_ru": "Средний ежемесячный доход.",
+          "answers": [
+            "monthly income"
+          ],
+          "explanation_ru": "Monthly указывает период, after taxes — после налогов."
+        },
+        {
+          "id": "income-per-month-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Rent takes up half of her {{blank}}.",
+          "hint_ru": "Половину месячного дохода.",
+          "answers": [
+            "monthly income"
+          ],
+          "explanation_ru": "Take up half of — составлять половину."
+        },
+        {
+          "id": "income-per-month-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Спроси, какой средний доход за месяц после налогов.",
+          "target_forms": [
+            "monthly income"
+          ],
+          "sample_answers": [
+            "What's your average monthly income after taxes?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Monthly income не ограничен зарплатой."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

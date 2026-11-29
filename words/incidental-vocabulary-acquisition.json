@@ -11,12 +11,96 @@
       "examples": [
         {
           "en": "Watching videos can support incidental vocabulary acquisition.",
-          "ru": "Просмотр видео может способствовать попутному усвоению лексики."
+          "ru": "Просмотр видео может способствовать попутному усвоению лексики.",
+          "id": "unplanned-word-learning-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "language-learning"
+          ]
+        },
+        {
+          "en": "Reading for pleasure can lead to incidental vocabulary acquisition.",
+          "ru": "Чтение для удовольствия может приводить к попутному усвоению слов.",
+          "id": "unplanned-word-learning-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "language-learning"
+          ]
+        },
+        {
+          "en": "The study compares intentional and incidental vocabulary acquisition.",
+          "ru": "Исследование сравнивает целенаправленное и попутное усвоение лексики.",
+          "id": "unplanned-word-learning-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "language-learning"
+          ]
+        }
+      ],
+      "id": "unplanned-word-learning",
+      "part_of_speech": "noun phrase",
+      "definition_en": "Learning new words while doing something else, without deliberately studying those words.",
+      "usage_ru": "Термин методики обучения языку: слова усваиваются попутно при чтении, просмотре или общении. Не означает, что весь процесс всегда бессознателен.",
+      "patterns": [
+        {
+          "pattern_en": "incidental vocabulary acquisition through reading",
+          "explanation_ru": "попутное усвоение слов через чтение"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "cross-situational word learning",
+          "word_id": "cross-situational-word-learning",
+          "difference_ru": "Сопоставление ситуаций как механизм, incidental — отсутствие специальной цели учить эти слова."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "unplanned-word-learning-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Learners picked up words while reading for pleasure, an example of {{blank}}.",
+          "hint_ru": "Попутное усвоение лексики, термин.",
+          "answers": [
+            "incidental vocabulary acquisition"
+          ],
+          "explanation_ru": "Ученик не ставил отдельную цель выучить слова."
+        },
+        {
+          "id": "unplanned-word-learning-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The researcher measured {{blank}} during entertainment rather than explicit study.",
+          "hint_ru": "Попутное усвоение лексики.",
+          "answers": [
+            "incidental vocabulary acquisition"
+          ],
+          "explanation_ru": "Контекст противопоставляет попутное и намеренное изучение."
+        },
+        {
+          "id": "unplanned-word-learning-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Назови по-английски процесс усвоения новых слов во время чтения ради сюжета.",
+          "target_forms": [
+            "incidental vocabulary acquisition"
+          ],
+          "sample_answers": [
+            "That's incidental vocabulary acquisition."
+          ],
+          "grading": "open",
+          "explanation_ru": "Важна основная цель — чтение, а не запоминание слов."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

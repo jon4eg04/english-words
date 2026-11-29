@@ -12,12 +12,109 @@
       "examples": [
         {
           "en": "He struggles to maintain employment.",
-          "ru": "Ему трудно удержаться на работе."
+          "ru": "Ему трудно удержаться на работе.",
+          "id": "stay-employed-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "The programme helps people maintain employment.",
+          "ru": "Программа помогает людям сохранять работу.",
+          "id": "stay-employed-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "She maintained employment throughout the treatment.",
+          "ru": "Она сохраняла трудоустройство в течение лечения.",
+          "id": "stay-employed-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "work"
+          ]
+        }
+      ],
+      "id": "stay-employed",
+      "part_of_speech": "verb phrase",
+      "definition_en": "To remain employed over a period of time.",
+      "usage_ru": "Формальное выражение, часто в социальных или медицинских отчётах. Не означает найти работу.",
+      "patterns": [
+        {
+          "pattern_en": "maintain employment",
+          "explanation_ru": "сохранять трудоустройство"
+        },
+        {
+          "pattern_en": "struggle to maintain employment",
+          "explanation_ru": "с трудом удерживаться на работе"
+        }
+      ],
+      "forms": [
+        {
+          "form": "maintained employment",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "maintaining employment",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "find employment",
+          "word_id": null,
+          "difference_ru": "Найти работу, maintain — сохранять её."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "stay-employed-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "His health problems made it difficult to {{blank}}.",
+          "hint_ru": "Сохранять трудоустройство.",
+          "answers": [
+            "maintain employment"
+          ],
+          "explanation_ru": "Difficult to + начальная форма."
+        },
+        {
+          "id": "stay-employed-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The support programme focuses on helping participants {{blank}} after finding jobs.",
+          "hint_ru": "Оставаться трудоустроенными.",
+          "answers": [
+            "maintain employment"
+          ],
+          "explanation_ru": "После help можно использовать начальную форму."
+        },
+        {
+          "id": "stay-employed-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни в формальном отчёте, что участнику трудно сохранять работу из-за проблем со здоровьем.",
+          "target_forms": [
+            "maintain employment"
+          ],
+          "sample_answers": [
+            "Health problems make it difficult for him to maintain employment."
+          ],
+          "grading": "open",
+          "explanation_ru": "Формальное обозначение устойчивого трудоустройства."
         }
       ]
     }
   ],
   "register": "formal",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

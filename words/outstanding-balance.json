@@ -11,12 +11,100 @@
       "examples": [
         {
           "en": "Pay the outstanding balance.",
-          "ru": "Погаси остаток задолженности."
+          "ru": "Погаси остаток задолженности.",
+          "id": "amount-still-owed-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The outstanding balance on the loan is $500.",
+          "ru": "Непогашенный остаток кредита — 500 долларов.",
+          "id": "amount-still-owed-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "I paid the outstanding balance before the due date.",
+          "ru": "Я погасил остаток задолженности до срока оплаты.",
+          "id": "amount-still-owed-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "amount-still-owed",
+      "part_of_speech": "noun phrase",
+      "definition_en": "The amount of money that has not yet been paid.",
+      "usage_ru": "Оставшаяся непогашенная сумма по кредиту или счёту; outstanding здесь «непогашенный», а не «выдающийся».",
+      "patterns": [
+        {
+          "pattern_en": "pay the outstanding balance",
+          "explanation_ru": "погасить остаток"
+        },
+        {
+          "pattern_en": "check the outstanding balance",
+          "explanation_ru": "проверить задолженность"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "debt",
+          "word_id": "debt",
+          "difference_ru": "Долг вообще, outstanding balance — конкретный оставшийся остаток."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "amount-still-owed-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Your {{blank}} is due on Friday.",
+          "hint_ru": "Непогашенный остаток задолженности.",
+          "answers": [
+            "outstanding balance"
+          ],
+          "explanation_ru": "Outstanding описывает ещё не выплаченную сумму."
+        },
+        {
+          "id": "amount-still-owed-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The statement shows an {{blank}} of $75.",
+          "hint_ru": "Остаток к оплате.",
+          "answers": [
+            "outstanding balance"
+          ],
+          "explanation_ru": "Balance of + сумма указывает размер остатка."
+        },
+        {
+          "id": "amount-still-owed-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Спроси, сколько осталось выплатить по кредиту.",
+          "target_forms": [
+            "outstanding balance"
+          ],
+          "sample_answers": [
+            "What's the outstanding balance on my loan?"
+          ],
+          "grading": "open",
+          "explanation_ru": "On my loan уточняет обязательство."
         }
       ]
     }
   ],
   "register": "financial",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

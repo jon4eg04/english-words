@@ -12,12 +12,110 @@
       "examples": [
         {
           "en": "He injured a limb.",
-          "ru": "Он повредил конечность."
+          "ru": "Он повредил конечность.",
+          "id": "body-or-tree-extension-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The doctor checked all four limbs.",
+          "ru": "Врач проверил все четыре конечности.",
+          "id": "body-or-tree-extension-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "A large tree limb fell during the storm.",
+          "ru": "Во время бури упала крупная ветка дерева.",
+          "id": "body-or-tree-extension-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "body-or-tree-extension",
+      "part_of_speech": "noun",
+      "definition_en": "An arm or leg of a person or animal, or a large branch of a tree.",
+      "usage_ru": "О конечностях в медицинском или описательном контексте; tree limb — крупная ветка.",
+      "patterns": [
+        {
+          "pattern_en": "an injured limb",
+          "explanation_ru": "повреждённая конечность"
+        },
+        {
+          "pattern_en": "upper limbs",
+          "explanation_ru": "верхние конечности"
+        },
+        {
+          "pattern_en": "tree limb",
+          "explanation_ru": "крупная ветка"
+        }
+      ],
+      "forms": [
+        {
+          "form": "limbs",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "branch",
+          "word_id": null,
+          "difference_ru": "Ветка, limb о дереве обычно крупная ветвь; о теле — конечность."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "body-or-tree-extension-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The injury affected his lower {{blank}}.",
+          "hint_ru": "Нижние конечности, мн. число.",
+          "answers": [
+            "limbs"
+          ],
+          "explanation_ru": "Lower limbs — ноги в анатомическом контексте."
+        },
+        {
+          "id": "body-or-tree-extension-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "A heavy tree {{blank}} blocked the path.",
+          "hint_ru": "Крупная ветвь дерева.",
+          "answers": [
+            "limb"
+          ],
+          "explanation_ru": "Tree limb — большая ветка."
+        },
+        {
+          "id": "body-or-tree-extension-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Сообщи, что врач проверил, нет ли травм конечностей.",
+          "target_forms": [
+            "limbs",
+            "limb"
+          ],
+          "sample_answers": [
+            "The doctor checked his limbs for injuries."
+          ],
+          "grading": "open",
+          "explanation_ru": "Limbs — руки и ноги."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

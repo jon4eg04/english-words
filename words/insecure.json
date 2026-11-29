@@ -12,12 +12,109 @@
       "examples": [
         {
           "en": "She's insecure about her looks.",
-          "ru": "Она комплексует из-за внешности."
+          "ru": "Она комплексует из-за внешности.",
+          "id": "lacking-confidence-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "He feels insecure about his accent.",
+          "ru": "Он стесняется своего акцента и не уверен в себе.",
+          "id": "lacking-confidence-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "She became insecure after the breakup.",
+          "ru": "После расставания она стала менее уверена в себе.",
+          "id": "lacking-confidence-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "lacking-confidence",
+      "part_of_speech": "adjective",
+      "definition_en": "Not confident about oneself, one's abilities or one's relationships.",
+      "usage_ru": "В личностном контексте insecure about something — неуверенный в чём-либо. В технике insecure может означать небезопасный, это другой контекст.",
+      "patterns": [
+        {
+          "pattern_en": "feel insecure",
+          "explanation_ru": "чувствовать неуверенность"
+        },
+        {
+          "pattern_en": "insecure about something",
+          "explanation_ru": "неуверенный в чём-либо"
+        }
+      ],
+      "forms": [
+        {
+          "form": "insecurity",
+          "note_ru": "неуверенность"
+        },
+        {
+          "form": "more insecure",
+          "note_ru": "более неуверенный"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "shy",
+          "word_id": null,
+          "difference_ru": "Стеснительный, insecure — испытывающий сомнения в себе."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "lacking-confidence-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "I'm sometimes {{blank}} about speaking English.",
+          "hint_ru": "Не уверен в себе при разговоре на английском.",
+          "answers": [
+            "insecure"
+          ],
+          "explanation_ru": "Insecure about + предмет неуверенности."
+        },
+        {
+          "id": "lacking-confidence-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "His criticism made her feel {{blank}}.",
+          "hint_ru": "Неуверенной в себе.",
+          "answers": [
+            "insecure"
+          ],
+          "explanation_ru": "Feel + прилагательное."
+        },
+        {
+          "id": "lacking-confidence-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что иногда не уверен в себе из-за своего английского произношения.",
+          "target_forms": [
+            "insecure"
+          ],
+          "sample_answers": [
+            "I feel insecure about my English pronunciation sometimes."
+          ],
+          "grading": "open",
+          "explanation_ru": "About вводит причину неуверенности."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

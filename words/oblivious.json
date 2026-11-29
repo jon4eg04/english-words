@@ -13,12 +13,106 @@
       "examples": [
         {
           "en": "He was oblivious to the danger.",
-          "ru": "Он не замечал опасности."
+          "ru": "Он не замечал опасности.",
+          "id": "unaware-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "She was oblivious to the noise around her.",
+          "ru": "Она совершенно не замечала шум вокруг.",
+          "id": "unaware-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "He seemed completely oblivious to my feelings.",
+          "ru": "Казалось, он совсем не замечал моих чувств.",
+          "id": "unaware-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "unaware",
+      "part_of_speech": "adjective",
+      "definition_en": "Not aware of something happening or existing.",
+      "usage_ru": "О человеке, который не замечает очевидное окружающим. Обычно oblivious to + объект.",
+      "patterns": [
+        {
+          "pattern_en": "oblivious to something",
+          "explanation_ru": "не замечать чего-либо"
+        },
+        {
+          "pattern_en": "completely oblivious",
+          "explanation_ru": "совершенно не осознающий"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "unaware",
+          "word_id": null,
+          "difference_ru": "Нейтрально не знать, oblivious часто подчёркивает невнимательность."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "She was oblivious about the danger.",
+          "correct_en": "She was oblivious to the danger.",
+          "explanation_ru": "Для объекта незамеченного обычно oblivious to."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "unaware-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The driver was {{blank}} to the danger ahead.",
+          "hint_ru": "Не замечал опасности.",
+          "answers": [
+            "oblivious"
+          ],
+          "explanation_ru": "Oblivious to — не осознающий."
+        },
+        {
+          "id": "unaware-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She walked past me, completely {{blank}} to my presence.",
+          "hint_ru": "Совершенно не замечая моего присутствия.",
+          "answers": [
+            "oblivious"
+          ],
+          "explanation_ru": "Completely усиливает прилагательное."
+        },
+        {
+          "id": "unaware-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Опиши, что друг не замечал, что ты уже пришёл.",
+          "target_forms": [
+            "oblivious"
+          ],
+          "sample_answers": [
+            "He was oblivious to the fact that I had arrived."
+          ],
+          "grading": "open",
+          "explanation_ru": "Oblivious to the fact that вводит факт."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }
