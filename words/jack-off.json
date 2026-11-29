@@ -84,12 +84,11 @@
           "type": "cloze",
           "level": "B2",
           "prompt_en": "In American slang, {{blank}} can mean to masturbate.",
-          "hint_ru": "Грубое выражение из двух слов, начинающееся на j.",
+          "hint_ru": "Грубый американский оборот из двух слов, первый глагол начинается на ja-.",
           "answers": [
-            "jack off",
-            "jerk off"
+            "jack off"
           ],
-          "explanation_ru": "Оба выражения — американские вульгаризмы."
+          "explanation_ru": "Jack off — грубый американский фразовый глагол; jerk off — отдельный синоним."
         },
         {
           "id": "vulgar-masturbation-cloze-2",

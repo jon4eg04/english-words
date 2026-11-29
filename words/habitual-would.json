@@ -76,7 +76,7 @@
           "type": "cloze",
           "level": "B2",
           "prompt_en": "When we lived by the sea, we {{blank}} swim every morning.",
-          "hint_ru": "Бывало, плавали; habitual would.",
+          "hint_ru": "Регулярно плавали в прошлом; нужен модальный глагол, не used to.",
           "answers": [
             "would"
           ],
@@ -87,7 +87,7 @@
           "type": "cloze",
           "level": "B2",
           "prompt_en": "As a child, she {{blank}} stories before bed every night.",
-          "hint_ru": "Бывало, рассказывала истории (habitual would).",
+          "hint_ru": "Бывало, рассказывала истории; используй модальный глагол и tell.",
           "answers": [
             "would tell"
           ],

@@ -66,9 +66,9 @@
       ],
       "common_mistakes": [
         {
-          "wrong_en": "She was oblivious about the danger.",
-          "correct_en": "She was oblivious to the danger.",
-          "explanation_ru": "Для объекта незамеченного обычно oblivious to."
+          "wrong_en": "He was oblivious the danger.",
+          "correct_en": "He was oblivious to the danger.",
+          "explanation_ru": "Перед объектом, который человек не замечает, нужен предлог to."
         }
       ],
       "exercises": [

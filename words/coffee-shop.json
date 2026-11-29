@@ -43,7 +43,7 @@
       "id": "cafe",
       "part_of_speech": "noun phrase",
       "definition_en": "A place where people buy and drink coffee, often with snacks.",
-      "usage_ru": "Обычная кофейня. В Нидерландах coffeeshop может иметь специальное значение.",
+      "usage_ru": "Обычная кофейня. В Нидерландах coffee shop и coffeeshop могут обозначать также заведение по продаже каннабиса; смысл определяется контекстом.",
       "patterns": [
         {
           "pattern_en": "at a coffee shop",
@@ -64,7 +64,7 @@
         {
           "word": "coffeeshop",
           "word_id": "coffeeshop",
-          "difference_ru": "В нидерландском контексте слитное написание обычно обозначает место продажи каннабиса."
+          "difference_ru": "В нидерландском контексте coffeeshop часто обозначает заведение по продаже каннабиса. В этом смысле встречается и раздельное написание."
         }
       ],
       "common_mistakes": [],
