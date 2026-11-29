@@ -11,12 +11,131 @@
       "examples": [
         {
           "en": "I can't afford it.",
-          "ru": "Я не могу себе этого позволить."
+          "ru": "Я не могу себе этого позволить.",
+          "id": "have-enough-resources-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "We can finally afford a bigger apartment.",
+          "ru": "Теперь мы наконец можем позволить себе квартиру побольше.",
+          "id": "have-enough-resources-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "I can't afford to lose another day.",
+          "ru": "Я не могу позволить себе потерять ещё один день.",
+          "id": "have-enough-resources-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "have-enough-resources",
+      "part_of_speech": "verb",
+      "definition_en": "To have enough money, time or other resources for something.",
+      "usage_ru": "Часто с can или can't: afford + существительное или afford to + глагол.",
+      "patterns": [
+        {
+          "pattern_en": "can afford something",
+          "explanation_ru": "мочь позволить себе вещь"
+        },
+        {
+          "pattern_en": "can't afford to do something",
+          "explanation_ru": "не иметь возможности сделать что-то"
+        }
+      ],
+      "forms": [
+        {
+          "form": "affords",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "afforded",
+          "note_ru": "прошедшее"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "save up",
+          "word_id": null,
+          "difference_ru": "Копить деньги, а не иметь возможность оплатить."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I can't afford buying it.",
+          "correct_en": "I can't afford to buy it.",
+          "explanation_ru": "После afford при указании действия употребляется to-инфинитив."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "have-enough-resources-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Can you {{blank}} a new car on that salary?",
+          "hint_ru": "Позволить себе финансово.",
+          "answers": [
+            "afford"
+          ],
+          "explanation_ru": "После can используется инфинитив без to."
+        },
+        {
+          "id": "have-enough-resources-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "They couldn't {{blank}} to wait any longer.",
+          "hint_ru": "Позволить себе ждать.",
+          "answers": [
+            "afford"
+          ],
+          "explanation_ru": "Afford to + глагол выражает наличие возможности."
+        },
+        {
+          "id": "have-enough-resources-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Объясни другу, что пока не можешь позволить себе отпуск.",
+          "target_forms": [
+            "can't afford",
+            "cannot afford"
+          ],
+          "sample_answers": [
+            "I can't afford a vacation right now."
+          ],
+          "grading": "open",
+          "explanation_ru": "После can't afford можно поставить существительное."
+        },
+        {
+          "id": "have-enough-resources-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: Let's book the expensive hotel.",
+          "prompt_ru": "Скажи, что не можешь его себе позволить.",
+          "target_forms": [
+            "can't afford"
+          ],
+          "sample_answers": [
+            "I can't afford that hotel."
+          ],
+          "grading": "open",
+          "explanation_ru": "Так объясняют финансовое ограничение."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

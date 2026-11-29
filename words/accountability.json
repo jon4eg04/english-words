@@ -12,12 +12,111 @@
       "examples": [
         {
           "en": "Take accountability for your actions.",
-          "ru": "Возьми ответственность за свои поступки."
+          "ru": "Возьми ответственность за свои поступки.",
+          "id": "answerability-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "We need more accountability from our leaders.",
+          "ru": "Нам нужна большая подотчётность руководителей.",
+          "id": "answerability-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "work"
+          ]
+        },
+        {
+          "en": "The manager demanded accountability for the missed deadline.",
+          "ru": "Руководитель потребовал ответственности за сорванный срок.",
+          "id": "answerability-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "work"
+          ]
+        }
+      ],
+      "id": "answerability",
+      "part_of_speech": "noun",
+      "definition_en": "The obligation to answer for one's actions or results.",
+      "usage_ru": "Особенно в работе и отношениях: не просто обязанности, а ответственность за последствия. Обычно неисчисляемое.",
+      "patterns": [
+        {
+          "pattern_en": "take accountability for",
+          "explanation_ru": "признать ответственность за"
+        },
+        {
+          "pattern_en": "hold someone accountable",
+          "explanation_ru": "привлекать к ответственности"
+        }
+      ],
+      "forms": [
+        {
+          "form": "accountable",
+          "note_ru": "несущий ответственность"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "responsibility",
+          "word_id": null,
+          "difference_ru": "Responsibility может означать обязанность, accountability — необходимость отвечать за результат."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "She took an accountability for the mistake.",
+          "correct_en": "She took accountability for the mistake.",
+          "explanation_ru": "Артикль an не нужен."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "answerability-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The team needs more {{blank}} for its decisions.",
+          "hint_ru": "Подотчётность.",
+          "answers": [
+            "accountability"
+          ],
+          "explanation_ru": "More accountability — больше ответственности за последствия."
+        },
+        {
+          "id": "answerability-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "There was no {{blank}} for how the money was spent.",
+          "hint_ru": "Подотчётность за расходование денег.",
+          "answers": [
+            "accountability"
+          ],
+          "explanation_ru": "Accountability for something уточняет предмет ответственности."
+        },
+        {
+          "id": "answerability-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни коллеге, что команда должна отвечать за свои решения.",
+          "target_forms": [
+            "accountability"
+          ],
+          "sample_answers": [
+            "We need accountability for our decisions."
+          ],
+          "grading": "open",
+          "explanation_ru": "Здесь речь об ответственности за результат."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

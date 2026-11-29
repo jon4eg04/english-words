@@ -13,12 +13,138 @@
       "examples": [
         {
           "en": "That's a broad statement.",
-          "ru": "Это слишком общее утверждение."
+          "ru": "Это слишком общее утверждение.",
+          "id": "wide-or-general-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The course gives a broad overview of history.",
+          "ru": "Курс даёт общий обзор истории.",
+          "id": "wide-or-general-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "He has broad shoulders.",
+          "ru": "У него широкие плечи.",
+          "id": "wide-or-general-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "wide-or-general",
+      "part_of_speech": "adjective",
+      "definition_en": "Covering many things or having a large width or scope.",
+      "usage_ru": "Широкий охват не обязательно означает отсутствие ясности; broad shoulders — физическая ширина.",
+      "patterns": [
+        {
+          "pattern_en": "a broad overview",
+          "explanation_ru": "общий обзор"
+        },
+        {
+          "pattern_en": "a broad range",
+          "explanation_ru": "широкий спектр"
+        },
+        {
+          "pattern_en": "broad shoulders",
+          "explanation_ru": "широкие плечи"
+        }
+      ],
+      "forms": [
+        {
+          "form": "broader",
+          "note_ru": "шире"
+        },
+        {
+          "form": "broadest",
+          "note_ru": "самый широкий"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "vague",
+          "word_id": "vague",
+          "difference_ru": "Расплывчатый, broad — широкий по охвату."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "wide-or-general-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "We need a {{blank}} discussion, not just one detail.",
+          "hint_ru": "Широкое по охвату обсуждение.",
+          "answers": [
+            "broad"
+          ],
+          "explanation_ru": "Broad описывает охват нескольких вопросов."
+        },
+        {
+          "id": "wide-or-general-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The shop offers a {{blank}} range of products.",
+          "hint_ru": "Широкий ассортимент.",
+          "answers": [
+            "broad"
+          ],
+          "explanation_ru": "Broad range — устойчивое сочетание."
+        },
+        {
+          "id": "wide-or-general-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Попроси дать общий обзор темы, не углубляясь в детали.",
+          "target_forms": [
+            "broad overview",
+            "broad"
+          ],
+          "sample_answers": [
+            "Could you give me a broad overview of the topic?"
+          ],
+          "grading": "open",
+          "explanation_ru": "Broad overview — обзор с широким охватом."
+        },
+        {
+          "id": "wide-or-general-usage-choice",
+          "type": "usage_choice",
+          "level": "B1",
+          "prompt_ru": "Какое выражение означает общий, но не обязательно расплывчатый обзор?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a broad overview",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "a vague answer",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "a narrow focus",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "Broad описывает широту охвата, vague — нехватку ясности."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

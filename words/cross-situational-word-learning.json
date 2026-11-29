@@ -11,12 +11,96 @@
       "examples": [
         {
           "en": "Repeated exposure supports cross-situational word learning.",
-          "ru": "Повторные встречи со словом помогают усвоить его значение по разным ситуациям."
+          "ru": "Повторные встречи со словом помогают усвоить его значение по разным ситуациям.",
+          "id": "learning-across-contexts-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "language-learning"
+          ]
+        },
+        {
+          "en": "The experiment tested cross-situational word learning in children.",
+          "ru": "Эксперимент проверял усвоение слов по разным ситуациям у детей.",
+          "id": "learning-across-contexts-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "language-learning"
+          ]
+        },
+        {
+          "en": "Cross-situational word learning can help learners identify an unfamiliar object.",
+          "ru": "Сопоставление ситуаций может помочь определить незнакомый предмет.",
+          "id": "learning-across-contexts-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "language-learning"
+          ]
+        }
+      ],
+      "id": "learning-across-contexts",
+      "part_of_speech": "noun phrase",
+      "definition_en": "Learning a word's meaning by comparing situations in which it appears.",
+      "usage_ru": "Термин психолингвистики: ученик сопоставляет повторяющиеся контексты и постепенно сужает возможные значения.",
+      "patterns": [
+        {
+          "pattern_en": "cross-situational word learning task",
+          "explanation_ru": "задание на усвоение слов по нескольким ситуациям"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "incidental vocabulary acquisition",
+          "word_id": "incidental-vocabulary-acquisition",
+          "difference_ru": "Incidental описывает отсутствие намерения учить, cross-situational — способ вывести значение."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "learning-across-contexts-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Researchers compared several contexts to study {{blank}}.",
+          "hint_ru": "Усвоение значений слов по нескольким ситуациям.",
+          "answers": [
+            "cross-situational word learning"
+          ],
+          "explanation_ru": "Термин указывает на сравнение контекстов."
+        },
+        {
+          "id": "learning-across-contexts-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "In {{blank}}, a learner uses repeated encounters to infer what a word means.",
+          "hint_ru": "Выведение значения слова через несколько ситуаций.",
+          "answers": [
+            "cross-situational word learning"
+          ],
+          "explanation_ru": "Repeated encounters дают информацию о вероятном значении."
+        },
+        {
+          "id": "learning-across-contexts-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Назови механизм, когда ребёнок выводит значение слова из нескольких ситуаций.",
+          "target_forms": [
+            "cross-situational word learning"
+          ],
+          "sample_answers": [
+            "This is an example of cross-situational word learning."
+          ],
+          "grading": "open",
+          "explanation_ru": "Здесь важен механизм сравнения контекстов."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

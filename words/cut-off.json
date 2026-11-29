@@ -13,12 +13,119 @@
       "examples": [
         {
           "en": "I had a hard time cutting it off.",
-          "ru": "Мне было трудно с этим покончить."
+          "ru": "Мне было трудно с этим покончить.",
+          "id": "interrupt-or-disconnect-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The storm cut off the electricity.",
+          "ru": "Буря оставила нас без электричества.",
+          "id": "interrupt-or-disconnect-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "Sorry, I didn't mean to cut you off.",
+          "ru": "Извини, я не хотел тебя перебивать.",
+          "id": "interrupt-or-disconnect-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "interrupt-or-disconnect",
+      "part_of_speech": "phrasal verb",
+      "definition_en": "To stop a connection, supply, conversation or access suddenly or completely.",
+      "usage_ru": "Cut someone off — перебить или прекратить общение; cut off supply — перекрыть подачу. Местоимение стоит между cut и off.",
+      "patterns": [
+        {
+          "pattern_en": "cut someone off",
+          "explanation_ru": "перебить или прекратить связь"
+        },
+        {
+          "pattern_en": "cut off the power",
+          "explanation_ru": "отключить электричество"
+        }
+      ],
+      "forms": [
+        {
+          "form": "cut off",
+          "note_ru": "прошедшее время также cut off"
+        },
+        {
+          "form": "cuts off",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "cutting off",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "turn off",
+          "word_id": null,
+          "difference_ru": "Выключить устройство, cut off — прервать связь или подачу."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "He cut off me while I was speaking.",
+          "correct_en": "He cut me off while I was speaking.",
+          "explanation_ru": "Местоимение между глаголом и частицей."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "interrupt-or-disconnect-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Please don't {{blank}} while I'm talking.",
+          "hint_ru": "Не перебивай меня.",
+          "answers": [
+            "cut me off"
+          ],
+          "explanation_ru": "Местоимение me стоит между cut и off."
+        },
+        {
+          "id": "interrupt-or-disconnect-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The flood {{blank}} the village from the main road.",
+          "hint_ru": "Отрезал деревню от дороги, прошедшее время.",
+          "answers": [
+            "cut off"
+          ],
+          "explanation_ru": "Cut имеет одинаковую форму инфинитива и прошедшего."
+        },
+        {
+          "id": "interrupt-or-disconnect-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Вежливо попроси собеседника не перебивать тебя.",
+          "target_forms": [
+            "cut me off"
+          ],
+          "sample_answers": [
+            "Please don't cut me off."
+          ],
+          "grading": "open",
+          "explanation_ru": "В разговоре cut someone off значит перебить."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

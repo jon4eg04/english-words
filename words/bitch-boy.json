@@ -12,12 +12,100 @@
       "examples": [
         {
           "en": "He's the boss's bitch boy.",
-          "ru": "Он у начальника на побегушках."
+          "ru": "Он у начальника на побегушках.",
+          "id": "subservient-insult-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The villain called his assistant a bitch boy.",
+          "ru": "Злодей унизительно назвал своего помощника мальчиком на побегушках.",
+          "id": "subservient-insult-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "He was offended by the insult bitch boy.",
+          "ru": "Его задело это грубое оскорбление.",
+          "id": "subservient-insult-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "subservient-insult",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A vulgar insult for a male portrayed as weak or submissive to someone else.",
+      "usage_ru": "Грубое и унизительное оскорбление; может означать зависимого подчинённого или презрительно характеризовать мужчину.",
+      "patterns": [
+        {
+          "pattern_en": "call someone a bitch boy",
+          "explanation_ru": "оскорбительно назвать кого-то"
+        },
+        {
+          "pattern_en": "someone's bitch boy",
+          "explanation_ru": "чей-то униженный подчинённый"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "errand boy",
+          "word_id": null,
+          "difference_ru": "Мальчик на побегушках, менее грубо."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "subservient-insult-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The character insulted him by calling him a {{blank}}.",
+          "hint_ru": "Грубое оскорбление зависимого подчинённого.",
+          "answers": [
+            "bitch boy"
+          ],
+          "explanation_ru": "Call someone a + оскорбление."
+        },
+        {
+          "id": "subservient-insult-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "He complained that they treated him like a {{blank}}.",
+          "hint_ru": "Как униженного мальчика на побегушках, вульгарно.",
+          "answers": [
+            "bitch boy"
+          ],
+          "explanation_ru": "Treat someone like a ... выражает унизительное отношение."
+        },
+        {
+          "id": "subservient-insult-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Передай, что персонаж грубо назвал помощника мальчиком на побегушках.",
+          "target_forms": [
+            "bitch boy"
+          ],
+          "sample_answers": [
+            "The character called his assistant a bitch boy."
+          ],
+          "grading": "open",
+          "explanation_ru": "Это цитирование оскорбления, не нейтральная характеристика."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

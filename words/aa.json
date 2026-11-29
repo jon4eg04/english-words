@@ -11,12 +11,100 @@
       "examples": [
         {
           "en": "I go to AA meetings.",
-          "ru": "Я хожу на встречи анонимных алкоголиков."
+          "ru": "Я хожу на встречи анонимных алкоголиков.",
+          "id": "alcoholics-anonymous-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "My uncle has been going to AA for a year.",
+          "ru": "Мой дядя уже год посещает Анонимных алкоголиков.",
+          "id": "alcoholics-anonymous-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "There's an AA meeting on Monday evenings.",
+          "ru": "По понедельникам вечером проходят встречи группы АА.",
+          "id": "alcoholics-anonymous-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "alcoholics-anonymous",
+      "part_of_speech": "abbreviation",
+      "definition_en": "A fellowship for people who want to stop drinking alcohol.",
+      "usage_ru": "AA — Alcoholics Anonymous, сообщество взаимопомощи. Обычно без артикля.",
+      "patterns": [
+        {
+          "pattern_en": "AA meeting",
+          "explanation_ru": "встреча группы"
+        },
+        {
+          "pattern_en": "go to AA",
+          "explanation_ru": "посещать группу"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "support group",
+          "word_id": null,
+          "difference_ru": "Общее название группы поддержки, AA — конкретное сообщество."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "alcoholics-anonymous-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "He wanted to stop drinking, so he joined {{blank}}.",
+          "hint_ru": "Анонимные алкоголики, сокращение.",
+          "answers": [
+            "AA"
+          ],
+          "explanation_ru": "AA пишется заглавными буквами."
+        },
+        {
+          "id": "alcoholics-anonymous-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "She found an {{blank}} meeting near her home.",
+          "hint_ru": "Анонимных алкоголиков, сокращение.",
+          "answers": [
+            "AA"
+          ],
+          "explanation_ru": "Перед meeting используется AA как уточнение."
+        },
+        {
+          "id": "alcoholics-anonymous-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Расскажи, что знакомый посещает группу Анонимных алкоголиков.",
+          "target_forms": [
+            "AA"
+          ],
+          "sample_answers": [
+            "He goes to AA meetings."
+          ],
+          "grading": "open",
+          "explanation_ru": "Go to AA meetings — обычная конструкция."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

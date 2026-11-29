@@ -12,12 +12,115 @@
       "examples": [
         {
           "en": "He's in debt.",
-          "ru": "Он в долгах."
+          "ru": "Он в долгах.",
+          "id": "money-owed-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "She paid off her credit card debt.",
+          "ru": "Она погасила долг по кредитной карте.",
+          "id": "money-owed-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "finance"
+          ]
+        },
+        {
+          "en": "The company has several large debts.",
+          "ru": "У компании несколько крупных долгов.",
+          "id": "money-owed-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "finance"
+          ]
+        }
+      ],
+      "id": "money-owed",
+      "part_of_speech": "noun",
+      "definition_en": "Money that a person or organization owes to someone else.",
+      "usage_ru": "In debt — иметь долги; pay off a debt — полностью погасить долг. Буква b не произносится.",
+      "patterns": [
+        {
+          "pattern_en": "be in debt",
+          "explanation_ru": "быть в долгах"
+        },
+        {
+          "pattern_en": "pay off debt",
+          "explanation_ru": "погасить задолженность"
+        },
+        {
+          "pattern_en": "get into debt",
+          "explanation_ru": "влезть в долги"
+        }
+      ],
+      "forms": [
+        {
+          "form": "debts",
+          "note_ru": "отдельные долги"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "loan",
+          "word_id": "loan",
+          "difference_ru": "Выданный заём, debt — обязательство вернуть деньги."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "He's in a debt.",
+          "correct_en": "He's in debt.",
+          "explanation_ru": "В устойчивом выражении in debt артикль не нужен."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "money-owed-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "He got into {{blank}} after losing his job.",
+          "hint_ru": "В долги.",
+          "answers": [
+            "debt"
+          ],
+          "explanation_ru": "Get into debt — устойчивое выражение."
+        },
+        {
+          "id": "money-owed-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "We hope to pay off all our {{blank}} this year.",
+          "hint_ru": "Все отдельные долги.",
+          "answers": [
+            "debts"
+          ],
+          "explanation_ru": "All our debts — множественное число."
+        },
+        {
+          "id": "money-owed-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Объясни, что не хочешь залезать в долги ради покупки телефона.",
+          "target_forms": [
+            "debt"
+          ],
+          "sample_answers": [
+            "I don't want to get into debt to buy a phone."
+          ],
+          "grading": "open",
+          "explanation_ru": "Get into debt выражает возникновение задолженности."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

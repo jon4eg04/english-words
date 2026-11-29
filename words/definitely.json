@@ -13,12 +13,125 @@
       "examples": [
         {
           "en": "Definitely not.",
-          "ru": "Точно нет."
+          "ru": "Точно нет.",
+          "id": "certainty-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "I'll definitely call you tomorrow.",
+          "ru": "Я точно позвоню тебе завтра.",
+          "id": "certainty-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "That was definitely a mistake.",
+          "ru": "Это определённо была ошибка.",
+          "id": "certainty-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "certainty",
+      "part_of_speech": "adverb",
+      "definition_en": "With certainty; without doubt.",
+      "usage_ru": "Усилитель уверенности, обычно перед смысловым глаголом или после be; также самостоятельный ответ.",
+      "patterns": [
+        {
+          "pattern_en": "definitely will",
+          "explanation_ru": "точно сделает"
+        },
+        {
+          "pattern_en": "definitely not",
+          "explanation_ru": "точно нет"
+        },
+        {
+          "pattern_en": "definitely worth it",
+          "explanation_ru": "однозначно стоит того"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "probably",
+          "word_id": null,
+          "difference_ru": "Вероятно, definitely — уверенно, без сомнения."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I will definately come.",
+          "correct_en": "I will definitely come.",
+          "explanation_ru": "Пишется -finite-, а не -finate-."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "certainty-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "Are you sure? Yes, {{blank}}.",
+          "hint_ru": "Определённо, точно.",
+          "answers": [
+            "definitely"
+          ],
+          "explanation_ru": "Самостоятельное подтверждение уверенности."
+        },
+        {
+          "id": "certainty-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "I'm {{blank}} going to watch that movie.",
+          "hint_ru": "Точно собираюсь.",
+          "answers": [
+            "definitely"
+          ],
+          "explanation_ru": "Наречие усиливает намерение."
+        },
+        {
+          "id": "certainty-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Уверенно скажи другу, что придёшь на встречу.",
+          "target_forms": [
+            "definitely"
+          ],
+          "sample_answers": [
+            "I'll definitely be there."
+          ],
+          "grading": "open",
+          "explanation_ru": "Definitely выражает высокую уверенность."
+        },
+        {
+          "id": "certainty-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: Will you join us on Saturday?",
+          "prompt_ru": "Ответь уверенно, что да.",
+          "target_forms": [
+            "definitely"
+          ],
+          "sample_answers": [
+            "Definitely! I'll be there."
+          ],
+          "grading": "open",
+          "explanation_ru": "Наречие может быть самостоятельным ответом."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

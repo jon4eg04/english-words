@@ -13,12 +13,137 @@
       "examples": [
         {
           "en": "I'm into jazz.",
-          "ru": "Я увлекаюсь джазом."
+          "ru": "Я увлекаюсь джазом.",
+          "id": "interest-or-attraction-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "She's really into hiking.",
+          "ru": "Она очень увлекается походами.",
+          "id": "interest-or-attraction-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "I think he's into you.",
+          "ru": "Мне кажется, ты ему нравишься.",
+          "id": "interest-or-attraction-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "interest-or-attraction",
+      "part_of_speech": "verb phrase",
+      "definition_en": "To be interested in, enthusiastic about or attracted to someone or something.",
+      "usage_ru": "Неформальное be into + существительное, местоимение или -ing; о человеке может означать романтический интерес.",
+      "patterns": [
+        {
+          "pattern_en": "be into something",
+          "explanation_ru": "увлекаться чем-либо"
+        },
+        {
+          "pattern_en": "be into someone",
+          "explanation_ru": "испытывать влечение"
+        }
+      ],
+      "forms": [
+        {
+          "form": "am into",
+          "note_ru": "я увлекаюсь"
+        },
+        {
+          "form": "is into",
+          "note_ru": "он/она увлекается"
+        },
+        {
+          "form": "was into",
+          "note_ru": "увлекался раньше"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "be interested in",
+          "word_id": null,
+          "difference_ru": "Более нейтральное выражение интереса."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "I'm into to play games.",
+          "correct_en": "I'm into playing games.",
+          "explanation_ru": "После into нужна форма -ing или существительное."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "interest-or-attraction-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "I'm not {{blank}} horror movies.",
+          "hint_ru": "Не увлекаюсь фильмами ужасов.",
+          "answers": [
+            "into"
+          ],
+          "explanation_ru": "Not be into — разговорно не любить."
+        },
+        {
+          "id": "interest-or-attraction-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "When we met, she {{blank}} photography.",
+          "hint_ru": "Увлекалась фотографией в прошлом.",
+          "answers": [
+            "was into"
+          ],
+          "explanation_ru": "Was согласуется с she и прошедшим временем."
+        },
+        {
+          "id": "interest-or-attraction-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Неформально скажи, что увлекаешься джазом и не очень любишь поп-музыку.",
+          "target_forms": [
+            "am into",
+            "I'm into",
+            "not into"
+          ],
+          "sample_answers": [
+            "I'm into jazz, but I'm not into pop."
+          ],
+          "grading": "open",
+          "explanation_ru": "Be into выражает музыкальные предпочтения."
+        },
+        {
+          "id": "interest-or-attraction-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: Do you like board games?",
+          "prompt_ru": "Ответь, что очень увлекаешься ими.",
+          "target_forms": [
+            "am into",
+            "I'm into"
+          ],
+          "sample_answers": [
+            "Yes, I'm really into them."
+          ],
+          "grading": "open",
+          "explanation_ru": "После into можно использовать местоимение."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }
