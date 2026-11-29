@@ -12,12 +12,137 @@
       "examples": [
         {
           "en": "I hate soggy fries.",
-          "ru": "Ненавижу размокшую картошку фри."
+          "ru": "Ненавижу размокшую картошку фри.",
+          "id": "waterlogged-and-soft-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The bottom of the pizza was soggy.",
+          "ru": "Нижняя часть пиццы размокла.",
+          "id": "waterlogged-and-soft-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The paper became soggy in the rain.",
+          "ru": "Бумага размокла под дождём.",
+          "id": "waterlogged-and-soft-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "waterlogged-and-soft",
+      "part_of_speech": "adjective",
+      "definition_en": "Unpleasantly wet and soft, especially of food or material that should be firm.",
+      "usage_ru": "О еде, бумаге и других предметах, потерявших форму или хруст из-за воды. Не просто «мокрый».",
+      "patterns": [
+        {
+          "pattern_en": "soggy fries",
+          "explanation_ru": "размокшая картошка фри"
+        },
+        {
+          "pattern_en": "soggy bread",
+          "explanation_ru": "размокший хлеб"
+        },
+        {
+          "pattern_en": "get soggy",
+          "explanation_ru": "размокать"
+        }
+      ],
+      "forms": [
+        {
+          "form": "soggier",
+          "note_ru": "более размокший"
+        },
+        {
+          "form": "soggiest",
+          "note_ru": "самый размокший"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "soaked",
+          "word_id": "soaked",
+          "difference_ru": "Промокший насквозь, soggy подчёркивает неприятную мягкость."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "waterlogged-and-soft-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The fries weren't crispy anymore; they were {{blank}}.",
+          "hint_ru": "Размокшие, потерявшие хруст.",
+          "answers": [
+            "soggy"
+          ],
+          "explanation_ru": "Soggy противопоставляется crispy."
+        },
+        {
+          "id": "waterlogged-and-soft-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "Don't leave the cereal in milk too long or it'll get {{blank}}.",
+          "hint_ru": "Размокнет.",
+          "answers": [
+            "soggy"
+          ],
+          "explanation_ru": "Get soggy — стать неприятно мягким от жидкости."
+        },
+        {
+          "id": "waterlogged-and-soft-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Скажи официанту, что картошка фри размокла и не хрустит.",
+          "target_forms": [
+            "soggy"
+          ],
+          "sample_answers": [
+            "The fries are soggy, not crispy."
+          ],
+          "grading": "open",
+          "explanation_ru": "Soggy подчёркивает потерю нужной консистенции."
+        },
+        {
+          "id": "waterlogged-and-soft-usage-choice",
+          "type": "usage_choice",
+          "level": "B2",
+          "prompt_ru": "Как лучше описать картошку фри, потерявшую хруст из-за влаги?",
+          "options": [
+            {
+              "id": "c",
+              "text": "dry",
+              "correct": false
+            },
+            {
+              "id": "a",
+              "text": "soggy",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "crispy",
+              "correct": false
+            }
+          ],
+          "explanation_ru": "Soggy — мокрая и размякшая, crispy — хрустящая."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

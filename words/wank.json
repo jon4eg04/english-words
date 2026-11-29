@@ -12,7 +12,108 @@
       "examples": [
         {
           "en": "He had a wank.",
-          "ru": "Он подрочил."
+          "ru": "Он подрочил.",
+          "id": "british-masturbation-slang-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The dictionary lists wank as a vulgar British word.",
+          "ru": "Словарь помечает wank как грубое британское слово.",
+          "id": "british-masturbation-slang-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The phrase have a wank uses the noun form.",
+          "ru": "В выражении have a wank используется существительное.",
+          "id": "british-masturbation-slang-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "british-masturbation-slang",
+      "part_of_speech": "verb / noun",
+      "definition_en": "A vulgar British word meaning to masturbate, or an act of masturbation.",
+      "usage_ru": "Британский грубый сленг. Глагол wank или существительное a wank, have a wank. Нейтральный термин masturbate.",
+      "patterns": [
+        {
+          "pattern_en": "have a wank",
+          "explanation_ru": "грубое именное выражение"
+        },
+        {
+          "pattern_en": "wank",
+          "explanation_ru": "грубый глагол"
+        }
+      ],
+      "forms": [
+        {
+          "form": "wanked",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "wanking",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "jerk off",
+          "word_id": "jerk-off",
+          "difference_ru": "Преимущественно американский грубый аналог."
+        },
+        {
+          "word": "jack off",
+          "word_id": "jack-off",
+          "difference_ru": "Другой американский аналог."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "british-masturbation-slang-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The British vulgar verb {{blank}} means to masturbate.",
+          "hint_ru": "Британский грубый глагол.",
+          "answers": [
+            "wank"
+          ],
+          "explanation_ru": "В этом контексте слово вульгарное."
+        },
+        {
+          "id": "british-masturbation-slang-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The noun appears in the phrase have a {{blank}}.",
+          "hint_ru": "Грубое британское существительное.",
+          "answers": [
+            "wank"
+          ],
+          "explanation_ru": "Have a wank — именная конструкция."
+        },
+        {
+          "id": "british-masturbation-slang-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что wank — грубое британское слово, а не нейтральный термин.",
+          "target_forms": [
+            "wank"
+          ],
+          "sample_answers": [
+            "Wank is a vulgar British word for masturbation."
+          ],
+          "grading": "open",
+          "explanation_ru": "Регистр важен для уместного понимания."
         }
       ]
     },
@@ -25,12 +126,105 @@
       "examples": [
         {
           "en": "He called him a wanker.",
-          "ru": "Он назвал его мудаком."
+          "ru": "Он назвал его мудаком.",
+          "id": "derived-wanker-insult-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The character called the driver a wanker.",
+          "ru": "Персонаж обозвал водителя мудаком.",
+          "id": "derived-wanker-insult-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The British insult wanker comes from the verb wank.",
+          "ru": "Британское оскорбление wanker происходит от глагола wank.",
+          "id": "derived-wanker-insult-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "derived-wanker-insult",
+      "part_of_speech": "noun",
+      "definition_en": "A vulgar British insult, formed from the verb wank, for a person considered stupid or unpleasant.",
+      "usage_ru": "Исходное значение относится к производному wanker, а не к самому заглавному слову wank. Грубое оскорбление; употребляй в описании или цитате, а не в нейтральном общении.",
+      "patterns": [
+        {
+          "pattern_en": "call someone a wanker",
+          "explanation_ru": "грубо назвать кого-то придурком"
+        }
+      ],
+      "forms": [
+        {
+          "form": "wanker",
+          "note_ru": "производное существительное"
+        },
+        {
+          "form": "wankers",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "idiot",
+          "word_id": null,
+          "difference_ru": "Оскорбление без столь выраженного вульгарного оттенка."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "derived-wanker-insult-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In British slang, calling someone a {{blank}} is a rude insult.",
+          "hint_ru": "Британское грубое оскорбление, производное от wank.",
+          "answers": [
+            "wanker"
+          ],
+          "explanation_ru": "Wanker — существительное, обозначающее человека."
+        },
+        {
+          "id": "derived-wanker-insult-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The plural of wanker is {{blank}}.",
+          "hint_ru": "Множественное число грубого оскорбления.",
+          "answers": [
+            "wankers"
+          ],
+          "explanation_ru": "Добавляется -s."
+        },
+        {
+          "id": "derived-wanker-insult-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Передай, что персонаж грубо обозвал другого человека, употребив британское производное от wank.",
+          "target_forms": [
+            "wanker"
+          ],
+          "sample_answers": [
+            "He called the other man a wanker."
+          ],
+          "grading": "open",
+          "explanation_ru": "Фраза цитирует оскорбление."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

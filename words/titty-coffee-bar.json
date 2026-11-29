@@ -12,12 +12,96 @@
       "examples": [
         {
           "en": "He jokingly called it a titty coffee bar.",
-          "ru": "Он в шутку назвал это кофейней с сиськами."
+          "ru": "Он в шутку назвал это кофейней с сиськами.",
+          "id": "vulgar-coffee-stand-label-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The speaker called the stand a titty coffee bar.",
+          "ru": "Говорящий грубо назвал киоск «кофейней с сиськами».",
+          "id": "vulgar-coffee-stand-label-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The phrase titty coffee bar was used jokingly, not as an official business category.",
+          "ru": "Это выражение использовали в шутку, а не как официальную категорию бизнеса.",
+          "id": "vulgar-coffee-stand-label-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "vulgar-coffee-stand-label",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A crude informal label for a coffee business associated with revealing clothing worn by staff.",
+      "usage_ru": "Не стандартное название формата. Titty — вульгарное слово о груди; уместно лишь при цитировании грубого или шутливого высказывания. Для нейтрального описания лучше bikini barista stand.",
+      "patterns": [
+        {
+          "pattern_en": "call it a titty coffee bar",
+          "explanation_ru": "грубо назвать так кофейню"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "bikini barista",
+          "word_id": "bikini-barista",
+          "difference_ru": "Более узнаваемое обозначение работника или формата, менее грубое."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "vulgar-coffee-stand-label-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "In the crude joke, the coffee stand was called a {{blank}}.",
+          "hint_ru": "Грубое название кофейни с откровенно одетыми бариста.",
+          "answers": [
+            "titty coffee bar"
+          ],
+          "explanation_ru": "Выражение передаёт регистр говорящего."
+        },
+        {
+          "id": "vulgar-coffee-stand-label-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The speaker used the vulgar phrase {{blank}} rather than the neutral description.",
+          "hint_ru": "Грубое ситуативное название кофейной точки.",
+          "answers": [
+            "titty coffee bar"
+          ],
+          "explanation_ru": "Это цитируемая фраза, не стандартная терминология."
+        },
+        {
+          "id": "vulgar-coffee-stand-label-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Передай, что собеседник шутливо и грубо назвал киоск кофейней с откровенно одетыми бариста.",
+          "target_forms": [
+            "titty coffee bar"
+          ],
+          "sample_answers": [
+            "He jokingly called it a titty coffee bar."
+          ],
+          "grading": "open",
+          "explanation_ru": "В косвенной речи можно объяснить грубость исходной реплики."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

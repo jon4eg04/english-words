@@ -13,12 +13,136 @@
       "examples": [
         {
           "en": "An apology isn't gonna cut it.",
-          "ru": "Одних извинений недостаточно."
+          "ru": "Одних извинений недостаточно.",
+          "id": "insufficient-or-unacceptable-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "One hour of practice isn't going to cut it.",
+          "ru": "Одного часа практики будет недостаточно.",
+          "id": "insufficient-or-unacceptable-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "A quick apology won't cut it this time.",
+          "ru": "На этот раз простого извинения недостаточно.",
+          "id": "insufficient-or-unacceptable-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "insufficient-or-unacceptable",
+      "part_of_speech": "idiom",
+      "definition_en": "That is not enough or not acceptable for the intended purpose.",
+      "usage_ru": "Разговорное that's not gonna cut it; gonna = going to. Можно менять подлежащее: an apology isn't going to cut it. Не буквальное «резать».",
+      "patterns": [
+        {
+          "pattern_en": "that's not gonna cut it",
+          "explanation_ru": "так не пойдёт"
+        },
+        {
+          "pattern_en": "something isn't going to cut it",
+          "explanation_ru": "чего-то будет недостаточно"
+        }
+      ],
+      "forms": [
+        {
+          "form": "won't cut it",
+          "note_ru": "не хватит"
+        },
+        {
+          "form": "isn't gonna cut it",
+          "note_ru": "не подойдёт"
+        },
+        {
+          "form": "didn't cut it",
+          "note_ru": "не сработало"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "not good enough",
+          "word_id": null,
+          "difference_ru": "Более прямое «недостаточно хорошо», cut it — разговорная идиома."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "insufficient-or-unacceptable-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "We need a proper solution. A temporary fix {{blank}}.",
+          "hint_ru": "Не пойдёт, будет недостаточно.",
+          "answers": [
+            "isn't gonna cut it",
+            "isn't going to cut it",
+            "won't cut it"
+          ],
+          "explanation_ru": "Cut it означает соответствовать требованиям."
+        },
+        {
+          "id": "insufficient-or-unacceptable-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "We need three people, not one. One person {{blank}}.",
+          "hint_ru": "Этого не хватит.",
+          "answers": [
+            "isn't gonna cut it",
+            "isn't going to cut it",
+            "won't cut it"
+          ],
+          "explanation_ru": "Варианты выражают недостаточность."
+        },
+        {
+          "id": "insufficient-or-unacceptable-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Скажи, что простого обещания уже недостаточно, нужно действие.",
+          "target_forms": [
+            "isn't gonna cut it",
+            "won't cut it",
+            "isn't going to cut it"
+          ],
+          "sample_answers": [
+            "A promise isn't gonna cut it. We need action."
+          ],
+          "grading": "open",
+          "explanation_ru": "Неформальная идиома об отсутствии достаточного результата."
+        },
+        {
+          "id": "insufficient-or-unacceptable-dialogue",
+          "type": "dialogue",
+          "level": "B2",
+          "context_en": "A: I'll just send another apology.",
+          "prompt_ru": "Ответь, что этого уже недостаточно.",
+          "target_forms": [
+            "not gonna cut it",
+            "not going to cut it",
+            "won't cut it"
+          ],
+          "sample_answers": [
+            "That's not gonna cut it this time."
+          ],
+          "grading": "open",
+          "explanation_ru": "That отсылает к предложенному решению."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

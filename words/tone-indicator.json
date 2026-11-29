@@ -12,12 +12,105 @@
       "examples": [
         {
           "en": "He added a tone indicator to make the joke clear.",
-          "ru": "Он добавил маркер интонации, чтобы было понятно, что это шутка."
+          "ru": "Он добавил маркер интонации, чтобы было понятно, что это шутка.",
+          "id": "textual-tone-marker-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "social-media"
+          ]
+        },
+        {
+          "en": "Some users add tone indicators to avoid misunderstandings.",
+          "ru": "Некоторые пользователи добавляют маркеры интонации, чтобы избежать недопонимания.",
+          "id": "textual-tone-marker-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "social-media"
+          ]
+        },
+        {
+          "en": "The marker /s is a tone indicator for sarcasm.",
+          "ru": "Маркер /s обозначает сарказм.",
+          "id": "textual-tone-marker-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "social-media"
+          ]
+        }
+      ],
+      "id": "textual-tone-marker",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A written marker that tells readers how to interpret the tone of a message.",
+      "usage_ru": "В интернет-переписке /s — сарказм, /j — шутка; наборы условны и могут зависеть от сообщества. Не тождественно графическому эмодзи.",
+      "patterns": [
+        {
+          "pattern_en": "add a tone indicator",
+          "explanation_ru": "добавить маркер тона"
+        },
+        {
+          "pattern_en": "use tone indicators",
+          "explanation_ru": "использовать маркеры интонации"
+        }
+      ],
+      "forms": [
+        {
+          "form": "tone indicators",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "emoji",
+          "word_id": null,
+          "difference_ru": "Графический символ, tone indicator обычно явно поясняет интонацию или намерение."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "textual-tone-marker-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She added a {{blank}} to clarify that the comment was a joke.",
+          "hint_ru": "Маркер интонации.",
+          "answers": [
+            "tone indicator"
+          ],
+          "explanation_ru": "Tone indicator уточняет, как читать сообщение."
+        },
+        {
+          "id": "textual-tone-marker-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The guide explains common {{blank}} used in online discussions.",
+          "hint_ru": "Маркеры интонации, мн. число.",
+          "answers": [
+            "tone indicators"
+          ],
+          "explanation_ru": "Common tone indicators — распространённые обозначения тона."
+        },
+        {
+          "id": "textual-tone-marker-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что /s в конце сообщения — указатель сарказма.",
+          "target_forms": [
+            "tone indicator"
+          ],
+          "sample_answers": [
+            "The marker /s is a tone indicator for sarcasm."
+          ],
+          "grading": "open",
+          "explanation_ru": "For sarcasm уточняет обозначаемую интонацию."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

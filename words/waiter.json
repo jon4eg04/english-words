@@ -11,12 +11,110 @@
       "examples": [
         {
           "en": "The waiter took our order.",
-          "ru": "Официант принял наш заказ."
+          "ru": "Официант принял наш заказ.",
+          "id": "male-table-server-original-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "The waiter recommended the soup.",
+          "ru": "Официант порекомендовал суп.",
+          "id": "male-table-server-example-1",
+          "level": "A2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "We asked the waiter for the bill.",
+          "ru": "Мы попросили официанта принести счёт.",
+          "id": "male-table-server-example-2",
+          "level": "A2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "male-table-server",
+      "part_of_speech": "noun",
+      "definition_en": "A man who takes orders and serves food or drinks in a restaurant.",
+      "usage_ru": "Традиционное название официанта-мужчины. В США server часто гендерно-нейтральная альтернатива. Host встречает у входа.",
+      "patterns": [
+        {
+          "pattern_en": "a restaurant waiter",
+          "explanation_ru": "официант ресторана"
+        },
+        {
+          "pattern_en": "ask the waiter",
+          "explanation_ru": "спросить официанта"
+        }
+      ],
+      "forms": [
+        {
+          "form": "waiters",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "waitress",
+          "word_id": "waitress",
+          "difference_ru": "Традиционное женское название."
+        },
+        {
+          "word": "host",
+          "word_id": "host",
+          "difference_ru": "Администратор, встречающий гостей."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "male-table-server-cloze-1",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "The {{blank}} brought our food to the table.",
+          "hint_ru": "Официант-мужчина.",
+          "answers": [
+            "waiter"
+          ],
+          "explanation_ru": "Waiter обслуживает гостей за столом."
+        },
+        {
+          "id": "male-table-server-cloze-2",
+          "type": "cloze",
+          "level": "A2",
+          "prompt_en": "Two {{blank}} were serving the large group.",
+          "hint_ru": "Два официанта, мн. число.",
+          "answers": [
+            "waiters"
+          ],
+          "explanation_ru": "Two требует мн. числа."
+        },
+        {
+          "id": "male-table-server-situation",
+          "type": "situation",
+          "level": "A2",
+          "prompt_ru": "Расскажи, что официант принёс вам меню и воду.",
+          "target_forms": [
+            "waiter"
+          ],
+          "sample_answers": [
+            "The waiter brought us the menu and some water."
+          ],
+          "grading": "open",
+          "explanation_ru": "Bring someone something — принести кому-либо что-либо."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "A2",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

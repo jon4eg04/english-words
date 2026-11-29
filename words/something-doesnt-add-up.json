@@ -11,12 +11,129 @@
       "examples": [
         {
           "en": "Something doesn't add up here.",
-          "ru": "Здесь что-то не сходится."
+          "ru": "Здесь что-то не сходится.",
+          "id": "inconsistency-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "His story doesn't add up.",
+          "ru": "Его рассказ не сходится.",
+          "id": "inconsistency-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The dates didn't add up, so I checked again.",
+          "ru": "Даты не сходились, поэтому я перепроверил.",
+          "id": "inconsistency-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "inconsistency",
+      "part_of_speech": "idiom",
+      "definition_en": "Something seems inconsistent, illogical or suspicious.",
+      "usage_ru": "Когда рассказ, цифры или обстоятельства не сходятся. Не обязательно математическое сложение. Add up может буквально означать суммировать.",
+      "patterns": [
+        {
+          "pattern_en": "something doesn't add up",
+          "explanation_ru": "что-то не сходится"
+        },
+        {
+          "pattern_en": "the numbers don't add up",
+          "explanation_ru": "цифры не сходятся"
+        }
+      ],
+      "forms": [
+        {
+          "form": "didn't add up",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "doesn't add up",
+          "note_ru": "единственное число"
+        },
+        {
+          "form": "don't add up",
+          "note_ru": "множественное число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "add up",
+          "word_id": null,
+          "difference_ru": "Буквально суммировать; в отрицательном обороте часто «не иметь логического смысла»."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "inconsistency-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "His story sounds convincing, but something {{blank}}.",
+          "hint_ru": "Что-то не сходится.",
+          "answers": [
+            "doesn't add up"
+          ],
+          "explanation_ru": "Something — единственное число, поэтому doesn't."
+        },
+        {
+          "id": "inconsistency-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The two explanations contradict each other. They {{blank}}.",
+          "hint_ru": "Не сходятся, мн. число.",
+          "answers": [
+            "don't add up"
+          ],
+          "explanation_ru": "They требует don't."
+        },
+        {
+          "id": "inconsistency-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Скажи, что в объяснении человека что-то не сходится и ты хочешь разобраться.",
+          "target_forms": [
+            "something doesn't add up",
+            "doesn't add up"
+          ],
+          "sample_answers": [
+            "Something doesn't add up in his explanation."
+          ],
+          "grading": "open",
+          "explanation_ru": "Идиома выражает сомнение из-за несогласованности."
+        },
+        {
+          "id": "inconsistency-dialogue",
+          "type": "dialogue",
+          "level": "B2",
+          "context_en": "A: He says he was home, but his car wasn't there.",
+          "prompt_ru": "Скажи, что что-то не сходится.",
+          "target_forms": [
+            "something doesn't add up"
+          ],
+          "sample_answers": [
+            "Something doesn't add up."
+          ],
+          "grading": "open",
+          "explanation_ru": "Фраза сигнализирует о противоречии."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "B2",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

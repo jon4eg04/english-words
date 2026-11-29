@@ -12,7 +12,114 @@
       "examples": [
         {
           "en": "Do you need a tissue?",
-          "ru": "Тебе нужна салфетка?"
+          "ru": "Тебе нужна салфетка?",
+          "id": "paper-handkerchief-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "She wiped her eyes with a tissue.",
+          "ru": "Она вытерла глаза салфеткой.",
+          "id": "paper-handkerchief-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "There's a box of tissues on the desk.",
+          "ru": "На столе лежит коробка бумажных салфеток.",
+          "id": "paper-handkerchief-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "paper-handkerchief",
+      "part_of_speech": "noun",
+      "definition_en": "A small piece of soft paper used to wipe your nose, face or hands.",
+      "usage_ru": "A tissue — отдельная бумажная салфетка или платок. A box of tissues — упаковка. В отличие от napkin чаще для носа или лица.",
+      "patterns": [
+        {
+          "pattern_en": "a box of tissues",
+          "explanation_ru": "коробка салфеток"
+        },
+        {
+          "pattern_en": "blow your nose with a tissue",
+          "explanation_ru": "высморкаться в салфетку"
+        }
+      ],
+      "forms": [
+        {
+          "form": "tissues",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "napkin",
+          "word_id": null,
+          "difference_ru": "Салфетка для еды за столом, tissue обычно мягкая бумажная для носа или лица."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "paper-handkerchief-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "I have a runny nose. Could you give me a {{blank}}?",
+          "hint_ru": "Бумажный носовой платок.",
+          "answers": [
+            "tissue"
+          ],
+          "explanation_ru": "A tissue — одна салфетка."
+        },
+        {
+          "id": "paper-handkerchief-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "We ran out of paper {{blank}}.",
+          "hint_ru": "Бумажные салфетки, мн. число.",
+          "answers": [
+            "tissues"
+          ],
+          "explanation_ru": "Paper tissues — бумажные салфетки."
+        },
+        {
+          "id": "paper-handkerchief-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Предложи человеку бумажную салфетку, чтобы вытереть нос.",
+          "target_forms": [
+            "tissue"
+          ],
+          "sample_answers": [
+            "Would you like a tissue?"
+          ],
+          "grading": "open",
+          "explanation_ru": "A tissue — отдельный бумажный платок."
+        },
+        {
+          "id": "paper-handkerchief-dialogue",
+          "type": "dialogue",
+          "level": "B1",
+          "context_en": "A: Sorry, I've got a runny nose.",
+          "prompt_ru": "Предложи бумажную салфетку.",
+          "target_forms": [
+            "tissue"
+          ],
+          "sample_answers": [
+            "Here, have a tissue."
+          ],
+          "grading": "open",
+          "explanation_ru": "В бытовой речи это обычное предложение."
         }
       ]
     },
@@ -24,12 +131,110 @@
       "examples": [
         {
           "en": "Muscle tissue can heal.",
-          "ru": "Мышечная ткань может восстанавливаться."
+          "ru": "Мышечная ткань может восстанавливаться.",
+          "id": "biological-material-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The injury damaged soft tissue.",
+          "ru": "Травма повредила мягкие ткани.",
+          "id": "biological-material-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "health"
+          ]
+        },
+        {
+          "en": "The lab examined a tissue sample.",
+          "ru": "Лаборатория исследовала образец ткани.",
+          "id": "biological-material-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "health"
+          ]
+        }
+      ],
+      "id": "biological-material",
+      "part_of_speech": "noun",
+      "definition_en": "A group of cells forming part of a living organism, such as muscle or skin.",
+      "usage_ru": "В биологии tissue часто неисчисляемое: muscle tissue, nerve tissue. Tissues — разные виды ткани.",
+      "patterns": [
+        {
+          "pattern_en": "muscle tissue",
+          "explanation_ru": "мышечная ткань"
+        },
+        {
+          "pattern_en": "nerve tissue",
+          "explanation_ru": "нервная ткань"
+        },
+        {
+          "pattern_en": "tissue sample",
+          "explanation_ru": "образец ткани"
+        }
+      ],
+      "forms": [
+        {
+          "form": "tissues",
+          "note_ru": "разные виды ткани"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "cell",
+          "word_id": null,
+          "difference_ru": "Отдельная клетка, tissue — совокупность клеток."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "biological-material-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The injury affected muscle {{blank}} around the joint.",
+          "hint_ru": "Мышечная ткань.",
+          "answers": [
+            "tissue"
+          ],
+          "explanation_ru": "Muscle tissue — биологическая ткань."
+        },
+        {
+          "id": "biological-material-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The doctor sent a {{blank}} sample to the lab.",
+          "hint_ru": "Образец биологической ткани.",
+          "answers": [
+            "tissue"
+          ],
+          "explanation_ru": "Tissue sample — образец ткани организма."
+        },
+        {
+          "id": "biological-material-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Объясни, что обследование выявило повреждение мягких тканей.",
+          "target_forms": [
+            "soft tissue",
+            "tissue"
+          ],
+          "sample_answers": [
+            "The examination showed damage to soft tissue."
+          ],
+          "grading": "open",
+          "explanation_ru": "Soft tissue — мягкие ткани, не бумажные салфетки."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

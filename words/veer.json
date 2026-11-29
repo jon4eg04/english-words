@@ -13,12 +13,124 @@
       "examples": [
         {
           "en": "The car veered off the road.",
-          "ru": "Машина вылетела с дороги."
+          "ru": "Машина вылетела с дороги.",
+          "id": "change-direction-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "travel"
+          ]
+        },
+        {
+          "en": "The cyclist veered to the left to avoid a pothole.",
+          "ru": "Велосипедист резко отклонился влево, чтобы объехать яму.",
+          "id": "change-direction-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "travel"
+          ]
+        },
+        {
+          "en": "The conversation veered into politics.",
+          "ru": "Разговор неожиданно перешёл на политику.",
+          "id": "change-direction-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "travel"
+          ]
+        }
+      ],
+      "id": "change-direction",
+      "part_of_speech": "verb",
+      "definition_en": "To change direction suddenly, physically or in the course of a discussion.",
+      "usage_ru": "Veer off the road — отклониться от дороги; veer away from a topic — отклониться от темы; veer into — перейти к другой теме. Обычно без прямого дополнения.",
+      "patterns": [
+        {
+          "pattern_en": "veer off the road",
+          "explanation_ru": "свернуть с дороги"
+        },
+        {
+          "pattern_en": "veer away from the topic",
+          "explanation_ru": "отойти от темы"
+        },
+        {
+          "pattern_en": "veer to the left",
+          "explanation_ru": "резко отклониться влево"
+        }
+      ],
+      "forms": [
+        {
+          "form": "veers",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "veered",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "veering",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "turn",
+          "word_id": null,
+          "difference_ru": "Общее «поворачивать», veer подчёркивает отклонение от прежнего курса."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "The car veered the road.",
+          "correct_en": "The car veered off the road.",
+          "explanation_ru": "Для отклонения от дороги нужен off."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "change-direction-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The car suddenly {{blank}} off the road.",
+          "hint_ru": "Резко съехала с дороги, прошедшее время.",
+          "answers": [
+            "veered"
+          ],
+          "explanation_ru": "Veer off — отклониться от траектории."
+        },
+        {
+          "id": "change-direction-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "Let's not {{blank}} away from the main topic.",
+          "hint_ru": "Отклоняться от основной темы.",
+          "answers": [
+            "veer"
+          ],
+          "explanation_ru": "Veer away from используется и переносно."
+        },
+        {
+          "id": "change-direction-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Расскажи, что разговор неожиданно отклонился от первоначальной темы.",
+          "target_forms": [
+            "veered",
+            "veer"
+          ],
+          "sample_answers": [
+            "The conversation veered away from the original topic."
+          ],
+          "grading": "open",
+          "explanation_ru": "Veer away from описывает изменение направления разговора."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

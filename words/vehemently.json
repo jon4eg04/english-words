@@ -13,12 +13,109 @@
       "examples": [
         {
           "en": "He vehemently denied it.",
-          "ru": "Он категорически это отрицал."
+          "ru": "Он категорически это отрицал.",
+          "id": "strongly-and-forcefully-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "She vehemently opposed the proposal.",
+          "ru": "Она решительно выступила против предложения.",
+          "id": "strongly-and-forcefully-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The witness vehemently denied the accusation.",
+          "ru": "Свидетель категорически отрицал обвинение.",
+          "id": "strongly-and-forcefully-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "strongly-and-forcefully",
+      "part_of_speech": "adverb",
+      "definition_en": "With strong feeling or force, especially when disagreeing or denying something.",
+      "usage_ru": "Книжное или журналистское усиление: vehemently deny/oppose/disagree. Передаёт эмоциональную силу, не обязательно физическую агрессию.",
+      "patterns": [
+        {
+          "pattern_en": "vehemently deny",
+          "explanation_ru": "категорически отрицать"
+        },
+        {
+          "pattern_en": "vehemently oppose",
+          "explanation_ru": "решительно выступать против"
+        },
+        {
+          "pattern_en": "vehemently disagree",
+          "explanation_ru": "резко не соглашаться"
+        }
+      ],
+      "forms": [
+        {
+          "form": "vehement",
+          "note_ru": "яростный, категоричный"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "strongly",
+          "word_id": null,
+          "difference_ru": "Более нейтральное усиление, vehemently подчёркивает эмоциональный напор."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "strongly-and-forcefully-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "He {{blank}} denied that he had seen the document.",
+          "hint_ru": "Категорически отрицал, сильное наречие.",
+          "answers": [
+            "vehemently"
+          ],
+          "explanation_ru": "Vehemently deny — устойчивое сочетание."
+        },
+        {
+          "id": "strongly-and-forcefully-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The two speakers {{blank}} disagreed on the issue.",
+          "hint_ru": "Резко, эмоционально не согласились.",
+          "answers": [
+            "vehemently"
+          ],
+          "explanation_ru": "Наречие усиливает disagree."
+        },
+        {
+          "id": "strongly-and-forcefully-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Сообщи, что человек категорически отверг обвинения.",
+          "target_forms": [
+            "vehemently"
+          ],
+          "sample_answers": [
+            "He vehemently denied the allegations."
+          ],
+          "grading": "open",
+          "explanation_ru": "Vehemently подчёркивает силу отрицания."
         }
       ]
     }
   ],
   "register": "formal",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

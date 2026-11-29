@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "The supermoon looked unusually large.",
-          "ru": "Во время суперлуния Луна казалась необычно большой."
+          "ru": "Во время суперлуния Луна казалась необычно большой.",
+          "id": "moon-near-perigee-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "astronomy"
+          ]
+        },
+        {
+          "en": "We went outside to watch the supermoon.",
+          "ru": "Мы вышли на улицу посмотреть на суперлуние.",
+          "id": "moon-near-perigee-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "astronomy"
+          ]
+        },
+        {
+          "en": "A supermoon can appear slightly larger than an average full moon.",
+          "ru": "Суперлуние может выглядеть немного крупнее обычного полнолуния.",
+          "id": "moon-near-perigee-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "astronomy"
+          ]
+        }
+      ],
+      "id": "moon-near-perigee",
+      "part_of_speech": "noun",
+      "definition_en": "A full moon, or sometimes a new moon, occurring near the Moon's closest approach to Earth.",
+      "usage_ru": "Популярный астрономический термин, не строго единая научная классификация. Полнолуние около перигея выглядит несколько крупнее и ярче обычного.",
+      "patterns": [
+        {
+          "pattern_en": "a full supermoon",
+          "explanation_ru": "полнолуние вблизи перигея"
+        },
+        {
+          "pattern_en": "observe a supermoon",
+          "explanation_ru": "наблюдать суперлуние"
+        }
+      ],
+      "forms": [
+        {
+          "form": "supermoons",
+          "note_ru": "мн. число"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "full moon",
+          "word_id": null,
+          "difference_ru": "Полнолуние вообще, supermoon дополнительно связано с близостью к Земле."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "moon-near-perigee-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "A full moon near its closest approach to Earth is often called a {{blank}}.",
+          "hint_ru": "Суперлуние.",
+          "answers": [
+            "supermoon"
+          ],
+          "explanation_ru": "Supermoon объединяет близость к Земле и фазу Луны."
+        },
+        {
+          "id": "moon-near-perigee-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "People gathered to photograph the {{blank}} rising over the city.",
+          "hint_ru": "Суперлуние.",
+          "answers": [
+            "supermoon"
+          ],
+          "explanation_ru": "В данном контексте это наблюдаемое полнолуние около перигея."
+        },
+        {
+          "id": "moon-near-perigee-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Объясни, что суперлуние бывает, когда полная Луна близка к Земле.",
+          "target_forms": [
+            "supermoon"
+          ],
+          "sample_answers": [
+            "A supermoon occurs when a full moon is near its closest point to Earth."
+          ],
+          "grading": "open",
+          "explanation_ru": "Это распространённое определение для наблюдаемого суперлуния."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

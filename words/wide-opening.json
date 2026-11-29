@@ -12,12 +12,115 @@
       "examples": [
         {
           "en": "The box has a wide opening.",
-          "ru": "У коробки широкий проём."
+          "ru": "У коробки широкий проём.",
+          "id": "large-aperture-original-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "The bottle has a wide opening.",
+          "ru": "У бутылки широкая горловина.",
+          "id": "large-aperture-example-1",
+          "level": "B1",
+          "purpose": "study",
+          "topics": [
+            "home"
+          ]
+        },
+        {
+          "en": "We need a wider opening to move the furniture through.",
+          "ru": "Нам нужен более широкий проём, чтобы пронести мебель.",
+          "id": "large-aperture-example-2",
+          "level": "B1",
+          "purpose": "transfer",
+          "topics": [
+            "home"
+          ]
+        }
+      ],
+      "id": "large-aperture",
+      "part_of_speech": "noun phrase",
+      "definition_en": "An opening or entrance that is large in width.",
+      "usage_ru": "О физическом отверстии, проёме или горловине. Это свободное сочетание wide + opening. Wide open — «широко открытый», другая конструкция.",
+      "patterns": [
+        {
+          "pattern_en": "a wide opening",
+          "explanation_ru": "широкий проём"
+        },
+        {
+          "pattern_en": "a wide opening at the top",
+          "explanation_ru": "широкое отверстие сверху"
+        }
+      ],
+      "forms": [
+        {
+          "form": "wide openings",
+          "note_ru": "мн. число"
+        },
+        {
+          "form": "wider opening",
+          "note_ru": "более широкий проём"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "slot",
+          "word_id": "slot",
+          "difference_ru": "Узкая прорезь, wide opening — широкий проём."
+        },
+        {
+          "word": "wide open",
+          "word_id": null,
+          "difference_ru": "Прилагательное или наречное сочетание «распахнутый», не название отверстия."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "large-aperture-cloze-1",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The jar has a {{blank}}, so it's easy to fill.",
+          "hint_ru": "Широкое отверстие или горловина.",
+          "answers": [
+            "wide opening"
+          ],
+          "explanation_ru": "Wide opening — существительное с прилагательным."
+        },
+        {
+          "id": "large-aperture-cloze-2",
+          "type": "cloze",
+          "level": "B1",
+          "prompt_en": "The machine has two {{blank}} for large containers.",
+          "hint_ru": "Два широких проёма, мн. число.",
+          "answers": [
+            "wide openings"
+          ],
+          "explanation_ru": "После two множественное число openings."
+        },
+        {
+          "id": "large-aperture-situation",
+          "type": "situation",
+          "level": "B1",
+          "prompt_ru": "Объясни, что для переноса мебели нужен широкий проём.",
+          "target_forms": [
+            "wide opening",
+            "wider opening"
+          ],
+          "sample_answers": [
+            "We need a wide opening to move the furniture through."
+          ],
+          "grading": "open",
+          "explanation_ru": "Opening обозначает физический проход."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

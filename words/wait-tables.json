@@ -12,12 +12,120 @@
       "examples": [
         {
           "en": "He waited tables while he was in college.",
-          "ru": "Во время учёбы в колледже он работал официантом."
+          "ru": "Во время учёбы в колледже он работал официантом.",
+          "id": "work-as-waiter-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "She waited tables to pay for university.",
+          "ru": "Она работала официанткой, чтобы оплачивать учёбу.",
+          "id": "work-as-waiter-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "food"
+          ]
+        },
+        {
+          "en": "He's been waiting tables for five years.",
+          "ru": "Он работает официантом уже пять лет.",
+          "id": "work-as-waiter-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "food"
+          ]
+        }
+      ],
+      "id": "work-as-waiter",
+      "part_of_speech": "verb phrase",
+      "definition_en": "To work as a waiter or server by serving restaurant customers.",
+      "usage_ru": "Wait tables — устойчивая конструкция без артикля. Прямое дополнение tables обозначает столики как работу. Не wait for tables, что означало бы ждать столиков.",
+      "patterns": [
+        {
+          "pattern_en": "wait tables",
+          "explanation_ru": "работать официантом"
+        },
+        {
+          "pattern_en": "wait tables for a living",
+          "explanation_ru": "зарабатывать работой официанта"
+        }
+      ],
+      "forms": [
+        {
+          "form": "waits tables",
+          "note_ru": "третье лицо"
+        },
+        {
+          "form": "waited tables",
+          "note_ru": "прошедшее"
+        },
+        {
+          "form": "waiting tables",
+          "note_ru": "форма -ing"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "wait on",
+          "word_id": "wait-on",
+          "difference_ru": "Обслуживать конкретного клиента или столик."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong_en": "He waited for tables during college.",
+          "correct_en": "He waited tables during college.",
+          "explanation_ru": "Wait for меняет значение на «ждать»."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "work-as-waiter-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "I used to {{blank}} at a small restaurant.",
+          "hint_ru": "Работать официантом, оборот с tables.",
+          "answers": [
+            "wait tables"
+          ],
+          "explanation_ru": "Used to + начальная форма."
+        },
+        {
+          "id": "work-as-waiter-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "She earned money by {{blank}} during the summer.",
+          "hint_ru": "Работая официанткой, форма -ing.",
+          "answers": [
+            "waiting tables"
+          ],
+          "explanation_ru": "После by используется -ing."
+        },
+        {
+          "id": "work-as-waiter-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Расскажи, что в студенческие годы работал официантом.",
+          "target_forms": [
+            "waited tables",
+            "used to wait tables"
+          ],
+          "sample_answers": [
+            "I used to wait tables when I was a student."
+          ],
+          "grading": "open",
+          "explanation_ru": "Wait tables — работать официантом."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "B2",
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -11,12 +11,100 @@
       "examples": [
         {
           "en": "They discussed white privilege.",
-          "ru": "Они обсуждали привилегии белых."
+          "ru": "Они обсуждали привилегии белых.",
+          "id": "social-advantage-concept-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "society"
+          ]
+        },
+        {
+          "en": "The class discussed the concept of white privilege.",
+          "ru": "На занятии обсуждали понятие привилегий белых.",
+          "id": "social-advantage-concept-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "society"
+          ]
+        },
+        {
+          "en": "The author distinguishes white privilege from individual wealth.",
+          "ru": "Автор отличает понятие привилегий белых от личного богатства.",
+          "id": "social-advantage-concept-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "society"
+          ]
+        }
+      ],
+      "id": "social-advantage-concept",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A concept referring to social advantages associated with being perceived as white.",
+      "usage_ru": "Термин общественных наук и публичных дискуссий. Не утверждает, что у каждого белого человека лёгкая жизнь или отсутствуют другие трудности. Употребляй нейтрально при описании понятия.",
+      "patterns": [
+        {
+          "pattern_en": "discuss white privilege",
+          "explanation_ru": "обсуждать привилегии белых"
+        },
+        {
+          "pattern_en": "the concept of white privilege",
+          "explanation_ru": "понятие привилегий белых"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "wealth",
+          "word_id": null,
+          "difference_ru": "Материальное богатство, white privilege относится к предполагаемым социальным преимуществам, связанным с расовой категоризацией."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "social-advantage-concept-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The seminar discussed {{blank}} as a concept in social science.",
+          "hint_ru": "Привилегии белых, термин.",
+          "answers": [
+            "white privilege"
+          ],
+          "explanation_ru": "Термин обозначает социальные преимущества, связанные с восприятием человека как белого."
+        },
+        {
+          "id": "social-advantage-concept-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The article examines the debate about {{blank}}.",
+          "hint_ru": "Дискуссия о привилегиях белых.",
+          "answers": [
+            "white privilege"
+          ],
+          "explanation_ru": "About вводит тему общественной дискуссии."
+        },
+        {
+          "id": "social-advantage-concept-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Нейтрально объясни, что white privilege — понятие о социальных преимуществах, связываемых с принадлежностью к белому населению.",
+          "target_forms": [
+            "white privilege"
+          ],
+          "sample_answers": [
+            "White privilege refers to social advantages associated with being perceived as white."
+          ],
+          "grading": "open",
+          "explanation_ru": "Определение понятия, а не оценка конкретного человека."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

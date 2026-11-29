@@ -13,12 +13,104 @@
       "examples": [
         {
           "en": "That was an unhinged reaction.",
-          "ru": "Это была совершенно безумная реакция."
+          "ru": "Это была совершенно безумная реакция.",
+          "id": "extremely-irrational-or-uncontrolled-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "His online rant sounded completely unhinged.",
+          "ru": "Его интернет-тирада звучала совершенно безумно.",
+          "id": "extremely-irrational-or-uncontrolled-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "communication"
+          ]
+        },
+        {
+          "en": "The character's behaviour becomes increasingly unhinged.",
+          "ru": "Поведение персонажа становится всё более неконтролируемым.",
+          "id": "extremely-irrational-or-uncontrolled-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "communication"
+          ]
+        }
+      ],
+      "id": "extremely-irrational-or-uncontrolled",
+      "part_of_speech": "adjective",
+      "definition_en": "Behaving in an extremely unreasonable, uncontrolled or disturbing way.",
+      "usage_ru": "Часто резкая или шутливая оценка поведения в разговоре и интернете. Не медицинский диагноз; не утверждай заболевание по этому слову.",
+      "patterns": [
+        {
+          "pattern_en": "an unhinged reaction",
+          "explanation_ru": "безумная реакция"
+        },
+        {
+          "pattern_en": "an unhinged rant",
+          "explanation_ru": "неконтролируемая тирада"
+        },
+        {
+          "pattern_en": "seem unhinged",
+          "explanation_ru": "казаться слетевшим с катушек"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "angry",
+          "word_id": null,
+          "difference_ru": "Просто злой, unhinged подразумевает чрезмерное или иррациональное поведение."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "extremely-irrational-or-uncontrolled-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "That was a completely {{blank}} response to a harmless question.",
+          "hint_ru": "Безумная, неадекватная реакция.",
+          "answers": [
+            "unhinged"
+          ],
+          "explanation_ru": "Сильная оценка несоразмерного поведения."
+        },
+        {
+          "id": "extremely-irrational-or-uncontrolled-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The comedy clip shows an {{blank}} rant about a minor problem.",
+          "hint_ru": "Безумная тирада о мелочи.",
+          "answers": [
+            "unhinged"
+          ],
+          "explanation_ru": "Unhinged rant — крайне неконтролируемая речь."
+        },
+        {
+          "id": "extremely-irrational-or-uncontrolled-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Опиши реакцию персонажа как совершенно неадекватную, не ставя медицинский диагноз.",
+          "target_forms": [
+            "unhinged"
+          ],
+          "sample_answers": [
+            "His reaction seemed completely unhinged."
+          ],
+          "grading": "open",
+          "explanation_ru": "Seemed обозначает субъективную оценку."
         }
       ]
     }
   ],
   "register": "informal",
   "level": "C1",
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

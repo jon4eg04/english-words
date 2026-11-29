@@ -12,12 +12,100 @@
       "examples": [
         {
           "en": "She's wifey material.",
-          "ru": "На такой стоит жениться."
+          "ru": "На такой стоит жениться.",
+          "id": "marriage-partner-slang-original-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "He joked that she was wifey material.",
+          "ru": "Он пошутил, что на ней стоит жениться.",
+          "id": "marriage-partner-slang-example-1",
+          "level": "B2",
+          "purpose": "study",
+          "topics": [
+            "relationships"
+          ]
+        },
+        {
+          "en": "The phrase wifey material is common in some dating discussions.",
+          "ru": "Выражение wifey material встречается в некоторых разговорах о знакомствах.",
+          "id": "marriage-partner-slang-example-2",
+          "level": "B2",
+          "purpose": "transfer",
+          "topics": [
+            "relationships"
+          ]
+        }
+      ],
+      "id": "marriage-partner-slang",
+      "part_of_speech": "noun phrase",
+      "definition_en": "An informal expression for someone considered suitable as a wife or long-term partner.",
+      "usage_ru": "Разговорная оценка, иногда игривая, иногда объектирующая. Не формальное описание женщины и не гарантированное высказывание о её желании вступить в брак.",
+      "patterns": [
+        {
+          "pattern_en": "be wifey material",
+          "explanation_ru": "быть подходящей кандидаткой в жёны"
+        },
+        {
+          "pattern_en": "call someone wifey material",
+          "explanation_ru": "назвать кого-то подходящей для брака"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "wife",
+          "word_id": null,
+          "difference_ru": "Жена, wifey material — оценка потенциальной партнёрши, не семейный статус."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "marriage-partner-slang-cloze-1",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "In the dating clip, he described her as {{blank}}.",
+          "hint_ru": "Подходящая кандидатка в жёны, разговорный сленг.",
+          "answers": [
+            "wifey material"
+          ],
+          "explanation_ru": "Material здесь неисчисляемое, обычно без артикля."
+        },
+        {
+          "id": "marriage-partner-slang-cloze-2",
+          "type": "cloze",
+          "level": "B2",
+          "prompt_en": "The slang expression {{blank}} suggests someone would make a good wife.",
+          "hint_ru": "Разговорное выражение о потенциальной супруге.",
+          "answers": [
+            "wifey material"
+          ],
+          "explanation_ru": "Смысл оценочный, не официальный статус."
+        },
+        {
+          "id": "marriage-partner-slang-situation",
+          "type": "situation",
+          "level": "B2",
+          "prompt_ru": "Передай, что комик шутливо назвал девушку подходящей кандидаткой в жёны.",
+          "target_forms": [
+            "wifey material"
+          ],
+          "sample_answers": [
+            "He jokingly said she was wifey material."
+          ],
+          "grading": "open",
+          "explanation_ru": "Это неформальная оценка, уместность зависит от контекста."
         }
       ]
     }
   ],
   "register": "slang",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }

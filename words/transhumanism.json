@@ -11,12 +11,105 @@
       "examples": [
         {
           "en": "Transhumanism explores ways to extend human abilities.",
-          "ru": "Трансгуманизм исследует способы расширения человеческих возможностей."
+          "ru": "Трансгуманизм исследует способы расширения человеческих возможностей.",
+          "id": "technology-enhancement-movement-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "philosophy"
+          ]
+        },
+        {
+          "en": "The book discusses transhumanism and human enhancement.",
+          "ru": "В книге обсуждаются трансгуманизм и расширение человеческих возможностей.",
+          "id": "technology-enhancement-movement-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "philosophy"
+          ]
+        },
+        {
+          "en": "Transhumanism raises ethical questions about new technologies.",
+          "ru": "Трансгуманизм поднимает этические вопросы о новых технологиях.",
+          "id": "technology-enhancement-movement-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "philosophy"
+          ]
+        }
+      ],
+      "id": "technology-enhancement-movement",
+      "part_of_speech": "noun",
+      "definition_en": "An intellectual movement supporting the use of technology to expand human abilities.",
+      "usage_ru": "Трансгуманизм рассматривает технологическое расширение возможностей человека, например физической или когнитивной. Не тождественен постгуманизму.",
+      "patterns": [
+        {
+          "pattern_en": "ideas of transhumanism",
+          "explanation_ru": "идеи трансгуманизма"
+        },
+        {
+          "pattern_en": "debate transhumanism",
+          "explanation_ru": "обсуждать трансгуманизм"
+        }
+      ],
+      "forms": [
+        {
+          "form": "transhumanist",
+          "note_ru": "сторонник или относящийся к трансгуманизму"
+        }
+      ],
+      "confusables": [
+        {
+          "word": "posthumanism",
+          "word_id": "posthumanism",
+          "difference_ru": "Переосмысление исключительного положения человека, не обязательно технологическое усиление."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "technology-enhancement-movement-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The movement supporting technological enhancement of human abilities is called {{blank}}.",
+          "hint_ru": "Трансгуманизм.",
+          "answers": [
+            "transhumanism"
+          ],
+          "explanation_ru": "Technology and human enhancement задают смысл."
+        },
+        {
+          "id": "technology-enhancement-movement-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The debate on {{blank}} focused on extending human abilities through technology.",
+          "hint_ru": "Трансгуманизм.",
+          "answers": [
+            "transhumanism"
+          ],
+          "explanation_ru": "Термин относится к соответствующему интеллектуальному движению."
+        },
+        {
+          "id": "technology-enhancement-movement-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, что трансгуманизм связан с расширением человеческих возможностей посредством технологий.",
+          "target_forms": [
+            "transhumanism"
+          ],
+          "sample_answers": [
+            "Transhumanism supports the use of technology to expand human abilities."
+          ],
+          "grading": "open",
+          "explanation_ru": "Определение не смешивает его с постгуманизмом."
         }
       ]
     }
   ],
   "register": "neutral",
   "level": null,
-  "added_at": "2026-11-29"
+  "added_at": "2026-11-29",
+  "schema_version": 2
 }

@@ -11,12 +11,101 @@
       "examples": [
         {
           "en": "It was a reference to soggy biscuit.",
-          "ru": "Это была отсылка к игре soggy biscuit."
+          "ru": "Это была отсылка к игре soggy biscuit.",
+          "id": "vulgar-game-reference-original-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The comedian made a reference to soggy biscuit.",
+          "ru": "Комик пошутил с отсылкой к пошлой игре.",
+          "id": "vulgar-game-reference-example-1",
+          "level": "C1",
+          "purpose": "study",
+          "topics": [
+            "slang"
+          ]
+        },
+        {
+          "en": "The phrase soggy biscuit was used as a crude joke.",
+          "ru": "Выражение soggy biscuit использовали в грубой шутке.",
+          "id": "vulgar-game-reference-example-2",
+          "level": "C1",
+          "purpose": "transfer",
+          "topics": [
+            "slang"
+          ]
+        }
+      ],
+      "id": "vulgar-game-reference",
+      "part_of_speech": "noun phrase",
+      "definition_en": "A vulgar name for a supposed group sexual game involving a biscuit.",
+      "usage_ru": "Грубая британская отсылка, нередко встречается как шутка или городская легенда. В учебных материалах важнее узнавать значение и регистр, а не воспринимать буквально.",
+      "patterns": [
+        {
+          "pattern_en": "a reference to soggy biscuit",
+          "explanation_ru": "отсылка к пошлой игре"
+        }
+      ],
+      "forms": [],
+      "confusables": [
+        {
+          "word": "soggy",
+          "word_id": "soggy",
+          "difference_ru": "Обычное прилагательное «размокший», здесь часть отдельного названия."
+        },
+        {
+          "word": "sticky cookie game",
+          "word_id": "sticky-cookie-game",
+          "difference_ru": "Нестандартное ситуативное обозначение, вероятно той же игры."
+        }
+      ],
+      "common_mistakes": [],
+      "exercises": [
+        {
+          "id": "vulgar-game-reference-cloze-1",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "In that crude British joke, the game is called {{blank}}.",
+          "hint_ru": "Название пошлой игры, не описание выпечки.",
+          "answers": [
+            "soggy biscuit"
+          ],
+          "explanation_ru": "Контекст шутки задаёт небуквальный смысл."
+        },
+        {
+          "id": "vulgar-game-reference-cloze-2",
+          "type": "cloze",
+          "level": "C1",
+          "prompt_en": "The glossary labels {{blank}} as a vulgar expression.",
+          "hint_ru": "Название пошлой игры с печеньем.",
+          "answers": [
+            "soggy biscuit"
+          ],
+          "explanation_ru": "В этом контексте это отдельное сленговое название."
+        },
+        {
+          "id": "vulgar-game-reference-situation",
+          "type": "situation",
+          "level": "C1",
+          "prompt_ru": "Объясни, что soggy biscuit в стендапе — пошлая отсылка, а не просто размокшее печенье.",
+          "target_forms": [
+            "soggy biscuit"
+          ],
+          "sample_answers": [
+            "Here, soggy biscuit is a vulgar reference, not a description of food."
+          ],
+          "grading": "open",
+          "explanation_ru": "Важны контекст и регистр."
         }
       ]
     }
   ],
   "register": "vulgar",
   "level": null,
-  "added_at": "2026-11-27"
+  "added_at": "2026-11-27",
+  "schema_version": 2
 }
